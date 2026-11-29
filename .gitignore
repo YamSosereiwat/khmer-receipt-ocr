@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Keep result folder placeholders, but don't commit generated OCR output.
+results/*/txt/*
+results/*/json/*
+results/*/visualizations/*
+results/*/evaluation.json
+!results/*/txt/.gitkeep
+!results/*/json/.gitkeep
+!results/*/visualizations/.gitkeep
