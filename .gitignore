@@ -3,6 +3,12 @@ __pycache__/
 .pytest_cache/
 *.py[cod]
 
+# Keep downloaded model bundles out of Git.
+models/netra_ocr/**
+!models/netra_ocr/.gitkeep
+models/anaksor_ocr/**
+!models/anaksor_ocr/.gitkeep
+
 # Keep result folder placeholders, but don't commit generated OCR output.
 results/*/txt/*
 results/*/json/*

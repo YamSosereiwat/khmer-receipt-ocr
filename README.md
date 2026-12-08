@@ -1,7 +1,7 @@
 # Khmer Receipt OCR
 
-Starter workflows for running Tesseract and Hugging Face TrOCR on the same
-receipt images, then comparing predictions with ground-truth text.
+Workflows for running Tesseract, Netra-OCR, and Anaksor OCR on the same receipt
+images, then comparing predictions with ground-truth text.
 
 ## Project layout
 
@@ -10,7 +10,8 @@ data/
 ├── external/
 │   └── wildkhmer_st/       # Local benchmark files; not committed
 │       ├── annotations/
-│       └── images/
+│       ├── images/
+│       └── README.md
 ├── ground_truth/           # CSV manifests and verified transcriptions
 ├── processed/              # Preprocessed images
 ├── raw/                    # Original receipt images
@@ -21,9 +22,8 @@ models/
 ├── tesseract/
 │   ├── base/               # Place base khm.traineddata here
 │   └── fine_tuned/         # Place fine-tuned Tesseract traineddata here
-└── trocr/
-    ├── base/               # Optional local Hugging Face checkpoint
-    └── fine_tuned/         # Optional local fine-tuned checkpoint
+├── netra_ocr/              # Netra-OCR Hugging Face model cache
+└── anaksor_ocr/            # Downloaded Anaksor weights
 notebooks/
 results/
 ├── tesseract_base/
@@ -34,23 +34,29 @@ results/
 │   ├── json/
 │   ├── txt/
 │   └── visualizations/
-└── trocr/
+├── netra_ocr/
+│   ├── json/
+│   ├── txt/
+│   └── visualizations/
+└── anaksor_ocr/
     ├── json/
     ├── txt/
     └── visualizations/
 scripts/
 ├── tesseract/{setup.ps1,setup.sh}
-├── trocr/{setup.ps1,setup.sh}
+├── netra_ocr/{setup.ps1,setup.sh}
+├── anaksor_ocr/{setup.ps1,setup.sh}
 └── wildkhmer_st/{setup.ps1,setup.sh}
 src/
+├── __init__.py
 ├── eval_khmer.py
 ├── ocr_engine.py
-└── trocr_engine.py
+├── receipt_parser.py
+└── result_writer.py
 tests/
 ├── test_eval_khmer.py
 ├── test_ocr_smoke.py
-├── test_parser.py
-└── test_trocr_smoke.py
+└── test_parser.py
 ```
 
 `.gitkeep` files track empty folders. OCR outputs and evaluation reports are
@@ -60,19 +66,21 @@ permitted.
 
 ## Environments and setup
 
-Python 3.10+ is recommended. All setup scripts share the repository `.venv`,
-creating it when needed. Run the setup relevant to your task from PowerShell
-or Bash:
+Python 3.10+ is recommended for the project; Anaksor OCR requires Python
+3.11+. All setup scripts share the repository `.venv`, creating it when needed.
+Run the setup relevant to your task from PowerShell or Bash:
 
 ```powershell
 .\scripts\tesseract\setup.ps1
-.\scripts\trocr\setup.ps1
+.\scripts\netra_ocr\setup.ps1
+.\scripts\anaksor_ocr\setup.ps1
 .\scripts\wildkhmer_st\setup.ps1
 ```
 
 ```bash
 bash scripts/tesseract/setup.sh
-bash scripts/trocr/setup.sh
+bash scripts/netra_ocr/setup.sh
+bash scripts/anaksor_ocr/setup.sh
 bash scripts/wildkhmer_st/setup.sh
 ```
 
@@ -86,18 +94,21 @@ Activate it in the current terminal after setup:
 source .venv/bin/activate
 ```
 
-The Tesseract setup installs `pytesseract`, OpenCV, Pillow, pytest, and jiwer,
-then checks that the Tesseract executable and Khmer `khm` traineddata are
-available. Install the system Tesseract application separately if needed.
-The TrOCR setup installs PyTorch, Transformers, timm, and the shared packages.
-For GPU support, install a PyTorch build compatible with your CUDA setup.
+The Tesseract setup installs `pytesseract` and shared requirements, then checks
+that the Tesseract executable and Khmer `khm` traineddata are available.
+Install the system Tesseract application separately if needed. Netra-OCR setup
+installs the upstream GitHub package and its CPU runtime; it uses the Hugging
+Face cache under `models/netra_ocr/`. Anaksor setup installs its PyTorch
+backend and downloads the model's detector and recognizer weights into
+`models/anaksor_ocr/`.
 The WildKhmerST setup creates its local data directories and installs jiwer.
 
 ## Tesseract inference
 
 Put shared `.png` receipts in `data/test_images/`. The `--model-name` controls
-the results folder; `--tessdata-dir` selects the directory containing the
-requested traineddata file:
+the results folder. The runner automatically uses the corresponding
+`models/tesseract/base/` or `models/tesseract/fine_tuned/` directory when it
+contains `.traineddata` files; `--tessdata-dir` overrides that selection:
 
 ```powershell
 python -m src.ocr_engine --model-name tesseract_base `
@@ -112,26 +123,28 @@ available in the selected Tesseract data directory. A traineddata file with a
 different name requires its matching language code (for example
 `khm_finetuned.traineddata` with `--language khm_finetuned`).
 
-## TrOCR inference
+## Netra-OCR and Anaksor inference
 
-The TrOCR runner uses Hugging Face `TrOCRProcessor` and
-`VisionEncoderDecoderModel`. Provide either a Hugging Face checkpoint ID or a
-local checkpoint path:
+The shared runner selects each engine by name. Both new engines initialize
+their model once per run and reuse it across the PNG receipts:
 
 ```powershell
-python -m src.trocr_engine --model-name trocr `
-  --checkpoint path/to/khmer-trocr-checkpoint
+python -m src.ocr_engine --model-name netra_ocr
+python -m src.ocr_engine --model-name anaksor_ocr
 ```
 
-Use a checkpoint whose tokenizer and model were trained for Khmer. The
-commonly shown Microsoft TrOCR example checkpoints are not Khmer checkpoints
-and should not be assumed to recognize Khmer correctly. Model downloads may
-require network access the first time.
+Netra-OCR downloads its ONNX models on first use to the Hugging Face cache in
+`models/netra_ocr/`. Anaksor uses the weights installed by its setup script;
+`--device cpu`, `--device cuda`, or `--device mps` can select an inference
+device. Both require network access during setup or first model download.
 
-Both runners read the same `data/test_images/*.png` files and write UTF-8 text
-and JSON output to `results/<model-name>/txt/` and `json/`. JSON records the
-input filename, model/checkpoint metadata, normalized OCR text, and non-empty
-lines. `visualizations/` is reserved for future annotated-image outputs.
+All four model names (`tesseract_base`, `tesseract_finetuned`, `netra_ocr`,
+`anaksor_ocr`) read the same `data/test_images/*.png` files and write UTF-8
+text and JSON output to `results/<model-name>/txt/` and `json/`. JSON records
+the input filename, language, normalized OCR text, and non-empty lines. If an
+image fails, its empty text and error details are saved to JSON and processing
+continues; the command exits nonzero if any image failed. `visualizations/` is
+reserved for future annotated-image outputs.
 
 ## Ground truth and benchmark evaluation
 
@@ -150,7 +163,8 @@ Save it as `data/ground_truth/manifest.csv`, then run:
 ```powershell
 python -m src.eval_khmer --model-name tesseract_base
 python -m src.eval_khmer --model-name tesseract_finetuned
-python -m src.eval_khmer --model-name trocr
+python -m src.eval_khmer --model-name netra_ocr
+python -m src.eval_khmer --model-name anaksor_ocr
 ```
 
 Use `--manifest` and `--results-dir` to select other locations. The evaluator
@@ -185,9 +199,9 @@ Run the lightweight tests with:
 python -m pytest
 ```
 
-The Tesseract and TrOCR smoke tests use mocked model calls, so tests do not
-download checkpoints or require installed system Tesseract / PyTorch. The
-evaluation test checks the manifest-to-report workflow.
+Smoke tests mock inference, so tests do not download model weights or require
+installed system Tesseract, Netra-OCR, or Anaksor OCR. The evaluation test
+checks the manifest-to-report workflow.
 
 ## Create folders and `.gitkeep` files in PowerShell
 
@@ -202,13 +216,14 @@ $folders = @(
   "data\external\wildkhmer_st\images",
   "data\external\wildkhmer_st\annotations",
   "models\tesseract\base", "models\tesseract\fine_tuned",
-  "models\trocr\base", "models\trocr\fine_tuned",
+  "models\netra_ocr", "models\anaksor_ocr",
   "notebooks",
   "results\tesseract_base\txt", "results\tesseract_base\json",
   "results\tesseract_base\visualizations",
   "results\tesseract_finetuned\txt", "results\tesseract_finetuned\json",
   "results\tesseract_finetuned\visualizations",
-  "results\trocr\txt", "results\trocr\json", "results\trocr\visualizations"
+  "results\netra_ocr\txt", "results\netra_ocr\json", "results\netra_ocr\visualizations",
+  "results\anaksor_ocr\txt", "results\anaksor_ocr\json", "results\anaksor_ocr\visualizations"
 )
 
 foreach ($folder in $folders) {
