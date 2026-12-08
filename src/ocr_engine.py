@@ -1,4 +1,4 @@
-"""Run supported OCR engines over shared PNG receipts."""
+"""Run supported OCR engines over shared receipt images."""
 
 from __future__ import annotations
 
@@ -24,6 +24,15 @@ SUPPORTED_MODELS = (
     "tesseract_finetuned",
     "netra_ocr",
     "anaksor_ocr",
+)
+SUPPORTED_IMAGE_EXTENSIONS = (
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+    ".bmp",
+    ".tif",
+    ".tiff",
 )
 
 InferenceEngine = Callable[[Path], str]
@@ -137,7 +146,7 @@ def run_model(
     device: str | None = None,
     engine: InferenceEngine | None = None,
 ) -> list[Path]:
-    """OCR every PNG and write one result per image, continuing after inference errors."""
+    """OCR every supported image and write one result per image, continuing after errors."""
     validate_model_name(model_name)
     if model_name not in SUPPORTED_MODELS:
         raise ValueError(f"Unsupported model name: {model_name}")
@@ -145,9 +154,16 @@ def run_model(
     if not images_dir.is_dir():
         raise FileNotFoundError(f"Test image directory does not exist: {images_dir}")
 
-    image_paths = sorted(images_dir.glob("*.png"))
+    image_paths = sorted(
+        path
+        for path in images_dir.iterdir()
+        if path.is_file() and path.suffix.lower() in SUPPORTED_IMAGE_EXTENSIONS
+    )
     if not image_paths:
-        raise FileNotFoundError(f"No .png test images found in: {images_dir}")
+        supported_list = ", ".join(SUPPORTED_IMAGE_EXTENSIONS)
+        raise FileNotFoundError(
+            f"No supported receipt images ({supported_list}) found in: {images_dir}"
+        )
 
     engine_error: Exception | None = None
     if engine is None:
@@ -208,7 +224,7 @@ def run_model(
 
 def build_argument_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Run Khmer receipt OCR on PNGs in the shared test image folder."
+        description="Run Khmer receipt OCR on images in the shared test image folder."
     )
     parser.add_argument(
         "--model-name",
@@ -220,7 +236,7 @@ def build_argument_parser() -> argparse.ArgumentParser:
         "--images-dir",
         type=Path,
         default=DEFAULT_IMAGES_DIR,
-        help=f"Folder containing shared .png receipts (default: {DEFAULT_IMAGES_DIR}).",
+        help=f"Folder containing shared receipt images (default: {DEFAULT_IMAGES_DIR}).",
     )
     parser.add_argument(
         "--results-dir",
