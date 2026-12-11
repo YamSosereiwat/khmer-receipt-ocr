@@ -1,0 +1,31 @@
+AEON
+វិក្កយបត្រ / Commercial Invoice
+(L001-107016060)
+AEON MAXVALU BOEUNG KAK
+Shopping Hours 7AM - 10PM
+
+Product          Qty    Price    Total
+2000062327716    1      0.10     0.10
+ថង់ដាក់ឥវ៉ាន់-T-XL
+2000067670824    1      1.30     1.30
+ថង់សំរាមខ្មៅ46x6
+2000064705664    1      1.40     1.40
+ថង់សំរាម55x45CM
+9557327021771    1      1.90     1.90
+សំឡីអនាម័យលីប្រេស្ស
+9557327002305    1      1.50     1.50
+សំឡីអនាម័យ 20'S
+2000058385164    1      2.10     2.10
+ជែលក្លិនប៉ោមកម្ចាត់ក
+TOTAL (USD)                      8.30$
+TOTAL (KHR)                      33,600៛
+RECEIVED PAYMENT:
+QR Payment:                      8.30
+CHANGE($):                       0.00
+
+Exchange Rate 1USD = 4050 Riel
+TOTAL NUMBER OF ITEM SOLD:       6
+Date: 27/10/2026 19:40
+Store: 03011
+(Included VAT)
+Thank You!
