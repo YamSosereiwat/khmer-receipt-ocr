@@ -1,0 +1,6 @@
+OCR system and model name: anaksor_ocr
+Model or API version: anaksor=not installed
+Supported recognition languages used: khm
+OCR configuration parameters: device=auto, backend=torch, ANAKSOR_WEIGHTS_DIR=models/anaksor_ocr
+Image preprocessing settings: None (raw images from data\test_images; text normalized via src/receipt_parser.py)
+Operating environment and relevant dependencies: Windows 11 (AMD64), Python 3.13.1, pytesseract=0.3.13, jiwer=4.0.0, Pillow=13.0.0, torch=2.15.0

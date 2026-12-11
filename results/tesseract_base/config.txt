@@ -1,0 +1,6 @@
+OCR system and model name: tesseract_base
+Model or API version: tesseract v5.5.3.20260724 | traineddata: default tessdata
+Supported recognition languages used: khm (verify if khm+eng was used)
+OCR configuration parameters: --oem 1 --psm 6
+Image preprocessing settings: None (raw images from data\test_images; text normalized via src/receipt_parser.py)
+Operating environment and relevant dependencies: Windows 11 (AMD64), Python 3.13.1, pytesseract=0.3.13, jiwer=4.0.0, Pillow=13.0.0, torch=2.15.0
