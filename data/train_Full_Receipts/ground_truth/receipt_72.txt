@@ -1,0 +1,36 @@
+KOI Thé
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+087872151
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store : REACHTHEANY
+កាលបរិច្ឆេទ / Date : 27/11/2026 14:39 PM
+អ្នកគិតលុយ / Cashier : Morning
+វិក្កយបត្រ / Invoice Number : RTN0090723
+ប្រភេទកម្មង់ / Order Type : DineIn
+WALK-IN
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+Item Name 		Price  Qty   Total
+Jumbo Milk Tea 	$	2.30    1    $2.30
+S • 50% • No Ice
+Redeem -6 pts
+
+សរុបបឋម / Subtotal $2.30
+ការបញ្ចុះតម្លៃទំនិញ / Item Discount -$2.30
+ពិន្ទុ / Point Redemption -6 pts
+សរុប / TOTAL (USD) $0.00
+សរុប / TOTAL (KHR) ៛0
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+/Exchange Rate $1 = KHR 4100 ៛
+
+43
+លេខរង់ចាំ/TICKET
+Enjoy 300MB Fast Speed Internet.
+Thank you and see you again soon!
+Powered by Monakom Technology
+```[cite: 14]

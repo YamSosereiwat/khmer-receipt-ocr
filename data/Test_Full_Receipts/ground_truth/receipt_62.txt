@@ -1,0 +1,25 @@
+VATTIN : K010-902000959
+Phone: 096 56 47 472
+
+VS11-005          Invoice N° : KL6P42611000748
+Paid By : ABA KHQR          Date Time : 11/29/2026 2:26:00 PM
+Counter : POS-04            Cashier : 
+
+RECEIPT
+
+No DESCRIPTION                 QTY  PRICE  DISC  TOTAL
+001 50% 1863 PAPER BAG          1   1.10   50%   0.550
+    26*32*10CM
+002 7"KUROMI                    1   1.10   0%    1.100
+
+TOTAL QTY
+2                          SUB TOTAL :            $ 1.650
+                           VAT(10%):              $ 0.165
+                           DISCOUNT 0% :          $ 0.000
+                           GRAND TOTAL(USD) :     $ 1.82
+                           GRAND TOTAL (KHR) :    R 7,442
+                           RECEIVED (USD):        $ 1.82
+                           GRAND TOTAL CHANGE (KHR) :   R 0
+
+Thank you! Please come again
+Goods sold are not returnable

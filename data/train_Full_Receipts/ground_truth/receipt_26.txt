@@ -1,0 +1,28 @@
+The Collab
+Location : Sangkat Phsar Depou Ti Pir
+សង្កាត់ផ្សារដេប៉ូទី ២ , khan toul kork , st 134
+
+វិក្កយបត្រ / INVOICE
+
+Invoice No    : B0025466
+Date          : 27-10-2026, 09:09
+Seller        :
+Table         : Take Away
+Customer      :
+
+# Description              Qty  Price  Disc  Amount
+1 Honey lemon               1    2.5    -     2.5
+
+Items Purchase : 1 (Qty : 1)
+Sub-Total ($)   :                          $ 2.5
+Disc. (0%) ($)  :                          $ 0
+Total ($)       :                          $ 2.5
+Total (៛)       :                          ៛ 10,250
+Received ($)    :                          $ 2.5
+Return ($)      :                          $ 0
+Return (៛)      :                          ៛ 0
+
+***Scan here to pay by KHQR***
+Thong Kim Heang and Chhun Tol...
+Payment Methods:
+Bank: 2.5 (Bank: ABA bank)

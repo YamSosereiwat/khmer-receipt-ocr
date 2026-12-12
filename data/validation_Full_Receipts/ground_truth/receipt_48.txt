@@ -1,0 +1,26 @@
+AEON
+ទិក្កយបត្រ / Commercial Invoice
+(L001-107016060)
+Phnom Penh Store
+(+855) 23 988 055
+Shopping Hours 8 AM - 10 PM
+
+Product          Qty    Price    Total
+4897036696361
+ភេសជ្ជះប៉ូវកម្លាំង       1      1.70     1.70
+Item promo 01.30                 -0.40
+6841002431704    1      0.50     0.50
+ទឹកពិសាវីតាល 1500ML
+TOTAL (USD)                      1.80$
+TOTAL (KHR)                      7,500៛
+RECEIVED PAYMENT:
+ABA QR:8800040000000000          1.80
+Trace No: 867576
+CHANGE($):                       0.00
+
+Exchange Rate 1USD = 4150 Riel
+TOTAL NUMBER OF ITEM SOLD:       2
+Date: 14/11/2026 16:54
+Store: C1001
+(Included VAT)
+Thank You!

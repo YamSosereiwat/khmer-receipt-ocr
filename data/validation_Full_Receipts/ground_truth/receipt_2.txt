@@ -1,0 +1,32 @@
+វិក័យប័ត្រ
+INVOICE
+
+Customer ID : CASH                Invoice N° : IN00152428
+Ganeral Customer                  Date Time : 24-09-2026 13:06
+                                  Cashier : [REDACTED]
+
+N° Description                          Qty    Price    Amount
+1 សាប៊ូទឹកOraកុលាប 3l ORA Kolab
+  3l                                    1      5.800    5.80
+2 សាប៊ូដុសខ្លួនShokubutsu Clean
+  Fersh Orange 900ml
+  Shokubutsu Clean Fersh
+  Orange 900ml                          1      7.900    7.90
+3 សាប៊ូកក់សក់ហេដអេនស៊ូលឌីពណ៌ឈុូក
+  720ml head&shoulders
+  anti-dandruff shampoo
+  smooth&silky 720ml                    1      6.800    6.80
+4 ទឹកដោះគោSo Natural Daily Milk
+  Full Cream ម្តុំ1L So Natural
+  Daily Milk Full Cream 1L 1x12         1      2.500    2.50
+5 ទឺកអប់ម្លិះដបតូច 8ml Ahsan
+  Perfumes Altar Full 8ml           1      2.250    2.25
+6 ថង់ 200R                              1      0.050    0.05
+
+Total Qty        Grand Total Dollar                      $25.30
+6                Grand Total Riel                    R 101,200
+                 Cash Receive                           $27.50
+                 Change                                  $2.20
+                 Thank you ! Please come again
+                 ទំនិញលក់ហើយមិនអាចប្តូរវិញបានទេ
+                 Goods sold are not returnable

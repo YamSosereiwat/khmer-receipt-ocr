@@ -1,0 +1,25 @@
+DECATHLON
+Decathlon Sen Sok (AEON II)
+L001-104006935
+
+Original
+លេខវិក្កយបត្រ / Invoice 1884101/0315667
+Loyalty Card Number:
+Product          Qty.    Price    Total
+SPORT BAG 55L ESSEN                  14.99
+4335746
+Serial Number: 000000837404
+
+សរុប / Total (USD)                   14.99
+សរុប / Total (KHR)                   61459.00
+Total qty. 1 articles
+QR Payment                           14.99
+
+TID: 59410018
+APV: 140896
+PAYMENT TYPE: ABA PAY
+Breakdown    Base    TAX
+10.00%       13.63   1.36
+2026-11-21 09:46 Till 101
+701884
+Exchange rate $1.00 = KHR4100

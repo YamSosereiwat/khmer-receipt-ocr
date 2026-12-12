@@ -1,0 +1,35 @@
+#Room 303/3F and 401/1F, Chip Mong 271 Mega
+Mall, St. 271, Phum Prek Ta Nu, Sangkat Chak Angre
+Leu, Khan Mean Chey, Phnom Penh
+
+វិក្កយបត្រ / Commercial Invoice
+កាលបរិច្ឆេទ : 08-11-2026 01:37 PM
+លេខសំគាល់ហាង : 1005
+លេខប្រាក់ : 0053        ម៉ាស៊ីនគិតលុយ : POS04
+
+Description                          Qty.   Unit Price   Disc.   Total
+
+1. ផ្លែសាឡាក់ឥណ្ឌូនេសុី គីឡូ
+   SALAK PONDOH INDONESIA KG          2      2.99                 5.98
+
+2. ថង់ប្លាស្ទិក កណ្ដាល
+   PLASTIC BAG M (31CM+19CM)X
+   50.5CM X0.03MM (CASHIER P          1      0.10                 0.10
+
+3. ការ៉េមធូប វលស៍ ៣អិន១
+   WALL'S ICE CREAM TUB NEOPOLITANA
+   3IN1 700ML                         1      4.00         10%     3.60
+
+សរុប / Sub Total                                                  10.08
+បញ្ចុះតម្លៃ / Discount                                             0.40
+សរុបរួម / Grand Total USD                                          9.68
+KHR                                                               39,700
+
+% VAT                                                   VAT Amount
+10                                                                 0.34
+
+Detail of payment
+Received By CMCB QR (USD)                                          9.68
+អត្រាប្តូរប្រាក់ / Exchange Rate : 1$ = 4,100
+
+Thank you! Please come again.
