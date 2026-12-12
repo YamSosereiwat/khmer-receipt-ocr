@@ -1,5 +1,5 @@
-﻿Crop-level CER: N/A
-Crop-level WER: N/A
+﻿Crop-level CER: 0.1943
+Crop-level WER: 0.5162
 Full-receipt CER: 0.4391
 Full-receipt WER: 0.5771
 Number of successfully evaluated samples: 59
