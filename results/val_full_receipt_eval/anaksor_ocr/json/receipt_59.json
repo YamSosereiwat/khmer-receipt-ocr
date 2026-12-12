@@ -1,0 +1,31 @@
+{
+  "model_name": "anaksor_ocr",
+  "source_image": "receipt_59.jpeg",
+  "language": "khm",
+  "text": "អ៊ិមអិម ម៉ី ម៉ឹ រៀល\nMey Real\n\nSkin Care\n\nTel: 088 586 9063\n\nQueue #: 1 INVOICE B0088805\n\nCust.: អតិថិជនលក់រាយ\nSeller: Du Du\nDate: 26-11-2026, 08:53\nDescription\nAita UV\n\nក្រែម Focallure\n\nSub-Total ($)\n\nDisc. (0%) ($)\n\nQty Price Disc Amount\n6 6\n\n5 5\n\n$ 11\n$0\n\nTotal ($) $ 11\nTotal (f) ៛ 44,000\nThanks for buying at our shop\nplease come again!\nPowered by HangPopok Cloud POS",
+  "lines": [
+    "អ៊ិមអិម ម៉ី ម៉ឹ រៀល",
+    "Mey Real",
+    "Skin Care",
+    "Tel: 088 586 9063",
+    "Queue #: 1 INVOICE B0088805",
+    "Cust.: អតិថិជនលក់រាយ",
+    "Seller: Du Du",
+    "Date: 26-11-2026, 08:53",
+    "Description",
+    "Aita UV",
+    "ក្រែម Focallure",
+    "Sub-Total ($)",
+    "Disc. (0%) ($)",
+    "Qty Price Disc Amount",
+    "6 6",
+    "5 5",
+    "$ 11",
+    "$0",
+    "Total ($) $ 11",
+    "Total (f) ៛ 44,000",
+    "Thanks for buying at our shop",
+    "please come again!",
+    "Powered by HangPopok Cloud POS"
+  ]
+}

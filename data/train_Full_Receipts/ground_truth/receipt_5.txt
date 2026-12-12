@@ -1,0 +1,32 @@
+Bestie Store
+Address #653BCE0 Sangkat Tuek L'ak 1
+Khan Toul Kork, Phnom Penh
+Tel 096 870 1824
+
+Customer          អតិថិជនទូទៅ
+Seller            [REDACTED]
+Sale Date         01-10-2026, 18:34
+Invoice No        B0783258
+
+# Description          Qty  Price  Disc  Amount
+1 តុក្តតា 16cm             2    1.45   -     2.9
+2 Keychain2000          1    0.5    -     0.5
+3 ដង្កៀប2500            2    0.63   -     1.25
+
+Items Purchase : 3 (Qty : 5)
+សរុប    Sub-Total ($) :                    $ 4.65
+បញ្ចុះតម្លៃ Disc. (0%) ($) :               $ 0
+សរុបចុងក្រោយ Grand Total ($) :             $ 4.65
+សរុបចុងក្រោយ Grand Total (៛) :             ៛ 18,600
+ប្រាក់ទទួល Received ($) :                  $ 4.65
+ប្រាក់ទទួល Received (៛) :                  ៛ 18,600
+
+***Scan here to pay by KHQR***
+[QR CODE] [QR CODE]
+Account Name : Bestie STM by S.DINA
+[Khmer thank-you line, illegible]
+Thanks for buying at our shop, please come again!
+Powered by HangPopok Cloud POS
+Payment Methods
+Bank 4.65 (Number: [illegible])
+Name: [illegible], Bank: ABA bank)

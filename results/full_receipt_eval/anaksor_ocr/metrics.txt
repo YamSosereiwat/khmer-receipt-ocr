@@ -1,0 +1,5 @@
+Model: anaksor_ocr
+Fine-tuned: No (pretrained weights only)
+Full-receipt CER: 0.259 (25.90%)
+Full-receipt WER: 0.3499 (34.99%)
+Evaluated samples: 14

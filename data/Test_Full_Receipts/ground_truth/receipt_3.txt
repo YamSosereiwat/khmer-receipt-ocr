@@ -1,0 +1,22 @@
+INVOICE
+
+Customer: អតិថិជនទូទៅ            Date Time: 27-10-2026
+                                  09:29
+Method: Bank (ABA bank)         
+
+ល.រ បរិយាយ         បរិមាណ  តម្លៃ  បញ្ចុះ  សរុប
+N° Description     Qty    Price  Dis.   Total
+1 Scissors small#1  1      0.45   0%    0.45
+
+Total Qty 1       ទឹកប្រាក់សរុប Sub Total $ 0.45
+                  ទឹកប្រាក់បញ្ចុះតម្លៃសរុប Discount $ 0
+                  ទឹកប្រាក់សរុបចុងក្រោយ$ Grand Total $ 0.45
+                  ទឹកប្រាក់សរុបចុងក្រោយ៛ Grand Total ៛ 1,845
+                  ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received $ 0.45
+                  ទឹកប្រាក់ដែលបានទទួល(រៀល) Received ៛ 1,845
+                  ទឹកប្រាក់អាប់(ដុល្លារ) Change $ 0
+                  ទឹកប្រាក់អាប់(រៀល) Change ៛ 0
+
+Thank you ! Please come again
+ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ
+Goods sold are not returnable

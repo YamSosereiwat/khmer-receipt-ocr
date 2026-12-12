@@ -1,0 +1,20 @@
+Lucky
+លេខអត្តសញ្ញាណកម្មសារពើពន្ធ (VATTIN) L001-100181805
+
+វិក្កយបត្រ/Commercial Invoice
+
+លេខរៀងវិក្កយបត្រ:0442012600036394
+ឈ្មោះសាខា:Lucky Express Prek Leap II
+ម៉ាស៊ីនគិតលុយ: 1
+កាលបរិច្ឆេទ 28-10-2026 17:42:31
+Description(KH/Barcode)      UnitPrice    Qty    Amt
+ទឹកដោះគោឡើងទំងន់ 9315090201734                ៛10,400      2      ៛20,800
+សរុបរួមបញ្ចូលទាំងអាករ)/Total(All Tax Included) (Riel)      ៛20,800
+សរុបរួមបញ្ចូលទាំងអាករ)/Total(All Tax Included) (USD)       $5.07
+អត្រាប្តូរប្រាក់/Exchange Rate      1 USD = 4100.0 ៛
+CHANGE DUE (Riel)      ៛0
+CHANGE DUE (USD)       $0.00
+
+MEMEBER ID 8065096447291201      POINTS 250
+THANK YOU FOR SHOPPING WITH US
+RECEIPT REQUIRED FOR EXCHANGE WITH OTHER ITEMS

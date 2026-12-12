@@ -1,0 +1,66 @@
+TUBE COFFEE
+
+ស៊ីអេសអូ កាហ្វេ
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440
+#570AE0, St.1, Sangkat Chbar Ampov2, Khan
+Meanchey, Phnom Penh.
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store
+កាលបរិច្ឆេទ / Date
+អ្នកគិតលុយ / Cashier
+វិក្កយបត្រ / Invoice Number
+ប្រភេទកម្មង់ / Order Type
+
+: Chbar Ampov
+: 25/10/2026 15:32 PM
+
+: INV0103505
+
+: Dinelr
+
+IN
+
+មុខទំនិញ តម្លៃ
+Item Name Price
+Iced Thnol Coffee $2.43
+L • No Sweet•
+
+Normal Ice
+Iced Matcha Latte $2.43
+M • Less Sweet•
+
+Normal Ice
+Green Milk Tea $2.43
+
+L Normal Ice
+
+សរុបបឋម/ Subtotal
+
+ចំនួន សរុប
+Qty Total
+$2.43
+
+1 $2.43
+
+$2.43
+
+$7.29
+
+សរុប / TOTAL (USD) $7.29
+សរុប / TOTAL (KHR) ៛29,900
+
+ប្រាក់ទទួល / Amount Received (ABA) $7.29
+តម្លៃរួមបញ្ជូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100{
+
+42
+
+លេខរង់ចាំ/TICKET
+How was your experience today?
+
+Thank you, please come back again
+Wifi: TubecoffeeCAP
+
+Powered by Monakom Technology

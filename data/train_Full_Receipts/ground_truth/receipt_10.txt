@@ -1,0 +1,46 @@
+bonjour
+Near Techo International Airport, Xi Jinping Blvd.,
+Kandal Province, Cambodia.
+
+សាខា / Store                 Bonjour Cafe & Mart
+                             (Total Station-New
+                             Airport)
+លេខបង្កាន់ដៃ / Receipt No     RE007451
+កាលបរិច្ឆេទ / Date Time      10/17/2026 9:27:06 AM
+អតិថិជន / Customer
+អ្នកគិតលុយ / Cashier
+ស្តង់ / Outlet               Outlet01
+អត្រាប្តូរប្រាក់ / Exchange Rate   1$ = ៛4,100
+វិធីសាស្ត្រទូទាត់ / Method    ABA POS Terminal
+ប្រភេទ / Type                Dine In
+
+មុខទំនិញ                ចំនួន   តម្លៃ    សរុប
+Item Name               Qty     Price    Total
+1. Iced Latte / Lag      x1     $2.00    $2.00
+   កាហ្វេឡាតេទឹកកក / Lag  Cup
+   - ស្ករ 100%
+2. Hot Latte / Lag       x1     $1.80    $1.80
+   កាហ្វេឡាតេក្តៅ / Lag   Cup
+   - ស្ករ 100%
+3. 8847105461211         x1     $0.65    $0.65
+   SMF-Square Muffin Pandan  Unit
+4. 8849282469523         x1     $5.30    $5.30
+   Cashew Nuts With Skin (S)  Unit
+5. 8845456249564         x1     $2.75    $2.75
+   Lotus Seed (S)        Unit
+6. 8846600196703         x1     $3.35    $3.35
+   NIE COCONUT &         Unit
+   CHOCOLATE 300g
+
+ចំនួនសរុប  សរុបរង / Subtotal                 $15.85
+Total Qty  សរុបរួមបញ្ចូលទាំងអាករ/Total
+6          (All Tax Included)USD             $15.85
+           សរុបរួមបញ្ចូលទាំងអាករ/Total
+           (All Tax Included)RIEL            ៛65,000
+           ប្រាក់ទទួល / Received (USD)       $15.85
+
+សូមអញ្ជើញមកម្តងទៀត!
+Scan to track your digital invoice, and
+share feedback.
+Glad to serve you
+Powered by kstore | BizAdvisor

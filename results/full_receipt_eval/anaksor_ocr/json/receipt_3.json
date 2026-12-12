@@ -1,0 +1,26 @@
+{
+  "model_name": "anaksor_ocr",
+  "source_image": "receipt_3.png",
+  "language": "khm",
+  "text": "INVOICE\n\nCustomerៈ អតិថិជនលក់រាយ Date Time: 27-10-2026\n09:29\n\nMethod:! Bank : (ABA bank) Cashier\n\nល.រ បរិយាយ បរិមាណ តម្លៃ បញ្ចុះ សរុប\nN° Description Qty Price Dis. Total\n\nScissors small#1 1 0.45 0% 0.45\n\nTotal Qty 1 ទឹកប្រាក់សរុប Sub o Total $ 0.45\n\nទឹកប្រាក់បញ្ជុះតំលៃសរុប Discount $ 0\nទឹកប្រាក់សរុបចុងក្រោយ$ Grand Total $ 0.45\nទឹកប្រាក់សរុបចុងក្រោយ៖ Grand Total ៛ 1,845\nទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received $ 0.45\nទឹកប្រាក់ដែលបានទទួល(រៀល) Received ៛ 1,845\nទឹកប្រាក់អាប់(ដុល្លារ) ) Change $ 0\nទឹកប្រាក់អាប់(រៀល) Change ៛ 0\nThank you ! Please come again\n\nទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ\n\nGoods sold I are not returnable",
+  "lines": [
+    "INVOICE",
+    "Customerៈ អតិថិជនលក់រាយ Date Time: 27-10-2026",
+    "09:29",
+    "Method:! Bank : (ABA bank) Cashier",
+    "ល.រ បរិយាយ បរិមាណ តម្លៃ បញ្ចុះ សរុប",
+    "N° Description Qty Price Dis. Total",
+    "Scissors small#1 1 0.45 0% 0.45",
+    "Total Qty 1 ទឹកប្រាក់សរុប Sub o Total $ 0.45",
+    "ទឹកប្រាក់បញ្ជុះតំលៃសរុប Discount $ 0",
+    "ទឹកប្រាក់សរុបចុងក្រោយ$ Grand Total $ 0.45",
+    "ទឹកប្រាក់សរុបចុងក្រោយ៖ Grand Total ៛ 1,845",
+    "ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received $ 0.45",
+    "ទឹកប្រាក់ដែលបានទទួល(រៀល) Received ៛ 1,845",
+    "ទឹកប្រាក់អាប់(ដុល្លារ) ) Change $ 0",
+    "ទឹកប្រាក់អាប់(រៀល) Change ៛ 0",
+    "Thank you ! Please come again",
+    "ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ",
+    "Goods sold I are not returnable"
+  ]
+}

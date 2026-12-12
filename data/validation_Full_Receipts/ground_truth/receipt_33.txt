@@ -1,0 +1,47 @@
+TUBE COFFEE
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : E008-2400003182
+1618, National Road 6, Sangkat Prek Leap, Khan
+Chroy Changvar, Phnom Penh
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store : Prek Leap
+កាលបរិច្ឆេទ / Date : 27/10/2026 15:29 PM
+អ្នកគិតលុយ / Cashier :
+វិក្កយបត្រ / Invoice Number : INV0158769
+ប្រភេទកម្ម៉ង់ / Order Type : Delivery
+
+WOWNOW
+43
+
+មុខទំនិញ        តម្លៃ        ចំនួន        សរុប
+Item Name        Price        Qty        Total
+X2 Iced Thnol Coffee WN        $3.89        1        $3.89
+  1x L-Iced Thnol
+  Coffee
+    No Sweet •
+    Normal Ice
+  1x L-Iced Thnol
+  Coffee
+    No Sweet •
+    Normal Ice
+X2 Green Milk Tea WN        $3.89        1        $3.89
+  1x L-Green Milk Tea
+    Normal Ice
+  1x L-Green Milk Tea
+    Normal Ice
+
+សរុបបឋម / Subtotal        $7.78
+សរុប / TOTAL (USD)        $7.78
+សរុប / TOTAL (KHR)        ៛31,900
+ប្រាក់ទទួល / Amount Received (USD)        $7.78
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+/Exchange Rate $1 = KHR 4100 ៛
+
+44
+លេខរង់ចាំ/TICKET
+How was your experience today?
+
+Thank you, please come back again.
+Wifi: TubeCoffee@tpl
+
+Powered by Monakom Technology

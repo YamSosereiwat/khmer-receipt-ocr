@@ -1,0 +1,25 @@
+Ahsora World
+
+587 Oknha Kleang Moeung St.(70).
+Phnom Penh 12105
+
+Invoice No : INV/1538735
+Date : 2025-03-08 12:19:44
+Cashier
+Tel :
+Customer
+Address :
+Tel :
+
+Product Unit Price Quantity Subtotal
+1.
+KHM03
+Black        $18.00      1      (8%)$16.56
+(S)
+
+Total Items                          1.00
+Total (USD)                          $18.00
+Total Discount (8%)                  $1.44
+Grand Total (USD)                    $16.56
+Grand Total (KHR)                    67,896
+Paid by: Cash                        $16.56

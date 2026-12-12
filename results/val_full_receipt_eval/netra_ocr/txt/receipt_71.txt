@@ -1,0 +1,99 @@
+HOI The
+កាវ៉ាណាកយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+តារាណាកយ កាហ្វេ ភីធីអ៊ុ អលធខ
+លេខអត្តសញ្ញាណកម្ម
+: L001-104016310
+(VATTIN)
+#អាគារលេខ
+ភូមិត្រពាំងឈូក
+២០០៤
+៣០៣១
+ផ្លូវ
+សង្កាត់អូរបែកក្អម
+រាជធានីភ្នំពេញ
+នីភ្នំពេញ
+ខណ្ឌសែនសុខ
+0872151
+រិក្កយបត្រ
+INVOICE
+/ COMMERCIAL INVO
+សាខា
+សាខា / Store
+Store
+= REACHTHEANY
+កាលបរិច្ឆេទ
+PM
+/
+14:23 PN
+' Date
+. 27/11/2026
+អ្នកគិតលុយ
+./
+Cashier
+Morning
+វិក្កយបត្រ
+/'
+"Invoice
+RTN0090717
+Number
+ប្រភេទកម្មង់
+/
+Order
+: Dineln
+Type
+WALK-IN
+មុខទំនិញ
+ចំនួន
+តម្លៃ
+សរុប
+Item
+Total
+Name
+Qty
+Price
+Golden
+$2 00
+Bubble
+Milk
+1
+Tea
+$2 00
+S
+10096
+Normal
+@-@
+Ice
+សរុបបឋម / Subtotal
+Subtotal
+$2.00
+សរុបបឋម
+(USD)
+TOTAL
+$2.00
+សរុប /
+(KHR)
+សរុប / TOTAL
+TOTAL
+/ T
+៖8 ,200
+សរុប
+Received
+Amount R
+/ A
+$2.00
+ប្រាក់ទទួល
+(Phillip)
+តម្លៃរួមបញ្ចូលទាំងអាករ
+) /lnol.
+I. VAT
+AT 10%អត្រាប្តូរប្រាក់
+Exchange Rate $1
+$1 = KHR 4100
+/Exchange R
+KHR 4100
+37
+លេខរង់ចាំ/TICKET
+Fniov 300MB Fast Speed Interne
+Enjoy 300MB Fast Speed Interne
+Tharik you and see you again soonl
+Powered by Monakom Technology

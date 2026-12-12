@@ -1,0 +1,27 @@
+Asiata Café
+Your Everyday Shine
+
+អតិថិជន៖
+អាស័ដ្ឋាន៖ លើកដែក ខេត្តកណ្តាល
+លេខទូរស័ព្ទ៖
+លេខ៖ កណ្តាល-លើកដែក
+កាលបរិច្ឆេទ៖ 25-Oct-26
+
+No.   Description       Unit Price     Kilogram (Kg)    Total
+1     Elegant           $ 15.00        5                $ 75.00
+2     ថែម               $ -            0                $ -
+3     Delivery (VET)    $ -            1                $ -
+4                                                         $ -
+
+10-Sep   2      14-Oct   6+1
+19-Sep   4      25-Oct   5
+24-Sep   4+1
+30-Sep   4
+7-Oct    6+1
+7-Oct    4
+
+Grand Total ($)          $ 75.00
+Grand Total (KHR)        Riel 303,750
+Exchange rate $1 = 4,050
+
+Seller          Delivery          Buyer

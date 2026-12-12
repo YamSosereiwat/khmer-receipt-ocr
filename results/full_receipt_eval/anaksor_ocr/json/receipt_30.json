@@ -1,0 +1,29 @@
+{
+  "model_name": "anaksor_ocr",
+  "source_image": "receipt_30.png",
+  "language": "khm",
+  "text": "A2\n\nPlease Check Bill\nDate: 29 October 2026 13:56:10\nBill Check No.:2610202600008-1\nCashier\nNo Customer:2 Dine In\n\n1 x Lunch Set A (Salad) 1$ 1 1.00\n1 x Lunch Set A (Tofu) 1$ 1 1.00\n2 x Lunch Set (Green Tea) 2 1.00\n0.5$\n1 x 172. Japanese Hamburg 1 5.50\nSteak\n1 x 230. Okonomiyaki (Half 1 3.90\nsize)\n1 x 157. Fried Mackerel with 1 5.90\nTartar Sauce\n\nITEMS: 7\n\n18.30\nTotal (USD) $18.30\nTotal (RIEL) R73,200.00\nExchange Rates R4,000.00",
+  "lines": [
+    "A2",
+    "Please Check Bill",
+    "Date: 29 October 2026 13:56:10",
+    "Bill Check No.:2610202600008-1",
+    "Cashier",
+    "No Customer:2 Dine In",
+    "1 x Lunch Set A (Salad) 1$ 1 1.00",
+    "1 x Lunch Set A (Tofu) 1$ 1 1.00",
+    "2 x Lunch Set (Green Tea) 2 1.00",
+    "0.5$",
+    "1 x 172. Japanese Hamburg 1 5.50",
+    "Steak",
+    "1 x 230. Okonomiyaki (Half 1 3.90",
+    "size)",
+    "1 x 157. Fried Mackerel with 1 5.90",
+    "Tartar Sauce",
+    "ITEMS: 7",
+    "18.30",
+    "Total (USD) $18.30",
+    "Total (RIEL) R73,200.00",
+    "Exchange Rates R4,000.00"
+  ]
+}

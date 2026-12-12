@@ -1,0 +1,41 @@
+TUBE COFFEE
+ស៊ីអេសអូ កាហ្វេ
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440
+#570AE0, St.1, Sangkat Chbar Ampov2, Khan
+Meanchey, Phnom Penh.
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store : Chbar Ampov
+កាលបរិច្ឆេទ / Date : 25/10/2026 15:25 PM
+អ្នកគិតលុយ / Cashier :
+វិក្កយបត្រ / Invoice Number : INV0103504
+ប្រភេទកម្ម៉ង់ / Order Type : DineIn
+
+IN
+
+..............................................................
+មុខទំនិញ        តម្លៃ        ចំនួន        សរុប
+Item Name        Price        Qty        Total
+Matcha Cream        $2.43        1        $2.43
+  M • Normal Sweet •
+  Normal Ice
+..............................................................
+សរុបរង / Subtotal        $2.43
+..............................................................
+សរុប / TOTAL (USD)        $2.43
+សរុប / TOTAL (KHR)        ៛10,000
+..............................................................
+ប្រាក់ទទួល / Amount Received (USD)        $3.00
+ប្រាក់អាប់ / Change Given (USD)        $0.57
+ប្រាក់អាប់ / Change Given (KHR)        ៛2,300
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+/Exchange Rate $1 = KHR 4100 ៛
+
+41
+លេខរង់ចាំ/TICKET
+How was your experience today?
+
+Thank you, please come back again.
+Wifi: TubecoffeeCAP
+
+Powered by Monakom Technology

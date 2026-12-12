@@ -1,0 +1,6 @@
+Model: anaksor_ocr
+Split: validation_Full_Receipts (unmatched receipt_1.png excluded)
+Fine-tuned: No (pretrained weights only)
+Validation CER: 0.2398 (23.98%)
+Validation WER: 0.3671 (36.71%)
+Evaluated samples: 14

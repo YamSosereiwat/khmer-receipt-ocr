@@ -1,0 +1,89 @@
+Get Coffee Toul Kork
+
+
+
+ORDER #
+
+0050
+
+
+
+Date / កាលបរិច្ឆេទ:
+
+12/3/2026 09:20 AM
+
+Register / ម៉ាស៊ីនគិតលុយ:
+
+POS-TK #2
+
+Payment / បង់ប្រាក់:
+
+KHQR
+
+
+
+Order No. / លេខបញ្ជាទិញ:
+
+POS1000000027-0050
+
+Served by / បម្រើដោយ:
+
+Morning Shift TK
+
+Dine type / ប្រភេទ:
+
+Takeaway
+
+
+
+មុខទំនិញ / ITEMS
+
+DESCRIPTION QTY UNIT SUBTOTAL
+
+PRICE
+
+
+
+LATTE 1 $1.25 $1.25
+
+DRINK TYPE: ICE
+
+Sugar Level: 0%
+
+
+
+COFFEE CREAM (គ្រីមអំបិល) 1 $1.50 $1.50
+
+Sugar Level: 50%
+
+
+
+SUMMARY
+
+
+
+Total 2.75 USD
+
+Amount due 11,000 KHR
+
+
+
+ប្រាក់ទទួល 11,000 KHR
+
+Amount received 2.75 USD
+
+
+
+ប្រាក់ត្រឡប់ 0 KHR
+
+Change 0 USD
+
+
+
+Rate: 1 USD = 4,000 KHR
+
+
+
+Powered by NIX Business Technologies
+
+Thank you!

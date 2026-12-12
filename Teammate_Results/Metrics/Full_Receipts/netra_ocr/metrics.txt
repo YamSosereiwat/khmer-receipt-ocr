@@ -1,0 +1,5 @@
+Model: netra_ocr
+Fine-tuned: No (pretrained weights only)
+Full-receipt CER: 0.6295 (62.95%)
+Full-receipt WER: 0.9204 (92.04%)
+Evaluated samples: 14
