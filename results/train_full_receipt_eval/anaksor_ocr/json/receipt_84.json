@@ -1,0 +1,9 @@
+{
+  "model_name": "anaksor_ocr",
+  "source_image": "receipt_84.jpeg",
+  "language": "khm",
+  "text": "",
+  "lines": [],
+  "status": "error",
+  "error": "RuntimeError: Anaksor OCR dependencies are missing. Run scripts/anaksor_ocr/setup.ps1 or setup.sh."
+}

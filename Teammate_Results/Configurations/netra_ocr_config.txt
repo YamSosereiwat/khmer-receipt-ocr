@@ -1,0 +1,6 @@
+OCR system and model name: netra_ocr
+Model or API version: netra-ocr=1.4.0
+Supported recognition languages used: khm
+OCR configuration parameters: detector=yolo, save_debug=False, HF_HOME=models/netra_ocr
+Image preprocessing settings: None (raw images from data\test_images; text normalized via src/receipt_parser.py)
+Operating environment and relevant dependencies: Windows 11 (AMD64), Python 3.13.1, pytesseract=0.3.13, jiwer=4.0.0, Pillow=13.0.0, torch=2.15.0

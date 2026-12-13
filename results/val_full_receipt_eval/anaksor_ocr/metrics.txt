@@ -1,4 +1,5 @@
-Model: anaksor_ocr
+﻿Model: anaksor_ocr
+Model Version: anaksor-ocr=0.1.4
 Split: validation_Full_Receipts (unmatched receipt_1.png excluded)
 Fine-tuned: No (pretrained weights only)
 Validation CER: 0.2398 (23.98%)

@@ -1,0 +1,9 @@
+{
+  "model_name": "netra_ocr",
+  "source_image": "receipt_88.jpeg",
+  "language": "khm",
+  "text": "",
+  "lines": [],
+  "status": "error",
+  "error": "RuntimeError: Netra-OCR dependencies are missing. Run scripts/netra_ocr/setup.ps1 or setup.sh."
+}

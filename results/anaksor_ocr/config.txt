@@ -1,5 +1,5 @@
-OCR system and model name: anaksor_ocr
-Model or API version: anaksor=not installed
+﻿OCR system and model name: anaksor_ocr
+Model or API version: anaksor-ocr=0.1.4
 Supported recognition languages used: khm
 OCR configuration parameters: device=auto, backend=torch, ANAKSOR_WEIGHTS_DIR=models/anaksor_ocr
 Image preprocessing settings: None (raw images from data\test_images; text normalized via src/receipt_parser.py)

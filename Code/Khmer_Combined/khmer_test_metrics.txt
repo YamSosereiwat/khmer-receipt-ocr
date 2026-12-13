@@ -1,0 +1,3 @@
+Test receipts: 14
+Khmer NLP CER: 0.5664 (56.64%)
+Khmer NLP WER: 0.7491 (74.91%)

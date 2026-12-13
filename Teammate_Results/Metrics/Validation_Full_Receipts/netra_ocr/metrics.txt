@@ -1,4 +1,6 @@
-Model: netra_ocr
+﻿Model: netra_ocr
+Model Version: netra-ocr=1.4.0
+Model Version: netra-ocr=1.4.0
 Split: validation_Full_Receipts (unmatched receipt_1.png excluded)
 Fine-tuned: No (pretrained weights only)
 Validation CER: 0.6599 (65.99%)
