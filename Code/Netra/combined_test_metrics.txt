@@ -1,0 +1,3 @@
+Test receipts: 14
+Combined NLP CER: 0.5659 (56.59%)
+Combined NLP WER: 0.7467 (74.67%)

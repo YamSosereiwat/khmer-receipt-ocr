@@ -1,0 +1,60 @@
+SUNDAY52D
+Address. 222 Straat 500 Sanakat Phnom Penh
+Address: 223C, Street 598, Sangkat Phnom Penn
+Khan Sen Sok. Phnom Penh.
+Thmey, Khan Sen Sok, Phnom Ponh
+Tel: 087417204
+Customer default
+Customer
+Customer detauit
+Seller
+10-11-2026, 16:01
+Sale Date
+.
+B26111307
+Invoice No
+Disc Amount
+Otv Price . Disc Amount
+Qty Price
+# Description
+# Description Morical Qty Price Disc Amoun
+10.5
+10.5
+1
+Bb white Shirt
+ltems Purchase : 1 (Qty : 1 )
+Items Purchase
+$ 10.5
+($):
+Sub-Total
+សរុប
+$ 0
+($) :
+Disc. (0% )
+បញ្ចុះតម្លៃ
+$ 10.5
+($) :
+Grand Total
+សរុបរួម
+& 43,050
+(6) :
+Grand Total
+សរុបរួម
+$ 12.2
+($) :
+ក់ទទួល Received
+ប្រាក់ទទួល Receivea
+# 50,000
+(c) :
+ក់ទទួល Recoived
+ប្រាក់ទទួល Recoiveu
+$ 1 .7
+($) :
+Change
+ប្រាក់អាប់ Change
+# 6,950
+(៩) :
+Change
+ប្រាក់អាប់ Change
+បញ្ជាក់ : ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្តូរវិញបានទេ
+បញ្ជាក់ : ទំនុញគេ -

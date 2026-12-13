@@ -1,0 +1,44 @@
+SUNDAY52B
+Address: 223C, Street 598, Sangkat Phnom n Penh
+
+Thmey, Khan Sen Sok, Phnom Penh.
+
+Tel: 087417204
+
+Customer
+Seller
+Sale Date
+Invoice No
+# Description
+Bb white e Shirt
+
+Customer default
+
+10-11-2026, 16:01
+B26111307
+
+Qty Price
+
+។
+
+10.5
+
+Disc Amount
+10.5
+
+សរុប
+បញ្ចុៈតម្លៃ
+សរុបរួម
+សរុបរួម
+
+Items Purchase : 1 (Qty : 1)
+Sub-Total ($) : $ 10.5
+Disc. (0%) ($) : $0
+Grand Total ($) : $ 10.5
+Grand Total ($) : ៛ 43,050
+ប្រាក់ទទួល Received ($) : $ 12.2
+ប្រាក់ទទួល Received (f) : $ 50,000
+ប្រាក់អាប់ Change ($) : $ 1.7
+ប្រាក់អាប់ Change ($) : ៛ 6,950
+
+បញ្ជាក់ ; ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្លូរវិញបានទេ

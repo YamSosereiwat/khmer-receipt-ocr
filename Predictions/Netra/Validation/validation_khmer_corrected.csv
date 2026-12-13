@@ -1,0 +1,653 @@
+﻿receipt,image,ground_truth,prediction,correction_count
+receipt_15,data/validation_Full_Receipts/images/receipt_15.png,"PSC
+Your Food & Drink Station
+VAT TIN : K008-902103502
+ទីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ខណ្ឌទួលគោក រាជធានីភ្នំពេញ
+Location: No59, St608, Boeung Kok2 Commune, Toul Kork
+District, Phnom Penh
+Hotline:
+
+លេខរៀង #12          វិក្កយបត្រ          TK.261026-010
+
+អតិថិជន
+លេខតុ : Outside Table :          ថ្ងៃលក់ : 26-10-2026, 09:14
+Table 4
+អ្នកដឹក:
+
+# បរិយាយ                ចំនួន  តម្លៃ  បញ្ចុះ  សរុប
+1  កាហ្វេឡាតេក្តៅ         1     2.5    -     2.5
+2  + ផ្អែម 25%            1     0      -     0
+3  កាហ្វេឡាតេ            2     3      30%   4.2
+4  + ផ្អែម 50%            2     0      -     0
+5  បាយមាន់ចៀន            1     4      30%   2.8
+6  បាយមាន់ហែណាំ          2     4.5    30%   6.3
+
+សរុប ($)                          :          $ 21.5
+បញ្ចុះតម្លៃ (0%) ($)               :          $ 5.7
+ពន្ធអាករ ($) 10%                  :          $ 0.00
+សរុបរួមអាករ ($)                   :          $ 15.8
+សរុបរួមអាករ (៛)                   :          ៛ 64,780
+
+Wi-Fi: PSC608-floor1 | Password: psc608@608
+អត្រាប្តូរប្រាក់ :1$ = 4,100 ៛
+សូមអរគុណ!
+Payment Methods:
+Bank: 15.8 (Bank: ABA bank)","poc Yuur Faud $ Conk Stattan VATIN : K008.902103502 ទីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ខណ្ឌទួលគោក រាជធានីភ្នំពេញ Location: No59, 5t608, Boeung Kok2 Commune, Toul Kork District. Phnom Penh Hotline: លេខរៀង #12 វិក្កយបត្រ TK.261026-010 អតិថិជន អ្នក លក់ ថ្ងៃលក់ 26-10-2026, 09:14 26-10-2026, 09:14 លេខតុ Outside Table Table 4 អ្នកដឹក ចំនួន តម្លៃ បញ្ចុះ # បរិយាយ សរុប បញ្ចុះ 2.5 2.5 1 កាហ្វេឡាតេក្តេវ 1 ០ 1 ០ 2 + ផ្អែម 25% 4.2 30% 2 3 3 កាហ្វេឡាតេ ០ ០ 2 4 + ផ្អែម 50% 4 + ផ្ទៃម 50% បាយមាន់ចៀន 30% 2.8 4 1 5 បាយមាន់ហៃណាំ 6.3 , 4.5 30% 2 6 $ 21 .5 សរុប ($) $ 5.7 $ បញ្ចុះតម្លៃ (0%) ($) $ 0.00 ពនអាករ ($) 10% ពន្ធអាករ ($) 10% . ) 15,8 $ សរុបរួមអាករ ($) 64 ,780 $ សរុបរួមអាករ (វ) psc608@608 Password. Wi-Fi: PSC608-floor1 អត្រាប្តូរប្រាក់ :1$ = 4,100 = $ :1$ សូមអរគុណ! Methods: Payment Remain : bank) ABA ( Bank, Bank 15",3
+receipt_19,data/validation_Full_Receipts/images/receipt_19.png,"PSC
+Your Food & Drink Station
+VAT TIN : K008-902103502
+ទីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ខណ្ឌទួលគោក រាជធានីភ្នំពេញ
+Location: No59, St608, Boeung Kok2 Commune, Toul Kork
+District, Phnom Penh
+Hotline:
+
+លេខរៀង #20          វិក្កយបត្រ          TK.261026-017
+
+អតិថិជន
+លេខតុ : Outside Table :          ថ្ងៃលក់ : 26-10-2026, 11:34
+Table 4
+អ្នកដឹក:
+
+# បរិយាយ                ចំនួន  តម្លៃ  បញ្ចុះ  សរុប
+1  បង្អែមចាហ៊ួយ          2     0.6    -     1.2
+2  ឆាក្តៅមាន់ អត់យកហឹរ   1     6      30%   4.2
+3  + សាច់មាន់            1     0      -     0
+4  សម្លប្រហើរទំពាំង       1     5.5    30%   3.85
+5  + ត្រីកែ              1     0      -     0
+6  បាយសមួយឆ្នាំង         1     1.25   -     1.25
+
+សរុប ($)                          :          $ 13.95
+បញ្ចុះតម្លៃ (0%) ($)               :          $ 3.45
+ពន្ធអាករ ($) 10%                  :          $ 0.00
+សរុបរួមអាករ ($)                   :          $ 10.5
+សរុបរួមអាករ (៛)                   :          ៛ 43,050
+
+Wi-Fi: PSC608-floor1 | Password: psc608@608
+អត្រាប្តូរប្រាក់ :1$ = 4,100 ៛
+សូមអរគុណ!
+Payment Methods:
+Bank: 10.5 (Bank: ABA bank)","poc Yuar Foud & Dunk Station VATIN : K008.902103502 ទីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ខណទលគោក រាជធានីកំពេញ ទតាង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ខណ្ឌទួលគោក រាជធានីភ្នំពេញ Location: No59,""St608, Boeuna Kok2 Commune. Toul Kork Location: No59, St608, Boeung Kok2 Commune, Toul Kork Districty Phnom Penh Hotline' វិក្កយបត្រ លេខរៀង #20 TK.261026-017 អតិថិជនៈ អ្នក លក់ លេខត្វៈ Outside Table ថ្ងៃលក : 26 10-2026, 11:34 Table 4 អ្នកដឹក # បរិយាយ ចំនួន តម្លៃ បញ្ចុះ ចំនួន តម្លៃ បញ្ចុះ ថា សរុប ចំនួន តម្លៃ សរុប បង្អែមចាហ៊ួយ Spitan 2 . 0.6 1 0.6 2 1.2 ឆាក្តៅមាន់ អត់យកហឺរ 2 1 6 30% 4.2 + សាច់មាន់ 1 ០ ០ សម្លរប្រហើរទំពាំង 4 1 5.5 30% 3.85 5 + ត្រីកែ 7 ០ ០ បាយសមួយឆ្នាំង 6 1.25 1 1.25 សរុប ($) $ 13.95 បញ្ចុះតម្លៃ (0%) ($) $ 3.45 $ 0.00 ពន្ធអាករ ($) 10% $ 10.5 សរុបរួមអាករ ($) $ 43, 43,050 សរុបរួមអាករ (វ) W-Fi: PSC608-floor1 I Password: psc608@60 អត្រាប្តូរប្រាក់ :1$ = 4,100 អ សូមអរគុណ! Payment Methods: Remain : Bank: 10.5 ( Bank: ABA bank)",1
+receipt_2,data/validation_Full_Receipts/images/receipt_2.png,"វិក័យប័ត្រ
+INVOICE
+
+Customer ID : CASH                Invoice N° : IN00152428
+Ganeral Customer                  Date Time : 24-09-2026 13:06
+                                  Cashier : [REDACTED]
+
+N° Description                          Qty    Price    Amount
+1 សាប៊ូទឹកOraកុលាប 3l ORA Kolab
+  3l                                    1      5.800    5.80
+2 សាប៊ូដុសខ្លួនShokubutsu Clean
+  Fersh Orange 900ml
+  Shokubutsu Clean Fersh
+  Orange 900ml                          1      7.900    7.90
+3 សាប៊ូកក់សក់ហេដអេនស៊ូលឌីពណ៌ឈុូក
+  720ml head&shoulders
+  anti-dandruff shampoo
+  smooth&silky 720ml                    1      6.800    6.80
+4 ទឹកដោះគោSo Natural Daily Milk
+  Full Cream ម្តុំ1L So Natural
+  Daily Milk Full Cream 1L 1x12         1      2.500    2.50
+5 ទឺកអប់ម្លិះដបតូច 8ml Ahsan
+  Perfumes Altar Full 8ml           1      2.250    2.25
+6 ថង់ 200R                              1      0.050    0.05
+
+Total Qty        Grand Total Dollar                      $25.30
+6                Grand Total Riel                    R 101,200
+                 Cash Receive                           $27.50
+                 Change                                  $2.20
+                 Thank you ! Please come again
+                 ទំនិញលក់ហើយមិនអាចប្តូរវិញបានទេ
+                 Goods sold are not returnable","វិភ័យប័ត្រ INVOICE INOO152428 INVOICC No . INOO152428 Customer ID . CASH Involce N' Date Time 24-09-2026 13 06 Ganeral Customer Cashier mount No ' pascription <unk> , and a "" ( 19700 's mount - រាជធា (*] ) , 1 សាប៊ូទឹកOraកុលាប 31 ORA Kolab 11 . 5 800 5 80 1 លរថយន្តហោះរបស់ Jiu Sturanoid 3! ១ សាប៊ូវិធីសន្និនShokubulsu Clean 7 900 % . It 7 90 2 សាប៊ូថុសខ្លួនShokubulsu Clean Fersh Orange 900ការ Shokubutsu Clean Fersh Orange 900ml 3 សាប៊ូកក់សក់ហេតុអេនស៊ូបេរឌីពណ៌ @-@$00 6 80 1 បេរក 720nil head&shoulders anti-dandruff shampoo smooth&silky?720ml 4 ទឹកដោះគោSo Naliral Daily Milh 2 500 2 50 1 . 4 ទឹកដោះគោ50 Nauiral Daily IVIII Full Cream ខែ វ 1 L So Natural Daily Milk Full Cream 1 L. 1x12 5 ទឹកអប់ម្លិះដបតូច 8ml Ahsan 250 25 1 . Perfumes Altar Full 8mi 6 ថង់ 200R 050 05 11 . 6 ចង់ 200R $25 30 I Dollar Grand T Total Qty R 10 1 , 200 ,200 10 ,6 r Riel Grand Tol $27 50 Cash Receive Cash Re $20 Change again Thank vou 1 Please Thank you I come របាយដោ ចនិញ196 Tairize HI , GISTALY usstlin returnable Goodsold not Goods are",0
+receipt_32,data/validation_Full_Receipts/images/receipt_32.png,"MP មានពេជ្រ ម៉ាត
+MP MEANPECH MART
+លេខអត្តសញ្ញាណកម្ម អតប: E108-25000000156
+St.No21 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង
+
+វិក្កយបត្រ Invoice
+អតិថិជន/ Customer:    លេខវិក្កយបត្រ
+Invoice Number    000126
+កាលបរិច្ឆេទ/ Date:2026-10-29 10:34:15 AM
+
+ល.រ  បរិយាយ              បរិមាណ   តម្លៃឯកតា   តម្លៃសរុប
+No   Description          Quantity  Unit Price  Total Price
+1 រាយម៉ាស់miss0497       2 បន្ទះ    3000.00 ៛   6000.00 ៛
+2 COSY80-2g              1 កញ្ចប់   2500.00 ៛   2500.00 ៛
+3 ទឹកដោះគោSo             1 ដប      10000.00 ៛  10000.00 ៛
+  Natural1734
+4 ទឹកដោះគោINDOMILK71      1 ថង់     9000.00 ៛   9000.00 ៛
+  15
+5 មីmidas2383           1 កញ្ចប់   1000.00 ៛   1000.00 ៛
+6 នំបុ័ងសាំងវិចគៀបប័រ(      1 ប្រអប់   6500.00 ៛   6500.00 ៛
+  ក្រែម)
+7 សាប៊ូបោកទឹកOra1642     1 ដប      20000.00 ៛  20000.00 ៛
+
+សរុប                                    55,000.00 ៛
+បញ្ចុះតម្លៃ                               0.00 ៛
+សរុបរួម                                  55,000.00 ៛
+                                         $13.75
+ប្រាក់ទទួល                               0.00 $
+                                         55000 ៛
+ប្រាក់អាប់                               0.00 $
+ប្រាក់អាប់                               0.00 ៛
+អត្រាប្តូរប្រាក់/ Exchange rate: 0.00025 $
+*000126*","M P មានពេជ្រោគ MP MEANPECH MART លេខអត្តសញ្ញាណកម្ម អគឋៈ E108-250156 St.No21 ភូមិកោះខេល ឃុំកោះខែល ស្រុកស្អាង នៅ Tel: វិក្កយបត្រ្ក Invoice លេខវិក័យប័ត្រ ១០០126 អតិថិជន/ Customer: 000126 Invoice Number កាលបរិច្ឆេទ/ Date:2026-10-29 10:34:15 AM ការប្រកួតប្រជែង tralingther គេប៉ុន្តែទេ attery Che Riman ) , but 1116 a thand the ( 19 ) and the , 6000.00 $ រា ឃម៉ាស៣នៃ$0497 3000,00 $ 2 ប ន្ទះ 1 2500.00 $ 2500.00 1 កញ្ចប់ 2 COSY80-2g 10.00 3 ដោះគោ So 1 ដប ន Natural1 734 9000.00 9000.00 $ 4 ដោះគោរគោINDOMILK71 ដំ 4 15 5 មីmidas2383 1000.00 $ 1000.00 $ 1 កញ្ចប់ 6 នំប៉័ងសាំងវិចគៀបប៊ឺរ 1 ប្រអប់ 6500.00 6500.00 ក្រែម) 7 សាប៊ូបោកទឹកOra1642 1 ដ វេ 20.00 2000.00 55,000.00 សរុប 0.00 $ បញ្ចុះតម្លៃ 55,000.00 សរបរម $13.75 របាក់ទទល 0 .00 $ 55000 របាក់អាប់ 0.00 $ 0.00 $ របាក់អាប់ អត្រាប្តូរប្រាក់/ Exchange rate: 0.00025 $ សរុប(បូកបញ្ចូលអាករ)។ សូមផ្ទៀងផ្ទាត់ឥវ៉ាន់ឲ្យបានគ្រប់ចំនួន បើខ្វះខាតក្រោយចាកចេញ ) យើង ខ្ញុំ មិន ទទួលខុសត្រូវឡើយ ។ -ទំនិញទំ ពាហើយម៉នអាច ដូរយកលុយវិញ បាន ទេ ។",0
+receipt_33,data/validation_Full_Receipts/images/receipt_33.png,"TUBE COFFEE
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : E008-2400003182
+1618, National Road 6, Sangkat Prek Leap, Khan
+Chroy Changvar, Phnom Penh
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store : Prek Leap
+កាលបរិច្ឆេទ / Date : 27/10/2026 15:29 PM
+អ្នកគិតលុយ / Cashier :
+វិក្កយបត្រ / Invoice Number : INV0158769
+ប្រភេទកម្ម៉ង់ / Order Type : Delivery
+
+WOWNOW
+43
+
+មុខទំនិញ        តម្លៃ        ចំនួន        សរុប
+Item Name        Price        Qty        Total
+X2 Iced Thnol Coffee WN        $3.89        1        $3.89
+  1x L-Iced Thnol
+  Coffee
+    No Sweet •
+    Normal Ice
+  1x L-Iced Thnol
+  Coffee
+    No Sweet •
+    Normal Ice
+X2 Green Milk Tea WN        $3.89        1        $3.89
+  1x L-Green Milk Tea
+    Normal Ice
+  1x L-Green Milk Tea
+    Normal Ice
+
+សរុបបឋម / Subtotal        $7.78
+សរុប / TOTAL (USD)        $7.78
+សរុប / TOTAL (KHR)        ៛31,900
+ប្រាក់ទទួល / Amount Received (USD)        $7.78
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+/Exchange Rate $1 = KHR 4100 ៛
+
+44
+លេខរង់ចាំ/TICKET
+How was your experience today?
+
+Thank you, please come back again.
+Wifi: TubeCoffee@tpl
+
+Powered by Monakom Technology","TUBE COFFEE ធីអេចអេសអិម ខហ្វី លេខអត្តសញ្ញាណកម្ម (VAITIN) : E008-2403182 1619 ""ឧស្សាហកម្ម (Vattin) : E008=2403182 1618, National Reval IIN) , E008-2403182 1918, National Road 6, Sangkat Prekin . attonal Road 6, Sangkal Prek Loap, Khani Chroy Changvar, Phnom Penh វឌ្ឍយប់ព្រ / COMMERCIAL INVOICE សាម៉ា / Store សាមា / Store Prok teap កាលបរិច្ឆេទ / Date 27/10/2026 16129 PM អ្នកគិតលុយ / Cashler វិក្កយបត្រ / Invoica Numbe វត្តយបត្រ / Involco Number -INVO158769 ប្រភេទកម្មង់ / Order(Type) Delivery wownow 43 មុខទំនិញ តម្លៃ ចំនួន សរុប Item Name Price . iQty ""Tokal X2 lood Thnol Coffue $3 B9 1"" $3.89"" WN ( 1xt-Iced Thnol L Cofrea . ""No Sweet . Normal Ice Ix Liead Thnol I. Coffee . No Sweet , Normal Ice X2 Green MIIK Tea WN $3 891 1 $3 83 89 In 1x L-Green Milk Tea Normallice II 18 L-Green Milk Tea . Her Norrnal Ice, សរុបបឋម / Subtotal Subtotali llo $7.7E. សរុបបឋម ITOTAL (USD) សរុប / TOTAI $78, /.TOTAL (KHR), សម្រាប់ ATOTAL ) ៖ 131,900 សរុប . Racalved, (USD) C. A Amounti ប្រាក់ទទួល $7,78 តម្លៃរូបបញ្ចូលទាំងអាករ ""/Incl. VAT 10%អត្រាប្តូរប្រាក់ /Exchango Rares $1 = KHR 44100 1 44 លេខាងចាំ/ HCKET axperioncel litouayp frow ""Was syour back plansid looman = Thank , you . ragain Tuboc offaewrpl Wifi . Monakom Technology lipy powered",0
+receipt_48,data/validation_Full_Receipts/images/receipt_48.jpeg,"AEON
+ទិក្កយបត្រ / Commercial Invoice
+(L001-107016060)
+Phnom Penh Store
+(+855) 23 988 055
+Shopping Hours 8 AM - 10 PM
+
+Product          Qty    Price    Total
+4897036696361
+ភេសជ្ជះប៉ូវកម្លាំង       1      1.70     1.70
+Item promo 01.30                 -0.40
+6841002431704    1      0.50     0.50
+ទឹកពិសាវីតាល 1500ML
+TOTAL (USD)                      1.80$
+TOTAL (KHR)                      7,500៛
+RECEIVED PAYMENT:
+ABA QR:8800040000000000          1.80
+Trace No: 867576
+CHANGE($):                       0.00
+
+Exchange Rate 1USD = 4150 Riel
+TOTAL NUMBER OF ITEM SOLD:       2
+Date: 14/11/2026 16:54
+Store: C1001
+(Included VAT)
+Thank You!","/EDN ក្អែ(របបត្រធម្មតា / Commorcial Involce ក្រុមហ៊ុនអ៉ីអន(ខេមបូឌា)(L001-1070160) ផ្សារទំនើប អ៉ីអនភ្នំពេញ / Phnom Penh Store Store ផ្សារទំនើប # ១៣២,ផ្លូវសុធារស,សង្កាត់ទន្លេបាសាក់ At ខណ្ឌចំការមន ភ្នំពេញ (+855) 23 988 055 055 ភ្នំពេញ (+855) ម៉ោងបើកលក់ Shopping Hours 8 AM - 10 PM បរិមាណ តម្លៃឯកតា តម្លៃសរុប បរិមាណ តម្លៃឯកតា ផលិតផល Total price Cty procuct 1 ,70 1 .70 4897036696361 1 . តេសជ្ជះប៉ូវកម្លាំង -0 , 40 flem prono @1 ,30 0 .50 0 , 50 6040024317(14 1 ទឹកពីសាវីតាល់ 1 500ML 1 .80$ តម្លៃសរុបរួម TOTAL (JSD) 7 ,500s តម្លៃសរុបរួម TOTAL (<HR) ទឹកប្រាក់ទទួល RECEIVED PAYMENT ទឹកប្រាក់ទទួល RECEMED PANDOO 1 , 80 A3A OR : 8800040 race No: 867576 ០.០០ ទឹកប្រាក់អាប់ CHANGE(S nae Rate 1USD = 41 50 Riel › អត្រាប្តូរប្រាក់រE› Change Rate 1USD = 4150 Rie makiExchande Rate 1USD = 41 50 Riel សរុបចំនួន លក់ MBER OF ITEM SOLD: 2 TAL NUMBER OF ITEM SOLD TOTAL NUMBER UN1126 16.54 = Date: 14/112026 16:54 to 1 41112026 16:54 កាលបរិច្ឆេទ Date: 14112017 (CC ny Store: 01001 ហាង Store: C100221 អរិកយមាត្រ 0040221 លេខរៀងវិក្កយបត្រ 004022nek លេខរៀងវិក្កយបត្រ UULDC 190 @,@ 0568028 BD Vicheka ដល់ក 0365038 Bo Vicheka បុគ្គលិក សរុបនិងរួមទាំងអាករ (Included VOD សរុបគតិរួម រាប់ការគាំទ្រ ! ThankYou! - អរគុណសម្រាប់ការគាំទ្រ ! Tha",0
+receipt_53,data/validation_Full_Receipts/images/receipt_53.jpeg,"DECATHLON
+Decathlon Sen Sok (AEON II)
+L001-104006935
+
+Original
+លេខវិក្កយបត្រ / Invoice 1884101/0315667
+Loyalty Card Number:
+Product          Qty.    Price    Total
+SPORT BAG 55L ESSEN                  14.99
+4335746
+Serial Number: 000000837404
+
+សរុប / Total (USD)                   14.99
+សរុប / Total (KHR)                   61459.00
+Total qty. 1 articles
+QR Payment                           14.99
+
+TID: 59410018
+APV: 140896
+PAYMENT TYPE: ABA PAY
+Breakdown    Base    TAX
+10.00%       13.63   1.36
+2026-11-21 09:46 Till 101
+701884
+Exchange rate $1.00 = KHR4100","Q7 DECATHLON វក្កយបត្រធម្មតា ឧបម ស្ថិតធីង ហ្គូដស៍""អ៉ីលធីឌី 5925 ហដស៍ អ៉ីលធីឌី ខេមបូ ស្តុតផង សកម្មភាព ធនាគា *១៩និង២០ អគារExchangeSquare អាសយដ្ឋាន -#១៩និង២០ អគា អាសយដ្ឋានៈ #១៩៩៨២០១៣ ជាន់ទី១៦ ផ្លូវលេខ១០៦ ភូមិ២៧ក្កាតារា ១ ខណដូនពេញ រាជធានីភ្នំពេញ លេខអត្តសញ្ញាណ ខណ្ឌដូនពេញ រាជធានីភ្នំពេញ លេខអត្តសញ្ញាណ "" កម្មសារពើពន្ធ៖ L001-104006935 "" កម្មសារពើពន្ធ៖ LOO Sen Sok (AEON II ) Decathlon Se Decathlon Sen Sok (AEON II ) (+855) 070 222 495 ទូរស័ព្ទៈ ទូរស័ព្ទៈ (+855) 070 222 495 Original e-1884101/0315667 លេខវិក្កយបត្រ លេខវិក្កយបត្រ / I Invoice(1884101/03156bl Loyalty Card Loyalty Card Number ( Staress ) = Loyalty Card NullDer សរុប តម្លៃ ចំនួន ផលិតផល Total Price Qty, product 5L ESSEN PORT BAG 55L ESSEN SPORT BA 14 , 9 4335746 0837404 al Number: 0 Serial Numbe 14 ,09 tal (DSD, with Ital ( សរុប 61450 ,00 motal (XILL ) NU / Motal <unk> articles motal aty. 1 articles qty. 1 Total qty 14,99 QR Payment tion fort . Asservices Bank Information for: S. , and Bank MID: 59410018 TID: 594 = TRANSACTION ID: UND = APV: 140896 PAYER: (ភ្នំពេញ) ៖ . The 19988 2016 , 2016 PAYMENTYPE: ABA PAY PAYMENTYPE . TAX Base Breakdown 1. 36 13,63 10 , 008 Till 10 11-21 09:46 Till 10 2026-11-21 09:4 =01884 Operator C-2017 , 2016 , Rechame rate $1.00 = KHR4100 te $1.00 = KHR4100 Exchange rate $1 ,00 1884101/0315667",0
+receipt_59,data/validation_Full_Receipts/images/receipt_59.jpeg,"អិមអិម មុីមុី រៀល
+
+Mey Real Skin Care
+
+Tel: 088 586 9063
+
+
+
+Queue #: 1        INVOICE        B0088805
+
+
+
+Cust.: អតិថិជនលក់រាយ
+
+Seller: Du Du
+
+Date: 26-11-2026, 08:53
+
+#  Description              Qty  Price  Disc  Amount
+
+1  Aita UV                   1     6     -      6
+
+2  ក្រែម Focallure            1     5     -      5
+
+
+
+Sub-Total ($)       :       $ 11
+
+Disc. (0%) ($)      :       $ 0
+
+Total ($)           :       $ 11
+
+Total (៛)           :       ៛ 44,000
+
+
+
+Thanks for buying at our shop
+
+please come again!
+
+Powered by HangPopok Cloud POS","អិមី មី រៀល Mguo lleq Reab MegReq Skin Care Tel. 088 586 9063 B0088805 Que # 1 INVOICE Cust.: អតិថិជនលក់រាយ Seller Du Date , 26-11-2026, 08:53 HisDescriotion werexperate Oty Price . Disc Amount aty Price # Description 6 6 1 Aita UV 5 2 ក្រែម Focallure 5 1 ក្រែម Focallure $ 11 : Sub-Total ($ ) $ 0 : Disc. (0%) ($) = $ 11 Total ($) 44,000 : Total (f) Thanks for buying at our shop please come again! Dawered by HanaPopok Cloud POS Powered by HangPopok Cloud Pos",0
+receipt_71,data/validation_Full_Receipts/images/receipt_71.jpeg,"KOI Thé
+កាវ៉ាណាក កយ កាហ្វេ ភីជីអ៊ី អិលជីឌី
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិក្រពាំងឈូក
+សង្កាត់ឫស្សីកែវ ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+087872151
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store : REACHTHEANY
+កាលបរិច្ឆេទ / Date : 27/11/2026 14:23 PM
+អ្នកគិតលុយ / Cashier : Morning
+វិក្កយបត្រ / Invoice Number : RTN0030717
+ប្រភេទកម្ម៉ង់ / Order Type : DineIn
+
+WALK-IN
+
+មុខទំនិញ / Item Name 	| តម្លៃ / Price | ចំនួន / Qty | សរុប / Total
+Golden Bubble Milk Tea | $2.00 | 1 | $2.00
+  S • 100% • Normal Ice
+
+សរុបរង / Subtotal $2.00
+
+សរុប / TOTAL (USD) $2.00
+សរុប / TOTAL (KHR) ៛8,200
+
+ប្រាក់ទទួល / Amount Received $2.00
+(Phillip)
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10% អត្រាប្តូរប្រាក់
+/Exchange Rate $1 = KHR 4100 ៛
+
+37
+លេខរង់ចាំ/TICKET
+Enjoy 300MB Fast Speed Internet.
+Thank you and see you again soon!
+
+Powered by Monakom Technology","HOI The កាវ៉ាណាកយ កាហ្វេ ភីធីអ៊ី អិលធីឌី តារាណាកយ កាហ្វេ ភីធីអ៊ុ អលធខ លេខអត្តសញ្ញាណកម្ម : L001-104016310 (VATTIN) #អាគារលេខ ភូមិត្រពាំងឈូក ២០០៤ ៣០៣១ ផ្លូវ សង្កាត់អូរបែកក្អម រាជធានីភ្នំពេញ នីភ្នំពេញ ខណ្ឌសែនសុខ 0872151 រិក្កយបត្រ INVOICE / COMMERCIAL INVO សាខា សាខា / Store Store = REACHTHEANY កាលបរិច្ឆេទ PM / 14:23 PN ' Date . 27/11/2026 អ្នកគិតលុយ ./ Cashier Morning វិក្កយបត្រ /' ""Invoice RTN0090717 Number ប្រភេទកម្មង់ / Order : Dineln Type WALK-IN មុខទំនិញ ចំនួន តម្លៃ សរុប Item Total Name Qty Price Golden $2 00 Bubble Milk 1 Tea $2 00 S 10096 Normal @-@ Ice សរុបបឋម / Subtotal Subtotal $2.00 សរុបបឋម (USD) TOTAL $2.00 សរុប / (KHR) សរុប / TOTAL TOTAL / T ៖8 ,200 សរុប Received Amount R / A $2.00 ប្រាក់ទទួល (Phillip) តម្លៃរួមបញ្ចូលទាំងអាករ ) /lnol. I. VAT AT 10%អត្រាប្តូរប្រាក់ Exchange Rate $1 $1 = KHR 4100 /Exchange R KHR 4100 37 លេខរង់ចាំ/TICKET Fniov 300MB Fast Speed Interne Enjoy 300MB Fast Speed Interne Tharik you and see you again soonl Powered by Monakom Technology",0
+receipt_75,data/validation_Full_Receipts/images/receipt_75.jpeg,"KOI Thé
+
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+087872151
+
+
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+
+សាខា / Store : REACHTHEANY
+
+កាលបរិច្ឆេទ / Date : 27/11/2026 13:06 PM
+
+អ្នកគិតលុយ / Cashier : Morning
+
+វិក្កយបត្រ / Invoice Number : RTN0090681
+
+ប្រភេទកម្មង់ / Order Type : Mobile
+
+PICKUP
+
+
+
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+
+Item Name 		Price Qty Total
+
+Uji Matcha Latte $	3.20   1 $3.40
+
+M • 25% • Less Ice
+
+Golden Bubble 		$0.20
+
+Matcha Lover 50%
+
+OFF
+
+
+
+សរុបបឋម / Subtotal $3.40
+
+ការបញ្ចុះតម្លៃទំនិញ / Item Discount -$1.60
+
+សរុប / TOTAL (USD) $1.80
+
+សរុប / TOTAL (KHR) ៛7,400
+
+ប្រាក់ទទួល / Amount Received (KOI $1.80
+
+Card-OL)
+
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100 ៛
+
+
+
+01
+
+លេខរង់ចាំ/TICKET
+
+Enjoy 300MB Fast Speed Internet.
+
+Thank you and see you again soon!
+
+Powered by Monakom Technology","oi the HOl អិលធីឌី ភីធីអ៉ី ការ៉ាណាក កយ កាហ្វេ : L001-104016310 លេខអត្តសញ្ញាណកម្ម (VATTIN) ភូមិត្រពាំងឈូក #អាគារលេខ ២០០៤ ៣០៣១ ជួរ រាជធានីភ្នំពេញ សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ 0872151 INVOICE វិក្កយបត្រ / COMMERCIAL វិក្កយបត្រ COMMERCIAL សាខា / Store សាខា . REACHTHEANY Store( PM កាលបរិច្ឆេទ 13:06 : 27/11/2026 / Date អ្នកគិតលុយ /. : Morning Cashier វិក្កយបត្រ : RTN០០90681 / Invoice Number ប្រភេទកម្មង់ : Mobile / Order Type PICKUP មុខទំនិញ តម្លៃ ចំនួន សរុប Item Total' Name: Price Qty uji Matcha $3 40 Latte $3 20 ។ M. 25% liess 'Icel Goldeni Bubble , $0 201 Matcha 50%! Lover OFF / Subtotal សរុបបឋម $3 40 ការបញ្ចុះតម្លៃទំនិញ / Item Discount -$1.60 (USD) សរុប / TOTAL $1.80 សរុប / TOTAL (KHR TOTAL (KHR) ៖7,400 Received ប្រាក់ទទួល / Amount (KOI $1.80 Card-ol ) តម្លៃរួមបញ្ចូលទាំងអាករ /Ine /Inal VAT 10%អត្រាប្តូរប្រាក់ /Exchange Rate $1 = $1 = KHR KHR 4100 + ០1 លេខរង់ចាំ/TICKFT Enjoy 300MB Fa Fast Speed, internet. Thank you and sae again yotr soon! d by Monakom Powered b d by Technology",0
+receipt_8,data/validation_Full_Receipts/images/receipt_8.png,"Bestie Store
+Address #653BCE0 Sangkat Tuek L'ak 1
+Khan Toul Kork, Phnom Penh
+
+Customer          អតិថិជនលក់រាយ
+Sale Date         16-08-2026, 19:24
+Invoice No        B0643266
+
+# Description          Qty  Price  Disc  Amount
+1 រូបតាំងL              2    0.45   -     0.9
+2 ម៉ាស៊ីនក្រឡុក         1    3.95   -     3.95
+
+Items Purchase : 2 (Qty : 3)
+សរុប    Sub-Total ($) :                    $ 4.85
+បញ្ចុះតម្លៃ Disc. (0%) ($) :               $ 0
+សរុបចុងក្រោយ Grand Total ($) :             $ 4.85
+សរុបចុងក្រោយ Grand Total (៛) :             ៛ 19,400
+ប្រាក់ទទួល Received ($) :                  $ 5
+ប្រាក់ទទួល Received (៛) :                  ៛ 20,000
+ប្រាក់អាប់ Change ($) :                    $ 0.15
+ប្រាក់អាប់ Change (៛) :                    ៛ 600
+
+***Scan here to pay by KHQR***
+Account Name : Bestie STM by S.DINA
+Thanks for buying at our shop, please come again!
+Powered by HangPopok Cloud POS","Bestie Store hk 1 il Tuek Lak ' in tuek l EU SAngkal Tuek ! #653BCEU S W EU S W Address Hos , On Penli Khan Toul Kork Philli Penli Han Toul Kork f lel អំពីមិជនលក់រាយ Customet @-@ bellei $6.08-2026, 19.24 ale USTE B0643266 involce No Disc Amount Qiy Price # Description 0. 9 () 4', 1 រូបតាំង L តាម L 1 3 95 ម៉ាស៊ីនក្រឡុក 3 95 1 . 2 hase 2 (Qty : 3) Hems Fulchase 2 (Qty lieres Fill liems Fill Chase $ 4 85 ($ Sub-Totell សរុប $ 0 ($) បញ្ចុះតម្លៃ Disc (០% ) $ 4 85 ( $ ) Grand Total សុរររួម 19,400 Grand Tc,tal () a)] [! $ 5 ($) Received ក្ររត់ទទួល Received 20,000 រី ប្រាក់ទទួល Received ( ) Received ០.15 $ ($) ប្រាក់អាប់ Change វ 600 ប្រាក់អប់ (រ) : - ( ) Change KHOR "" lyy **> Scan here to DINA by S STM Bestie Account Naine ប់ទំនិញដែលទំនួញហើយមិនអាចបវរញ្ញបានឡើយ របស់ទំនុញដែល ) ៣៤ againi please shop comp al Olit Thanks Thanks tor រ() buyli POL Clouni HanyPopul Powered by triby",0
+receipt_80,data/validation_Full_Receipts/images/receipt_80.jpeg,"KOI Thé
+
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+087872151
+
+
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+
+សាខា / Store : REACHTHEANY
+
+កាលបរិច្ឆេទ / Date : 27/11/2026 14:06 PM
+
+អ្នកគិតលុយ / Cashier : Morning
+
+វិក្កយបត្រ / Invoice Number : RTN0090709
+
+ប្រភេទកម្មង់ / Order Type : Mobile
+
+PICKUP
+
+
+
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+
+Item Name Price Qty Total
+
+Ovaltine $2.80 1 $3.40
+
+M • 70% • Normal
+
+Ice
+
+Jumbo $0.60
+
+Redeem -9 pts
+
+Wintermelon Green $2.80 1 $3.40
+
+Milk Tea Special Cup
+
+M • 70% • Normal
+
+Ice
+
+Brown Sugar Chew $0.60
+
+Chew
+
+Redeem -9 pts
+
+
+
+សរុបបឋម / Subtotal $6.80
+
+ការបញ្ចុះតម្លៃទំនិញ / Item Discount -$6.80
+
+ពិន្ទុ / Point Redemption -18 pts
+
+សរុប / TOTAL (USD) $0.00
+
+សរុប / TOTAL (KHR) ៛0
+
+ប្រាក់ទទួល / Amount Received (KOI $0.00
+
+Card-OL)
+
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100 ៛
+
+
+
+29
+
+លេខរង់ចាំ/TICKET
+
+Enjoy 300MB Fast Speed Internet.
+
+Thank you and see you again soon!
+
+Powered by Monakom Technology","oi The KOI អិលធីឌី ភីធីអ៉ី កាហ្វេ ការ៉ាណាក កយ .001-104016319 លេខអត្តសញ្ញាណកម្ម (VATTIN), ភូមិត្រពាំងឈូក ២០០៥ #អាគារលេខ ផ្លូវ"" (៣០៣១ និភ្នំពេញ រាជធា ខណ្ឌសែនសុខ សង្កាត់អូរបែកក្អម កក្អម 0872151 វិក្កយបត្រ / COMMERCIAL INVOICE invoice / commercial វិក្កយបត្រ = REACHTHEANY សាខា . Store PM 14 06 : 27/1172026 កាលបរិច្ឆេទ ' Date: អ្នកគិតលុយ / Cashier អ្នកគិតលុយ : Mornin , ""Cashier : RTN0090799 វិក្កយបត្រ / Invoice Number. : Mobile ប្រភេទកម្មង់ / Order . Type PICKUP សរុប ចំនួន តម្លៃ មុខទំនិញ Total oty. Price . litem Name $3 40 $2 80 Ovaltine M . 70% . Normal"" M Ice, $0 60 . Jumbo -9 pts Redeem- $3 40 ។ $2 80 Wintermelon Grean Milk Special . Cup . Tea Normal' 70% . M "" lce $0 60 . Chew Sugar Brown Chew =9 pts = Redeem $6 80 libtotal សរុបបឋម $6 80 Discount ការបញ្ចុះតម្លៃទំនិញ / Item -18 pts Redemption ' Point ពិន្ទុ / $0.00 (USD) ITOTAL /? សរុប 10 (KHR) ITOTAL សរុប / Received (KOI (KOI $0.00 / Amount ប្រាក់ទទួល Card-ol) 10%អត្រាប្តូរប្រាក់ តម្លៃរួមបញ្ចូលទាំងអាក /lncl, VAT ករ $1 $1 = KHR . KHR 4100 ៖ . Rate = /Exchange 29 លេខរង់ចាំ/TICKPT Fast Speed Enjoy 300MB Internet, Thank , and see yout lyou again soont d by Monakom . Powered b d by Technology",1
+receipt_82,data/validation_Full_Receipts/images/receipt_82.jpeg,"KOI Thé
+
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+087872151
+
+
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+
+សាខា / Store : REACHTHEANY
+
+កាលបរិច្ឆេទ / Date : 27/11/2026 15:58 PM
+
+អ្នកគិតលុយ / Cashier : Afternoon
+
+វិក្កយបត្រ / Invoice Number : RTN0090749
+
+ប្រភេទកម្មង់ / Order Type : Mobile
+
+PICKUP
+
+
+
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+
+Item Name Price Qty Total
+
+Honey Green Milk Tea $2.00 1 $2.50
+
+S • 50% Honey •
+
+Less Ice • Konjac
+
+Ball • More Topping
+
+Coconut Jelly $0.50
+
+Allowance
+
+
+
+សរុបបឋម / Subtotal $2.50
+
+ការបញ្ចុះតម្លៃទំនិញ / Item Discount -$2.50
+
+សរុប / TOTAL (USD) $0.00
+
+សរុប / TOTAL (KHR) ៛0
+
+ប្រាក់ទទួល / Amount Received (KOI $0.00
+
+Card-OL)
+
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100 ៛
+
+
+
+69
+
+លេខរង់ចាំ/TICKET
+
+Enjoy 300MB Fast Speed Internet.
+
+Thank you and see you again soon!
+
+Powered by Monakom Technology","The KOI អិលធីឌី តីធីអ៊ី កាហ្វេ ការ៉ាណាក កយ : Looi-104016310 (VATTIN) លេខអត្តសញ្ញាណកម្ម ភូមិត្រពាំងឈូក ៣២០០៤ $ ៣០៣១ #អាការលេខ នូវ រាជធានីភ្នំពេញ ខណ្ឌសែនសុខ សង្កាត់អូរបែកក្អម 0872151 INVOICE - វិក្កយបត្រ / COMMERCIAL I "" COMMERCIAL វិក្កយបត្រ ៖ : REACHTHEANY សាខា / Store: 'Store : . PM 158 កាលបរិច្ឆេទ : 27/11/2026 / Date . អ្នកគិតលុយ . Afternoon t ./. Cashier វិក្កយបត្រ . RTN0090749 still / . invoice , Number ប្រភេទកម្មង់ "" : Mobile / Order, . Type: PICKUP សរុប ចំនួន មុខទំនិញ តម្លៃ =Total Qty, ltem . . Price: . Name , #2 50 (1. . Honey $2 00 Green Milk . Tea , si S . 50%] Honey "" . Less : Konjac lice- Ball . More Topping . , $0 501 . Coconut Jelly Allowance $2 50 សរុបបឋម / Subtotal Subtotal -/ សរុបបឋម ការបញ្ចុះតម្លៃទំនិញ -$2 50 = Discount / Jtem $0 .00 (USD) សរុប / TOTAL ( y total សរុប (KHR) ៖០ / TOTAL សរុប markers . Received . (KOI $0.00 ប្រាក់ទទួល . /. Amount Card-OL) VAT 10%អត្រាប្តូរប្រាក់ តម្លៃរួមបញ្ចូលទាំងអាករ /! /Incl ករ , $1 = KHR 4100 ៖ /Exchange Rate 69 លេខរង់ចាំ/TICKET 300MB Fast Speed Internet Enjoy lagain , and) Thank 'see soont, byou , you by Moriakom Technology Powered b by",1
+receipt_90,data/validation_Full_Receipts/images/receipt_90.jpeg,"KOI Thé
+
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+087872151
+
+
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+
+សាខា / Store : REACHTHEANY
+
+កាលបរិច្ឆេទ / Date : 27/11/2026 18:30 PM
+
+អ្នកគិតលុយ / Cashier : Afternoon
+
+វិក្កយបត្រ / Invoice Number : RTN0090813
+
+ប្រភេទកម្មង់ / Order Type : Mobile
+
+PICKUP
+
+
+
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+
+Item Name Price Qty Total
+
+Wintermelon Milk Tea $2.80 1 $3.40
+
+Special Cup
+
+M • 25% • Normal
+
+Ice
+
+Brown Sugar Chew $0.60
+
+Chew
+
+
+
+សរុបបឋម / Subtotal $3.40
+
+សរុប / TOTAL (USD) $3.40
+
+សរុប / TOTAL (KHR) ៛14,000
+
+ប្រាក់ទទួល / Amount Received (KOI $3.40
+
+Card-OL)
+
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100 ៛
+
+
+
+34
+
+លេខរង់ចាំ/TICKET
+
+Enjoy 300MB Fast Speed Internet.
+
+Thank you and see you again soon!
+
+Powered by Monakom Technology","The KOI អិលធីឌី ភីធីអ៊ី ការ៉ាណាក កាហ្វេ កយ : L001-104016310 (VATTIN)"" លេខអត្តសញ្ញាណកម្ម ភូមិត្រពាំងឈូក ២០០៤. #អាគារលេខ (៣០៣១, ផ្លូវ រាជធានីភ្នំពេញ ខណ្ឌសែនសុខ សង្កាត់អូរបែកក្អម 0872151) INVOICE វិក្កយបត្រ COMMERCIAL / : REACHTHEANY សាខា Store: PM 18 30 27/11/2026 កាលបរិច្ឆេទ / . Date : Afternoon អ្នកគិតលុយ Cashier /. = RTN0090813 វិក្កយបត្រ ./ Number ""Invoice Mobilo ប្រភេទកម្មង់ / Order Type , PICKUP សរុប ចំនួន មុខទំនិញ តម្លៃ Total Item' QLY , Name Price $3 40 ព្រះ Wintermelon $2.80 . Milk Tea Special Cup M Normal 25% lce $0 60 Brown Chew Sugar Chew / Subtotal /. $3 40 សរុបបឋម (USD) សរុប / TOTAL $3 40 (KHR) ""TOTAL សរុប / TOTAL $14,000 សរុប Received (KOI ប្រាក់ទទួល / Amount $3.40 Card-OL) តម្លៃរួមបញ្ចូលទាំ រាំងអាករ /Incll VAT 10%អត្រាប្តូរប្រាក់ /Exchange , Rate $1 = KHR 4100 34 លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed internell, Thank , and again s you sea "" you 'soonl Powered b d by d by Monakom om Technology",1

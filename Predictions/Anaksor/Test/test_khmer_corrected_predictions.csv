@@ -1,0 +1,592 @@
+﻿receipt,image,ground_truth,prediction,correction_count
+receipt_11,data/Test_Full_Receipts/images/receipt_11.png,"TUBE COFFEE
+ស៊ីអេសអូ កាហ្វេ
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440
+#570AE0, St.1, Sangkat Chbar Ampov2, Khan
+Meanchey, Phnom Penh.
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store : Chbar Ampov
+កាលបរិច្ឆេទ / Date : 25/10/2026 15:25 PM
+អ្នកគិតលុយ / Cashier :
+វិក្កយបត្រ / Invoice Number : INV0103504
+ប្រភេទកម្ម៉ង់ / Order Type : DineIn
+
+IN
+
+..............................................................
+មុខទំនិញ        តម្លៃ        ចំនួន        សរុប
+Item Name        Price        Qty        Total
+Matcha Cream        $2.43        1        $2.43
+  M • Normal Sweet •
+  Normal Ice
+..............................................................
+សរុបរង / Subtotal        $2.43
+..............................................................
+សរុប / TOTAL (USD)        $2.43
+សរុប / TOTAL (KHR)        ៛10,000
+..............................................................
+ប្រាក់ទទួល / Amount Received (USD)        $3.00
+ប្រាក់អាប់ / Change Given (USD)        $0.57
+ប្រាក់អាប់ / Change Given (KHR)        ៛2,300
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+/Exchange Rate $1 = KHR 4100 ៛
+
+41
+លេខរង់ចាំ/TICKET
+How was your experience today?
+
+Thank you, please come back again.
+Wifi: TubecoffeeCAP
+
+Powered by Monakom Technology","TUBE COFFEE ស៊ីអេសអូ កាហ្វេ លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440 #570AE0, Gt.1, Sangkat Chbar Ampov2, Khan Meanchey, Phnom Penh. វិក្កយបត្រ / COMMERCIAL INVOICE សាខា/ Store : Chbar Ampov កាលបរិច្ឆេទ / Date : 25/10/2026 15:25 PM អ្នកគិតលុយ / Cashier វិក្កយបត្រ / Invoice Number : INV0103504 ប្រភេទកម្មង់ / Order Type : Dineln IN មុខទំនិញ តម្លៃ Item Name Frice Matcha Cream $2.43 M • Normal Sweet• Normal Ice ចំនួន សរុប Qty Total $2.43 សរុបបឋម /Subtota $2.43 សរុប / TOTAL (USD) $2.43 សរុប / TOTAL (KHR) ៛10,000 ប្រាក់ទទួល / Amount Received (USD) $3.00 ប្រាក់អាប់ / Change Given (USD) $0.57 ប្រាក់អាប់ / Change Given (KHR) ៛2,300 តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់ /Exchange Rate $1 = KHR 4100 { 41 លេខរង់ចាំ/TICKET How was your experience today? Thank you, please come back again. Wifi: TubecoffeeCAP Powered by Monakom Technology",0
+receipt_18,data/Test_Full_Receipts/images/receipt_18.png,"PSC
+Your Food & Drink Station
+VAT TIN : K008-902103502
+ទីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ខណ្ឌទួលគោក រាជធានីភ្នំពេញ
+Location: No59, St608, Boeung Kok2 Commune, Toul Kork
+District, Phnom Penh
+Hotline:
+
+លេខរៀង #9          វិក្កយបត្រ          TK.261026-009
+
+អតិថិជន
+លេខតុ : Outside Table :          ថ្ងៃលក់ : 26-10-2026, 08:50
+Table 6
+អ្នកដឹក:
+
+# បរិយាយ                ចំនួន  តម្លៃ  បញ្ចុះ  សរុប
+1  បាយសាច់ជ្រូកចៀន       1     3      10%   2.7
+
+សរុប ($)                          :          $ 3
+បញ្ចុះតម្លៃ (0%) ($)               :          $ 0.3
+ពន្ធអាករ ($) 10%                  :          $ 0.00
+សរុបរួមអាករ ($)                   :          $ 2.7
+សរុបរួមអាករ (៛)                   :          ៛ 11,070
+
+Wi-Fi: PSC608-floor1 | Password: psc608@608
+អត្រាប្តូរប្រាក់ :1$ = 4,100 ៛
+សូមអរគុណ!","PSC Yuur Foud & Drink Station VAT TIN : K008-902103502 ទីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ខណ្ឌទួលគោក រាជធានីភ្នំពេញ Location: No59, St608, Boeung Kok2 Commune, Toul Kork District, Phnom Penh Hotline: លេខរៀង #9 វិក្កយបត្រ TK.261026-009 អតិថិជន អ្នក លក់ លេខតុ : Outside Table : ថ្ងៃលក់ ៈ 26-10-2026, , 08:50 Table 6 អ្នកដឹកៈ បរិយាយ បាយសាច់ជ្រូកចៀន ចំនួន តម្លៃ បញ្ចុះ សរុប 3 10% 2.7 សរុប ($) $3 បញ្ចុះតម្លៃ (0%) ($) $ 0.3 ពន្ធអាករ ($) 10% $ 0.00 សរុបរួមអាករ ($) $ 2.7 សរុបរួមអាករ (៛) ៛ 11,070 W-Fi: PSC608-floor1 Password: psc608@608 អត្រាប្តូរប្រាក់ :1$ = 4,100 ៛ សូមអរគុណ! Remain :",0
+receipt_22,data/Test_Full_Receipts/images/receipt_22.png,"KOI Thé
+ការ៉ាណាក់ គយ កាហ្វេ ភីជីអ៊ី អិលធីឌី
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store : TOUL KORK
+កាលបរិច្ឆេទ / Date : 14/10/2026 12:08 PM
+អ្នកគិតលុយ / Cashier :
+វិក្កយបត្រ / Invoice Number : TK10065910
+ប្រភេទកម្ម៉ង់ / Order Type : DineIn
+
+WALK-IN
+
+..............................................................
+មុខទំនិញ        តម្លៃ        ចំនួន        សរុប
+Item Name        Price        Qty        Total
+KOI Logo V2        $0.99        1        $0.99
+  U
+..............................................................
+សរុបរង / Subtotal        $0.99
+..............................................................
+សរុប / TOTAL (USD)        $0.99
+សរុប / TOTAL (KHR)        ៛4,100
+..............................................................
+ប្រាក់ទទួល / Amount Received        $0.99
+(Phillip)
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+/Exchange Rate $1 = KHR 4100 ៛
+
+64
+លេខរង់ចាំ/TICKET
+Thank you, See you again soon !!
+Delivering joy & Happiness with every cup of KOI Thé
+
+Powered by Monakom Technology","KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ វិក្កយបត្រ / COMMERCIAL INVOICE សាខា / Store : TOUL KORK កាលបរិច្ឆេទ / Date : 14/10/2026 12:08 PM អ្នកកិតលុយ / Cashiei វិក្កយបត្រ / Invoice Number TK10065910 ប្រភេទកម្មដ / Order Type : Dineln WALK-IN មុខទំនិញ item Name KOI Logo V2 U តម្លៃ ចំនួន សរុប Price Qty Total $0.99 $0.99 សរុបបឋម/ Subtotal $0.95 សរុប / TOTAL (USD) $0.99 សរុប / TOTAL (KHR) ៛4,100 ប្រាក់ទទួល / Amount Receiveo $0.99 (Phillip) តម្លៃរួមបញ្ជូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់ /Exchange Rate $1 = KHR 4100 ៛ 64 លេខាង់ចាំ/TICKET Thank you, See you again soon I! Delivering joy & Happiness with every cup of KOI The Powered by Monakom Technology",0
+receipt_28,data/Test_Full_Receipts/images/receipt_28.png,"Emart24
+EMART24 IFL
+#77, Street 259, Phum 10, Sangkat Toek La'ork
+Tit, Khan Toul Kork, Phnom Penh Cambodia
+Tel:078 222 764
+
+វិក្កយបត្រ
+INVOICE
+
+លេខវិក្កយបត្រ/Invoice No:
+ML015/2026/10/0217503
+កាលបរិច្ឆេទ/Date: 27/Oct/2026 11:47:13
+ប្រតិបត្តិការ/Operation Date: 27/Oct/2026
+លេខយោង/Ref: S4299-002-0042
+អ្នកគិតលុយ/Cashier
+POS: EF012-POS3
+
+បរិយាយ        ចំនួន    តម្លៃ    បញ្ចុះ    សរុប
+Description   Qty      Price   Disc     Total
+Salmon seaweed 1.00000 1.70 0% 1.70
+onigiri 140g
+Salmon cheese 1.00000 1.91 0% 1.91
+seaweed onigiri
+140g
+PRINGLES SOUR CREAM & ONION 1.00000 3.26 0% 3.26
+14X158G
+សរុប/Subtotal:                     $ 6.87
+បញ្ចុះតម្លៃ/Discount:               $ 0.00
+Grand Total ($):                   $ 6.87
+Grand Total (៛):                   28,500 ៛
+(VAT Included)
+អត្រាប្តូរប្រាក់ (1 ដុល្លារ = 4150 រៀល)
+Exchange Rate (USD 1 = 4150 Riel)
+ប្រាក់ទទួល/Cash Received:           $ 6.87
+ABA KHQR AUTO
+Thank You! Please Come Again.","@mart24 EMARI 24 IFL EMART24 IFL #77, Street 259, Poum 10, Sangkat Teuk La'ork Ti1, Khan Toul Kork, Phnom Penh Cambodia Tel:078 222 764 វិក្កយបត្រ INVOICE លេខវិញត្រ/nvoice No ML015/2026/10/0217503 កោលយវិហេម/Date: 27/Oct/2026 11:47:13 ប្រតិបត្តិការ/Operation Date: 27/Oct/2026 លេធយោង/Ref: 54299-002-0042 េឡាការ/Cashier 9/POS: EF012-POS9 បរិយាយ ចនុួន Description Qty តម្លៃ បញ្ឆ- សរុប Price Disc Total Salmon seaweed 1.00000 1.70 0% 1.70 onigiri 140g Salmon cheese seaweed onigiri 1.00000 1.91 6% 1.91 140g PRINGIES SOURCE CREAM & ONIOH 1.00000 3.26 09% 3.26 14X158G សរុប/Subtutal $ 6.87 បញ្ញុះអំលែ/Discount $ 0.00 Grand Total (S): $ 6.87 Grand Total (•): 28,500 € (NVAT Included) អត្រាបូវប្រាក់ (1 ដុល្លារ = 4150 វៀល Exchange Rate (USD 1 = 4150 Riel) បាក់ទមួយ/Cash Received: $ 6.87 ABA KHQR AUTO Thank You! Please Come Again",0
+receipt_3,data/Test_Full_Receipts/images/receipt_3.png,"INVOICE
+
+Customer: អតិថិជនទូទៅ            Date Time: 27-10-2026
+                                  09:29
+Method: Bank (ABA bank)         
+
+ល.រ បរិយាយ         បរិមាណ  តម្លៃ  បញ្ចុះ  សរុប
+N° Description     Qty    Price  Dis.   Total
+1 Scissors small#1  1      0.45   0%    0.45
+
+Total Qty 1       ទឹកប្រាក់សរុប Sub Total $ 0.45
+                  ទឹកប្រាក់បញ្ចុះតម្លៃសរុប Discount $ 0
+                  ទឹកប្រាក់សរុបចុងក្រោយ$ Grand Total $ 0.45
+                  ទឹកប្រាក់សរុបចុងក្រោយ៛ Grand Total ៛ 1,845
+                  ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received $ 0.45
+                  ទឹកប្រាក់ដែលបានទទួល(រៀល) Received ៛ 1,845
+                  ទឹកប្រាក់អាប់(ដុល្លារ) Change $ 0
+                  ទឹកប្រាក់អាប់(រៀល) Change ៛ 0
+
+Thank you ! Please come again
+ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ
+Goods sold are not returnable","INVOICE Customerៈ អតិថិជនលក់រាយ Date Time: 27-10-2026 09:29 Method:! Bank : (ABA bank) Cashier ល.រ បរិយាយ បរិមាណ តម្លៃ បញ្ចុះ សរុប N° Description Qty Price Dis. Total Scissors small#1 1 0.45 0% 0.45 Total Qty 1 ទឹកប្រាក់សរុប Sub o Total $ 0.45 ទឹកប្រាក់បញ្ជុះតំលៃសរុប Discount $ 0 ទឹកប្រាក់សរុបចុងក្រោយ$ Grand Total $ 0.45 ទឹកប្រាក់សរុបចុងក្រោយ៖ Grand Total ៛ 1,845 ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received $ 0.45 ទឹកប្រាក់ដែលបានទទួល(រៀល) Received ៛ 1,845 ទឹកប្រាក់អាប់(ដុល្លារ) ) Change $ 0 ទឹកប្រាក់អាប់(រៀល) Change ៛ 0 Thank you ! Please come again ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ Goods sold I are not returnable",0
+receipt_30,data/Test_Full_Receipts/images/receipt_30.png,"A2
+Please Check Bill
+Date: 29 October 2026 13:56:10
+Bill Check No.:2610202600008-1
+Cashier:
+No Customer:2                     Dine In
+
+1 x Lunch Set A (Salad) 1$        1      1.00
+1 x Lunch Set A (Tofu) 1$         1      1.00
+2 x Lunch Set (Green Tea)         2      1.00
+0.5$
+1 x 172. Japanese Hamburg         1      5.50
+Steak
+1 x 230. Okonomiyaki (Half        1      3.90
+size)
+1 x 157. Fried Mackerel with      1      5.90
+Tartar Sauce
+
+ITEMS: 7                                 18.30
+Total (USD)                              $18.30
+Total (RIEL)                             R73,200.00
+Exchange Rates                           R4,000.00","A2 Please Check Bill Date: 29 October 2026 13:56:10 Bill Check No.:2610202600008-1 Cashier No Customer:2 Dine In 1 x Lunch Set A (Salad) 1$ 1 1.00 1 x Lunch Set A (Tofu) 1$ 1 1.00 2 x Lunch Set (Green Tea) 2 1.00 0.5$ 1 x 172. Japanese Hamburg 1 5.50 Steak 1 x 230. Okonomiyaki (Half 1 3.90 size) 1 x 157. Fried Mackerel with 1 5.90 Tartar Sauce ITEMS: 7 18.30 Total (USD) $18.30 Total (RIEL) R73,200.00 Exchange Rates R4,000.00",0
+receipt_38,data/Test_Full_Receipts/images/receipt_38.jpeg,"#Room 303/3F and 401/1F, Chip Mong 271 Mega
+Mall, St. 271, Phum Prek Ta Nu, Sangkat Chak Angre
+Leu, Khan Mean Chey, Phnom Penh
+
+វិក្កយបត្រ / Commercial Invoice
+កាលបរិច្ឆេទ : 08-11-2026 01:37 PM
+លេខសំគាល់ហាង : 1005
+លេខប្រាក់ : 0053        ម៉ាស៊ីនគិតលុយ : POS04
+
+Description                          Qty.   Unit Price   Disc.   Total
+
+1. ផ្លែសាឡាក់ឥណ្ឌូនេសុី គីឡូ
+   SALAK PONDOH INDONESIA KG          2      2.99                 5.98
+
+2. ថង់ប្លាស្ទិក កណ្ដាល
+   PLASTIC BAG M (31CM+19CM)X
+   50.5CM X0.03MM (CASHIER P          1      0.10                 0.10
+
+3. ការ៉េមធូប វលស៍ ៣អិន១
+   WALL'S ICE CREAM TUB NEOPOLITANA
+   3IN1 700ML                         1      4.00         10%     3.60
+
+សរុប / Sub Total                                                  10.08
+បញ្ចុះតម្លៃ / Discount                                             0.40
+សរុបរួម / Grand Total USD                                          9.68
+KHR                                                               39,700
+
+% VAT                                                   VAT Amount
+10                                                                 0.34
+
+Detail of payment
+Received By CMCB QR (USD)                                          9.68
+អត្រាប្តូរប្រាក់ / Exchange Rate : 1$ = 4,100
+
+Thank you! Please come again.","F10 F11 Alt G អាស័យដ្ឋានៈ ២៧១ មេហ្គាម៉ល ជាន់ទី ៣ ប.ន លេខ ៣០៣ និង ៤០១ ជាន់ទី ៤ ផ្លូវ ២៧១ ភូមិ ព្រែកតានូ ស.ង ចាក់អង្រែលើ មណ្ឌ មានជ័យ ភ.ព ផ្សារ ទំនើប ជីប ម៉ុង #Room 303/3F and 401/IF, Chip Mong 271 Mega Mall, St. 271, Phum Prek Ta Nu, Sangkat Chak Angrue Leu, Khan Mean Chey, Phnom Penl វិក្កយបត្រ័ / Commerclal Involce 8 កាលបរិច្ឆេទ 08-11-2026 01:37 PM me A លេខទូរសព្ទ័ លេខពន្ធអាករ លេខបង្កាន់ 0053 លេខសំគាល់ហាង : 1005 អ្នកគិតលុយ 5 ម៉ាស៊ីនកិតលុយ POS04 បរិយាយមុខទំនិញ បរិមាណ Description Qty. 1. ថ្លែសាឡាក់ឥណ្ឌូនេស៊ី គីឡូ SAL AK PONDOH 2 INDONESIA KG 2. ថង់ប្លាស្ទិក កណ្តាល PLASTIC BAGM (31CM +19CM)X 50.5CMX003MM (CASHIER P 3. ការ៉េមធ្ងប វ៉លស៍ ៣អិន១ 700ML តម្លៃឯកតា តម្លៃសរុប Unit Price Disc. Total 2 D nd 2.99 5.98 sert Delete 0.10 0.10 10% WALL'S ICE CREAM TUB NEOPOLIT'ANA 4.00 3IN1 700M1 សរុប /Sub Total បញ្ចុះតម្លៃ /Discount សរុបរួម / Grand Total USD KHR % VAT 10 Defall of payment Received By CMCB QR (USD) អត្រាប្តូរប្រាក់ / Exchange Rate : I$ =4,100 Thank you! Please come again 3.60 ARD PLUS 7% of 10.08 0-19, Bacteria' 0.40 19, H3N2, HIN1 ylococcus and 9.68 39,700 book VAT Amount 0.34 9.68 ASUS Al Noise-Canceling Audio for clear speech Physical webcam privacy shield Num Lk PgUp D 3 PgDn Enter Hami Fast and stable ASUS WiFi Master Long 1.4 mm key travel",0
+receipt_41,data/Test_Full_Receipts/images/receipt_41.jpeg,"SUNDAY52B
+Address: 223C, Street 598, Sangkat Phnom Penh
+Thmey, Khan Sen Sok, Phnom Penh.
+Tel: 087417204
+
+Customer          Customer default
+Seller
+Sale Date         10-11-2026, 16:01
+Invoice No        B26111307
+
+# Description          Qty  Price  Disc  Amount
+1 Bb white Shirt        1   10.5   -     10.5
+
+Items Purchase : 1 (Qty : 1)
+សរុប    Sub-Total ($) :                    $ 10.5
+បញ្ចុះតម្លៃ Disc. (0%) ($) :               $ 0
+សរុបរួម Grand Total ($) :                  $ 10.5
+សរុបរួម Grand Total (៛) :                  ៛ 43,050
+ប្រាក់ទទួល Received ($) :                  $ 12.2
+ប្រាក់ទទួល Received (៛) :                  ៛ 50,000
+ប្រាក់អាប់ Change ($) :                    $ 1.7
+ប្រាក់អាប់ Change (៛) :                    ៛ 6,950
+បញ្ជាក់ : ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្តូរវិញបានទេ","SUNDAY52B Address: 223C, Street 598, Sangkat Phnom n Penh Thmey, Khan Sen Sok, Phnom Penh. Tel: 087417204 Customer Seller Sale Date Invoice No # Description Bb white e Shirt Customer default 10-11-2026, 16:01 B26111307 Qty Price ។ 10.5 Disc Amount 10.5 សរុប បញ្ចុៈតម្លៃ សរុបរួម សរុបរួម Items Purchase : 1 (Qty : 1) Sub-Total ($) : $ 10.5 Disc. (0%) ($) : $0 Grand Total ($) : $ 10.5 Grand Total ($) : ៛ 43,050 ប្រាក់ទទួល Received ($) : $ 12.2 ប្រាក់ទទួល Received (f) : $ 50,000 ប្រាក់អាប់ Change ($) : $ 1.7 ប្រាក់អាប់ Change ($) : ៛ 6,950 បញ្ជាក់ ; ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្លូរវិញបានទេ",0
+receipt_62,data/Test_Full_Receipts/images/receipt_62.jpeg,"VATTIN : K010-902000959
+Phone: 096 56 47 472
+
+VS11-005          Invoice N° : KL6P42611000748
+Paid By : ABA KHQR          Date Time : 11/29/2026 2:26:00 PM
+Counter : POS-04            Cashier : 
+
+RECEIPT
+
+No DESCRIPTION                 QTY  PRICE  DISC  TOTAL
+001 50% 1863 PAPER BAG          1   1.10   50%   0.550
+    26*32*10CM
+002 7""KUROMI                    1   1.10   0%    1.100
+
+TOTAL QTY
+2                          SUB TOTAL :            $ 1.650
+                           VAT(10%):              $ 0.165
+                           DISCOUNT 0% :          $ 0.000
+                           GRAND TOTAL(USD) :     $ 1.82
+                           GRAND TOTAL (KHR) :    R 7,442
+                           RECEIVED (USD):        $ 1.82
+                           GRAND TOTAL CHANGE (KHR) :   R 0
+
+Thank you! Please come again
+Goods sold are not returnable","វីនសូ គីឡូវម៉ែត្រលេខ៦(ឬស្សីកែវ) លេខអត្តសញ្ញាណកម្ម អតប (VATTIN) : K010-902000959 ផ្លូវជាតិលេខ៥ ឬស្សីកែវ រាជធានីភ្នំពេញ។ Phone: 096 56 47 472 VS11-005 Paid By : ABA KHGR Counter POS .04 Invoice No:KL6P42611000748 Date Time : 11/29/2026 2:26:00 PM Cashier RECEIPT No DESCRIPTION 001 50% 1863 PAPER BAG 26*32*10CM 002 7""KUROMI TOTAL QTY 2 QTY PRICE DISC TOTAL 1.10 50% 0.550 1.10 0% 1,100 SUB TOTAL: $ 1.650 VAT(10%): $ 0.165 DISCOUNT 0%: $ 0.000 GRAND TOTAL(USD) $ 1.82 GRAND TOTAL (KHR) R 7,442 RECEIVED (USD): $ 1.82 GRAND TOTAL OHANGE KHR) Thank you! Please come again ទំនិញទិញរួចមិនអាចដូរវិញបានទេ Goods sold are not returnable",0
+receipt_68,data/Test_Full_Receipts/images/receipt_68.jpeg,"KOI Thé
+ការ៉ាណាក់ គយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+087872151
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+សាខា / Store : REACHTHEANY
+កាលបរិច្ឆេទ / Date : 27/11/2026 14:18 PM
+អ្នកគិតលុយ / Cashier : Morning
+វិក្កយបត្រ / Invoice Number : RTN0090713
+ប្រភេទកម្ម៉ង់ / Order Type : DineIn
+
+WALK-IN
+
+មុខទំនិញ        			តម្លៃ        ចំនួន        សរុប
+Item Name        		Price      Qty        Total
+Golden Bubble Milk Tea   	$2.80        1        $2.80
+  M • 50% • Normal
+  Ice
+Oolong Milk Tea        		$2.60        1        $2.60
+  M • 70% • Less Ice
+សរុបរង / Subtotal        $5.40
+សរុប / TOTAL (USD)        $5.40
+សរុប / TOTAL (KHR)        ៛22,200
+ប្រាក់ទទួល / Amount Received (KHR)        ៛30,000
+ប្រាក់អាប់ / Change Given (USD)        $1.90
+ប្រាក់អាប់ / Change Given (KHR)        ៛7,800
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+/Exchange Rate $1 = KHR 4100 ៛
+
+33
+លេខរង់ចាំ/TICKET
+Enjoy 300MB Fast Speed Internet.
+Thank you and see you again soon!
+Powered by Monakom Technology","KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ 087872151 វិក្កយបត្រ COMMERCIAL INVOICE សាខា / Store : REACHTHEANY កាលបរិច្ឆេទ / Date : 27/11/2026 14:18 PM អ្នកគិតលុយ / Cashier : Morning វិក្កយបត្រ / Invoice Number : RTN0090713 ប្រភេទកម្មង់ / Order Type : Dineln WALK-IN មុខទំនិញ តម្លៃ Item Name Price Golden Bubble Milk Tea $2.80 M 50% Normal lce Oolong Milk Tea $2.60 M 70%Less Ice ចំនួន សរុប Qty Total $2.80 $2.60 សរុបបឋម / Subtota $5.40 សរុប / TOTAL (USD) $5.40 សរុប / TOTAL (KHR) ៛22,200 ប្រាក់ទទួល / Amount Received (KHR) ៛30,000 ប្រាក់អាប់ / Change Given (USD) $1.90 ប្រាក់អាប់ / Change Given (KHR) ៛7,800 តម្លៃរួមបញ្ជូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់ /Exchange Rate $1 = KHR 4100} 33 លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet. Thank you and see you again soonl P ered by Monakom Technoiogy",0
+receipt_74,data/Test_Full_Receipts/images/receipt_74.jpeg,"KOI Thé
+
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+087872151
+
+
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+
+សាខា / Store : REACHTHEANY
+
+កាលបរិច្ឆេទ / Date : 27/11/2026 15:27 PM
+
+អ្នកគិតលុយ / Cashier : Afternoon
+
+វិក្កយបត្រ / Invoice Number : RTN0090741
+
+ប្រភេទកម្មង់ / Order Type : DineIn
+
+WALK-IN
+
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+
+Item Name 	Price Qty Total
+
+Milk Tea 	$2.60  2 $6.60
+
+M • 25% • Normal
+
+Ice
+
+Coconut Jelly 	$0.70
+
+
+
+សរុបបឋម / Subtotal $6.60
+
+សរុប / TOTAL (USD) $6.60
+
+សរុប / TOTAL (KHR) ៛27,100
+
+ប្រាក់ទទួល / Amount Received $6.60
+
+(Phillip)
+
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100 ៛
+
+
+
+61
+
+លេខរង់ចាំ/TICKET
+
+Enjoy 300MB Fast Speed Internet.
+
+Thank you and see you again soon!
+
+Powered by Monakom Technology","KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ 087872151 វិក្កយបត្រ / COMMERCIAL INVOICE សាខា / Store : REACHTHEANY កាលបរិច្ឆេទ / Date : 27/11/2026 15:27 PM អ្នកកិតលុយ / Cashier : Afternoon វិក្កយបត្រ / Invoice Number :RTN0090741 ប្រភេទកម្មង់ / Order Type DineIn WALK-IN មុខទំនិញ តម្លៃ Item Name Price Milk Tea $2.60 M 25% Normal Ice Coconut Jelly $0.70 ចំនួន សរុប Qly Total 2 $6.60 សរុបបឋម / Subtotal $6.60 សរុប / TOTAL (USD) $6.60 សរុប / TOTAL (KHR) ៛27,100 ប្រាក់ទទួល / Amount Received $6.60 (Phillip) តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់ /Exchange Rate $1 = KHR 4100 } 61 លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet. Thank you and see you again soon! Powered by Monakom Technology",0
+receipt_86,data/Test_Full_Receipts/images/receipt_86.jpeg,"KOI Thé
+
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+087872151
+
+
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+
+សាខា / Store : REACHTHEANY
+
+កាលបរិច្ឆេទ / Date : 27/11/2026 15:25 PM
+
+អ្នកគិតលុយ / Cashier : Afternoon
+
+វិក្កយបត្រ / Invoice Number : RTN0090739
+
+ប្រភេទកម្មង់ / Order Type : Mobile
+
+PICKUP
+
+
+
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+
+Item Name Price Qty Total
+
+Grass Jelly Milk Tea $3.20 10 $32.00
+
+M • 70% • No Ice
+
+Wintermelon Milk Tea $2.80 12 $40.80
+
+Special Cup
+
+M • 50% • Less Ice
+
+Brown Sugar Chew $0.60
+
+Chew
+
+
+
+សរុបបឋម / Subtotal $72.80
+
+សរុប / TOTAL (USD) $72.80
+
+សរុប / TOTAL (KHR) ៛298,500
+
+ប្រាក់ទទួល / Amount Received (KOI $72.80
+
+Card-OL)
+
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100 ៛
+
+
+
+59
+
+លេខរង់ចាំ/TICKET
+
+Enjoy 300MB Fast Speed Internet.
+
+Thank you and see you again soon!
+
+Powered by Monakom Technology",KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) •L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ 087872151 វិក្កយបត្រ / COMMERCIAL INVOICE សាខា/ Store : REACHTHEANY កាលបរិច្ឆេទ / Date អ្នកគិតលុយ / Cashier វិក្កយបត្រ / Invoice Number ប្រភេទកម្មង់ / Order Type : 27/11/2026 15:25 PM : Afternoor : RTN0090739 : Mobile PICKUP មុខទំនិញ តម្លៃ Item Name Price Grass Jelly Milk Tea $3.20 M 70% No Ice Wintermelon Milk Tea $2.80 Spacial Cup M 50% Lees Ice Brown Sugar Chew $0.60 Chew ចំនួន សរុប Qty Total 10 $32.00 12 $40.80 សរុបបឋម / Sabtotal $72.80 សរុប / TOTAL (USD) $72.80 សរុប / TOTAL (KHR) 1298.500 ប្រាក់ទទួល / Amount Received (KOI $72.80 Card-OL) តម្លៃរួមបញ្ចូលទាំងអាករ /Incl VAT 10%អត្រាប្តូរប្រាក់ /Exchange Rate $1 = KHR 4100 } 59 លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet Thank you and see you again soon Powered by Monakom Technology,0
+receipt_95,data/Test_Full_Receipts/images/receipt_95.jpeg,"KOI Thé
+
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+087872151
+
+
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+
+សាខា / Store : REACHTHEANY
+
+កាលបរិច្ឆេទ / Date : 27/11/2026 16:55 PM
+
+អ្នកគិតលុយ / Cashier : Afternoon
+
+វិក្កយបត្រ / Invoice Number : RTN0090767
+
+ប្រភេទកម្មង់ / Order Type : Mobile
+
+PICKUP
+
+
+
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+
+Item Name Price Qty Total
+
+Uji Matcha Latte $3.20 1 $3.20
+
+M • 25% • Less Ice
+
+Matcha Lover 50%
+
+OFF
+
+
+
+សរុបបឋម / Subtotal $3.20
+
+ការបញ្ចុះតម្លៃទំនិញ / Item Discount -$1.60
+
+សរុប / TOTAL (USD) $1.60
+
+សរុប / TOTAL (KHR) ៛6,600
+
+ប្រាក់ទទួល / Amount Received (KOI $1.60
+
+Card-OL)
+
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100 ៛
+
+
+
+87
+
+លេខរង់ចាំ/TICKET
+
+Enjoy 300MB Fast Speed Internet.
+
+Thank you and see you again soon!
+
+Powered by Monakom Technology","KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ 087872151 វិក្កយបត្រ / COMMERCIAL INVOICE សាខា/ Store : REACHTHEANY កាលបរិច្ឆេទ / Date : 27/11/2026 16:55 PM អ្នកគិតលុយ / Cashier វិក្គយបត្រ / Invoice Number ប្រភេទកម្មង់ / Order Type : Afternoor : RTN0090767 : Mobile PICKUP មុខទំនិញ តម្លៃ Item Name Price Uji Matcha Latte $3.20 M 25% Less Ice Matcha Lover 50% OFF ចំនួន សរុប Qty Total 1 $3.20 សរុបបឋម/ Subtotal $3.20 ការបញ្ចុះតម្លៃទំនិញ / Item Discount -$1.60 សរុប / TOTAL (USD) $1.60 សរុប / TOTAL (KHR) 16,600 ប្រាក់ទទួល / Amount Received (KO! $1.60 Card-OL) តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់ /Exchange Rate $1 = KHR 4100៖ 87 លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet Thank you and see you again soon! Powered by Monakom Technology",0
+receipt_99,data/Test_Full_Receipts/images/receipt_99.jpeg,"KOI Thé
+
+ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី
+
+លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310
+
+#អាគារលេខ ៣០៣ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក
+
+សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ
+
+087872151
+
+
+
+វិក្កយបត្រ / COMMERCIAL INVOICE
+
+សាខា / Store : REACHTHEANY
+
+កាលបរិច្ឆេទ / Date : 27/11/2026 16:58 PM
+
+អ្នកគិតលុយ / Cashier : Afternoon
+
+វិក្កយបត្រ / Invoice Number : RTN0090770
+
+ប្រភេទកម្មង់ / Order Type : Delivery
+
+WOWNOW
+
+5
+
+
+
+មុខទំនិញ តម្លៃ ចំនួន សរុប
+
+Item Name Price Qty Total
+
+Wintermelon Milk Tea $2.80 1 $2.80
+
+Special Cup
+
+M • Less Ice • 50%
+
+
+
+សរុបបឋម / Subtotal $2.80
+
+សរុប / TOTAL (USD) $2.80
+
+សរុប / TOTAL (KHR) ៛11,500
+
+ប្រាក់ទទួល / Amount Received
+
+(WOWNOW) $2.80
+
+តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់
+
+/Exchange Rate $1 = KHR 4100 ៛
+
+
+
+90
+
+លេខរង់ចាំ/TICKET
+
+Enjoy 300MB Fast Speed Internet.
+
+Thank you and see you again soon!
+
+Powered by Monakom Technology","KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ 087872151 វិក្កយបត្រ / COMMERCIAL INVOICE សាខា/ Store កាលបរិច្ឆេទ / Date អ្នកគិតលុយ / Cashiei វិក្កយបត្រ / Involce Number ប្រភេទកម្មង់ / Order Type : REACHTHEANY : 27/11/2026 16:58 PM : Afternoon :RTN0090770 : Delivery WOWNOW 5 មុខទំនិញ តម្លៃ Item Name Price Wintermelon Milk Tea $2.80 Special Cup M Less Ice 50% ចំនួន សរុប Qty Total $2.80 សរុបបបម/ Subtotal $2.80 សរុប / TOTAL (USD) $2.80 សរុប / TOTAL (KHR) ៛11,500 ប្រាក់ទទួល / Amount Received $2.80 (WOWNOW) តម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់ /Exchange Rate $1 = KHR 4100 { 90 លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet. Thank you and see you again soon! Powered by Monakom Technology",0

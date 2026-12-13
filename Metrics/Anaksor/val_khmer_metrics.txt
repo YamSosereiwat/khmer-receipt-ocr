@@ -1,0 +1,12 @@
+KHMER NLP VALIDATION EVALUATION
+=============================================
+Validation receipts: 14
+
+Original CER:  0.2398 (23.98%)
+Corrected CER: 0.2398 (23.98%)
+
+Original WER:  0.3671 (36.71%)
+Corrected WER: 0.3671 (36.71%)
+
+CER improvement: 0.00 percentage points
+WER improvement: 0.00 percentage points
