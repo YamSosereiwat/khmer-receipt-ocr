@@ -1,0 +1,92 @@
+{
+  "model": "Netra",
+  "split": "dev",
+  "ground_truth_source": "enriched_receipts_all_100.json",
+  "receipt_field_metrics": {
+    "merchant_name": {
+      "TP": 18,
+      "FP": 68,
+      "FN": 66,
+      "precision": 20.93,
+      "recall": 21.43,
+      "f1": 21.18
+    },
+    "date_time": {
+      "TP": 22,
+      "FP": 44,
+      "FN": 61,
+      "precision": 33.33,
+      "recall": 26.51,
+      "f1": 29.53
+    },
+    "subtotal": {
+      "TP": 17,
+      "FP": 43,
+      "FN": 53,
+      "precision": 28.33,
+      "recall": 24.29,
+      "f1": 26.15
+    },
+    "discount": {
+      "TP": 11,
+      "FP": 23,
+      "FN": 33,
+      "precision": 32.35,
+      "recall": 25.0,
+      "f1": 28.21
+    },
+    "tax": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 10,
+      "precision": 100.0,
+      "recall": 9.09,
+      "f1": 16.67
+    },
+    "total_usd": {
+      "TP": 3,
+      "FP": 2,
+      "FN": 82,
+      "precision": 60.0,
+      "recall": 3.53,
+      "f1": 6.67
+    },
+    "total_khr": {
+      "TP": 1,
+      "FP": 3,
+      "FN": 83,
+      "precision": 25.0,
+      "recall": 1.19,
+      "f1": 2.27
+    }
+  },
+  "item_candidate_metrics": [
+    {
+      "threshold": 0.75,
+      "TP": 117,
+      "FP": 762,
+      "FN": 85,
+      "precision": 13.31,
+      "recall": 57.92,
+      "f1": 21.65
+    },
+    {
+      "threshold": 0.85,
+      "TP": 93,
+      "FP": 786,
+      "FN": 109,
+      "precision": 10.58,
+      "recall": 46.04,
+      "f1": 17.21
+    },
+    {
+      "threshold": 0.9,
+      "TP": 79,
+      "FP": 800,
+      "FN": 123,
+      "precision": 8.99,
+      "recall": 39.11,
+      "f1": 14.62
+    }
+  ]
+}

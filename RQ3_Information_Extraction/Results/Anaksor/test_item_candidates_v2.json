@@ -1,0 +1,3763 @@
+[
+  {
+    "receipt_id": "receipt_3",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          11
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 11,
+            "text": "Scissors small#1 1 0.45 0% 0.45"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "1",
+            "source_line_number": 11,
+            "source_line_text": "Scissors small#1 1 0.45 0% 0.45",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 11,
+            "source_line_text": "Scissors small#1 1 0.45 0% 0.45",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0.45",
+            "source_line_number": 11,
+            "source_line_text": "Scissors small#1 1 0.45 0% 0.45",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0",
+            "source_line_number": 11,
+            "source_line_text": "Scissors small#1 1 0.45 0% 0.45",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0.45",
+            "source_line_number": 11,
+            "source_line_text": "Scissors small#1 1 0.45 0% 0.45",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Scissors small#1",
+        "raw_candidate_text": "Scissors small#1 1 0.45 0% 0.45",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          18,
+          19
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 18,
+            "text": "ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received $ 0.45"
+          },
+          {
+            "line_number": 19,
+            "text": "ទឹកប្រាក់ដែលបានទទួល(រៀល) Received ៛ 1,845"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "0.45",
+            "source_line_number": 18,
+            "source_line_text": "ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received $ 0.45",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1,845",
+            "source_line_number": 19,
+            "source_line_text": "ទឹកប្រាក់ដែលបានទទួល(រៀល) Received ៛ 1,845",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received ទឹកប្រាក់ដែលបានទទួល(រៀល) Received",
+        "raw_candidate_text": "ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received $ 0.45\nទឹកប្រាក់ដែលបានទទួល(រៀល) Received ៛ 1,845",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          24,
+          26
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 24,
+            "text": "ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ"
+          },
+          {
+            "line_number": 26,
+            "text": "Goods sold I are not returnable"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ Goods sold I are not returnable",
+        "raw_candidate_text": "ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ\nGoods sold I are not returnable",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_11",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "TUBE COFFEE"
+          },
+          {
+            "line_number": 3,
+            "text": "ស៊ីអេសអូ កាហ្វេ"
+          },
+          {
+            "line_number": 5,
+            "text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440"
+          },
+          {
+            "line_number": 7,
+            "text": "#570AE0, Gt.1, Sangkat Chbar Ampov2, Khan"
+          },
+          {
+            "line_number": 9,
+            "text": "Meanchey, Phnom Penh."
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "07",
+            "source_line_number": 5,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "2400000440",
+            "source_line_number": 5,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "57",
+            "source_line_number": 7,
+            "source_line_text": "#570AE0, Gt.1, Sangkat Chbar Ampov2, Khan",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 7,
+            "source_line_text": "#570AE0, Gt.1, Sangkat Chbar Ampov2, Khan",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "TUBE COFFEE ស៊ីអេសអូ កាហ្វេ លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440 #570AE0, Gt.1, Sangkat Chbar Ampov2, Khan Meanchey, Phnom Penh.",
+        "raw_candidate_text": "TUBE COFFEE\nស៊ីអេសអូ កាហ្វេ\nលេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440\n#570AE0, Gt.1, Sangkat Chbar Ampov2, Khan\nMeanchey, Phnom Penh.",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          13
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 13,
+            "text": "សាខា/ Store : Chbar Ampov"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "សាខា/ Store : Chbar Ampov",
+        "raw_candidate_text": "សាខា/ Store : Chbar Ampov",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          18,
+          20
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 18,
+            "text": "IN"
+          },
+          {
+            "line_number": 20,
+            "text": "មុខទំនិញ តម្លៃ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "IN មុខទំនិញ តម្លៃ",
+        "raw_candidate_text": "IN\nមុខទំនិញ តម្លៃ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          23,
+          24,
+          25
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 23,
+            "text": "Matcha Cream $2.43"
+          },
+          {
+            "line_number": 24,
+            "text": "M • Normal Sweet•"
+          },
+          {
+            "line_number": 25,
+            "text": "Normal Ice"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "2.43",
+            "source_line_number": 23,
+            "source_line_text": "Matcha Cream $2.43",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Matcha Cream M • Normal Sweet• Normal Ice",
+        "raw_candidate_text": "Matcha Cream $2.43\nM • Normal Sweet•\nNormal Ice",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          45,
+          46
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 45,
+            "text": "លេខរង់ចាំ/TICKET"
+          },
+          {
+            "line_number": 46,
+            "text": "How was your experience today?"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "លេខរង់ចាំ/TICKET How was your experience today?",
+        "raw_candidate_text": "លេខរង់ចាំ/TICKET\nHow was your experience today?",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          49
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 49,
+            "text": "Wifi: TubecoffeeCAP"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "Wifi: TubecoffeeCAP",
+        "raw_candidate_text": "Wifi: TubecoffeeCAP",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_18",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "PSC"
+          },
+          {
+            "line_number": 3,
+            "text": "Yuur Foud & Drink Station"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "PSC Yuur Foud & Drink Station",
+        "raw_candidate_text": "PSC\nYuur Foud & Drink Station",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          9
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 9,
+            "text": "District, Phnom Penh"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "District, Phnom Penh",
+        "raw_candidate_text": "District, Phnom Penh",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          16,
+          17
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 16,
+            "text": "អ្នក"
+          },
+          {
+            "line_number": 17,
+            "text": "លក់"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "អ្នក លក់",
+        "raw_candidate_text": "អ្នក\nលក់",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          22,
+          23
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 22,
+            "text": "បរិយាយ"
+          },
+          {
+            "line_number": 23,
+            "text": "បាយសាច់ជ្រូកចៀន"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "បរិយាយ បាយសាច់ជ្រូកចៀន",
+        "raw_candidate_text": "បរិយាយ\nបាយសាច់ជ្រូកចៀន",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          40
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 40,
+            "text": "Remain :"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "Remain :",
+        "raw_candidate_text": "Remain :",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_22",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "KOI The"
+          },
+          {
+            "line_number": 2,
+            "text": "ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី"
+          },
+          {
+            "line_number": 3,
+            "text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310"
+          },
+          {
+            "line_number": 4,
+            "text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក"
+          },
+          {
+            "line_number": 5,
+            "text": "សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "01",
+            "source_line_number": 3,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "104016310",
+            "source_line_number": 3,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៣០៣១",
+            "source_line_number": 4,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "២០០៤",
+            "source_line_number": 4,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "raw_candidate_text": "KOI The\nការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310\n#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          9,
+          11
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 9,
+            "text": "សាខា / Store : TOUL KORK"
+          },
+          {
+            "line_number": 11,
+            "text": "អ្នកកិតលុយ / Cashiei"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "សាខា / Store : TOUL KORK អ្នកកិតលុយ / Cashiei",
+        "raw_candidate_text": "សាខា / Store : TOUL KORK\nអ្នកកិតលុយ / Cashiei",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          16,
+          18
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 16,
+            "text": "WALK-IN"
+          },
+          {
+            "line_number": 18,
+            "text": "មុខទំនិញ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "WALK-IN មុខទំនិញ",
+        "raw_candidate_text": "WALK-IN\nមុខទំនិញ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          22
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 22,
+            "text": "KOI Logo V2"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "KOI Logo V2",
+        "raw_candidate_text": "KOI Logo V2",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          36
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 36,
+            "text": "(Phillip)"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "(Phillip)",
+        "raw_candidate_text": "(Phillip)",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          42
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 42,
+            "text": "លេខាង់ចាំ/TICKET"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "លេខាង់ចាំ/TICKET",
+        "raw_candidate_text": "លេខាង់ចាំ/TICKET",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_7",
+        "source_line_numbers": [
+          45
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 45,
+            "text": "Delivering joy & Happiness with every cup of KOI The"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "Delivering joy & Happiness with every cup of KOI The",
+        "raw_candidate_text": "Delivering joy & Happiness with every cup of KOI The",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_28",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3,
+          5,
+          6,
+          8
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "@mart24"
+          },
+          {
+            "line_number": 3,
+            "text": "EMARI 24 IFL"
+          },
+          {
+            "line_number": 5,
+            "text": "EMART24 IFL"
+          },
+          {
+            "line_number": 6,
+            "text": "#77, Street 259, Poum 10, Sangkat Teuk La'ork"
+          },
+          {
+            "line_number": 8,
+            "text": "Ti1, Khan Toul Kork, Phnom Penh Cambodia"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "4",
+            "source_line_number": 1,
+            "source_line_text": "@mart24",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "24",
+            "source_line_number": 3,
+            "source_line_text": "EMARI 24 IFL",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "4",
+            "source_line_number": 5,
+            "source_line_text": "EMART24 IFL",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "77",
+            "source_line_number": 6,
+            "source_line_text": "#77, Street 259, Poum 10, Sangkat Teuk La'ork",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "259",
+            "source_line_number": 6,
+            "source_line_text": "#77, Street 259, Poum 10, Sangkat Teuk La'ork",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "10",
+            "source_line_number": 6,
+            "source_line_text": "#77, Street 259, Poum 10, Sangkat Teuk La'ork",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "@mart24 EMARI 24 IFL EMART24 IFL #77, Street 259, Poum 10, Sangkat Teuk La'ork Ti1, Khan Toul Kork, Phnom Penh Cambodia",
+        "raw_candidate_text": "@mart24\nEMARI 24 IFL\nEMART24 IFL\n#77, Street 259, Poum 10, Sangkat Teuk La'ork\nTi1, Khan Toul Kork, Phnom Penh Cambodia",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          15,
+          16
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 15,
+            "text": "លេខវិញត្រ/nvoice No"
+          },
+          {
+            "line_number": 16,
+            "text": "ML015/2026/10/0217503"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "15",
+            "source_line_number": 16,
+            "source_line_text": "ML015/2026/10/0217503",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "2026",
+            "source_line_number": 16,
+            "source_line_text": "ML015/2026/10/0217503",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "10",
+            "source_line_number": 16,
+            "source_line_text": "ML015/2026/10/0217503",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0217503",
+            "source_line_number": 16,
+            "source_line_text": "ML015/2026/10/0217503",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "លេខវិញត្រ/nvoice No ML015/2026/10/0217503",
+        "raw_candidate_text": "លេខវិញត្រ/nvoice No\nML015/2026/10/0217503",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          19,
+          21,
+          23
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 19,
+            "text": "លេធយោង/Ref: 54299-002-0042"
+          },
+          {
+            "line_number": 21,
+            "text": "9/POS: EF012-POS9"
+          },
+          {
+            "line_number": 23,
+            "text": "បរិយាយ ចនុួន"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "54299",
+            "source_line_number": 19,
+            "source_line_text": "លេធយោង/Ref: 54299-002-0042",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "002",
+            "source_line_number": 19,
+            "source_line_text": "លេធយោង/Ref: 54299-002-0042",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0042",
+            "source_line_number": 19,
+            "source_line_text": "លេធយោង/Ref: 54299-002-0042",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "9",
+            "source_line_number": 21,
+            "source_line_text": "9/POS: EF012-POS9",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "12",
+            "source_line_number": 21,
+            "source_line_text": "9/POS: EF012-POS9",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "លេធយោង/Ref: 54299-002-0042 9/POS: EF012-POS9 បរិយាយ ចនុួន",
+        "raw_candidate_text": "លេធយោង/Ref: 54299-002-0042\n9/POS: EF012-POS9\nបរិយាយ ចនុួន",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          29
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 29,
+            "text": "Salmon seaweed"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "Salmon seaweed",
+        "raw_candidate_text": "Salmon seaweed",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 33,
+            "text": "onigiri 140g"
+          },
+          {
+            "line_number": 34,
+            "text": "Salmon cheese"
+          },
+          {
+            "line_number": 35,
+            "text": "seaweed onigiri 1.00000 1.91 6% 1.91"
+          },
+          {
+            "line_number": 36,
+            "text": "140g"
+          },
+          {
+            "line_number": 37,
+            "text": "PRINGIES SOURCE"
+          },
+          {
+            "line_number": 38,
+            "text": "CREAM & ONIOH 1.00000 3.26 09% 3.26"
+          },
+          {
+            "line_number": 39,
+            "text": "14X158G"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "14",
+            "source_line_number": 33,
+            "source_line_text": "onigiri 140g",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.00000",
+            "source_line_number": 35,
+            "source_line_text": "seaweed onigiri 1.00000 1.91 6% 1.91",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.91",
+            "source_line_number": 35,
+            "source_line_text": "seaweed onigiri 1.00000 1.91 6% 1.91",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "6",
+            "source_line_number": 35,
+            "source_line_text": "seaweed onigiri 1.00000 1.91 6% 1.91",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.91",
+            "source_line_number": 35,
+            "source_line_text": "seaweed onigiri 1.00000 1.91 6% 1.91",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "14",
+            "source_line_number": 36,
+            "source_line_text": "140g",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.00000",
+            "source_line_number": 38,
+            "source_line_text": "CREAM & ONIOH 1.00000 3.26 09% 3.26",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "3.26",
+            "source_line_number": 38,
+            "source_line_text": "CREAM & ONIOH 1.00000 3.26 09% 3.26",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "09",
+            "source_line_number": 38,
+            "source_line_text": "CREAM & ONIOH 1.00000 3.26 09% 3.26",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "3.26",
+            "source_line_number": 38,
+            "source_line_text": "CREAM & ONIOH 1.00000 3.26 09% 3.26",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 39,
+            "source_line_text": "14X158G",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "5",
+            "source_line_number": 39,
+            "source_line_text": "14X158G",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "onigiri 140g Salmon cheese seaweed onigiri 1.00000 140g PRINGIES SOURCE CREAM & ONIOH 1.00000 14X158G",
+        "raw_candidate_text": "onigiri 140g\nSalmon cheese\nseaweed onigiri 1.00000 1.91 6% 1.91\n140g\nPRINGIES SOURCE\nCREAM & ONIOH 1.00000 3.26 09% 3.26\n14X158G",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          46,
+          48
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 46,
+            "text": "(NVAT Included)"
+          },
+          {
+            "line_number": 48,
+            "text": "អត្រាបូវប្រាក់ (1 ដុល្លារ = 4150 វៀល"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "1",
+            "source_line_number": 48,
+            "source_line_text": "អត្រាបូវប្រាក់ (1 ដុល្លារ = 4150 វៀល",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "4150",
+            "source_line_number": 48,
+            "source_line_text": "អត្រាបូវប្រាក់ (1 ដុល្លារ = 4150 វៀល",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "(NVAT Included) អត្រាបូវប្រាក់ (1 ដុល្លារ = 4150 វៀល",
+        "raw_candidate_text": "(NVAT Included)\nអត្រាបូវប្រាក់ (1 ដុល្លារ = 4150 វៀល",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_7",
+        "source_line_numbers": [
+          52
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 52,
+            "text": "បាក់ទមួយ/Cash Received: $ 6.87"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "6.87",
+            "source_line_number": 52,
+            "source_line_text": "បាក់ទមួយ/Cash Received: $ 6.87",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "បាក់ទមួយ/Cash Received:",
+        "raw_candidate_text": "បាក់ទមួយ/Cash Received: $ 6.87",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_30",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3,
+          5
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "A2"
+          },
+          {
+            "line_number": 3,
+            "text": "Please Check Bill"
+          },
+          {
+            "line_number": 5,
+            "text": "Bill Check No.:2610202600008-1"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "2610202600008",
+            "source_line_number": 5,
+            "source_line_text": "Bill Check No.:2610202600008-1",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 5,
+            "source_line_text": "Bill Check No.:2610202600008-1",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "A2 Please Check Bill Bill Check No.:2610202600008-1",
+        "raw_candidate_text": "A2\nPlease Check Bill\nBill Check No.:2610202600008-1",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          9
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 9,
+            "text": "x Lunch Set A (Salad) 1$ 1 1.00"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "1",
+            "source_line_number": 9,
+            "source_line_text": "x Lunch Set A (Salad) 1$ 1 1.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 9,
+            "source_line_text": "x Lunch Set A (Salad) 1$ 1 1.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.00",
+            "source_line_number": 9,
+            "source_line_text": "x Lunch Set A (Salad) 1$ 1 1.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x Lunch Set A (Salad) 1$",
+        "raw_candidate_text": "x Lunch Set A (Salad) 1$ 1 1.00",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          10
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 10,
+            "text": "x Lunch Set A (Tofu) 1$ 1 1.00"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "1",
+            "source_line_number": 10,
+            "source_line_text": "x Lunch Set A (Tofu) 1$ 1 1.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 10,
+            "source_line_text": "x Lunch Set A (Tofu) 1$ 1 1.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.00",
+            "source_line_number": 10,
+            "source_line_text": "x Lunch Set A (Tofu) 1$ 1 1.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x Lunch Set A (Tofu) 1$",
+        "raw_candidate_text": "x Lunch Set A (Tofu) 1$ 1 1.00",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          11
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 11,
+            "text": "x Lunch Set (Green Tea) 2 1.00"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "2",
+            "source_line_number": 11,
+            "source_line_text": "x Lunch Set (Green Tea) 2 1.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.00",
+            "source_line_number": 11,
+            "source_line_text": "x Lunch Set (Green Tea) 2 1.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x Lunch Set (Green Tea)",
+        "raw_candidate_text": "x Lunch Set (Green Tea) 2 1.00",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          13,
+          14
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 13,
+            "text": "x 172. Japanese Hamburg 1 5.50"
+          },
+          {
+            "line_number": 14,
+            "text": "Steak"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "172",
+            "source_line_number": 13,
+            "source_line_text": "x 172. Japanese Hamburg 1 5.50",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 13,
+            "source_line_text": "x 172. Japanese Hamburg 1 5.50",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "5.50",
+            "source_line_number": 13,
+            "source_line_text": "x 172. Japanese Hamburg 1 5.50",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x 172. Japanese Hamburg Steak",
+        "raw_candidate_text": "x 172. Japanese Hamburg 1 5.50\nSteak",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          15,
+          16
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 15,
+            "text": "x 230. Okonomiyaki (Half 1 3.90"
+          },
+          {
+            "line_number": 16,
+            "text": "size)"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "230",
+            "source_line_number": 15,
+            "source_line_text": "x 230. Okonomiyaki (Half 1 3.90",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 15,
+            "source_line_text": "x 230. Okonomiyaki (Half 1 3.90",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "3.90",
+            "source_line_number": 15,
+            "source_line_text": "x 230. Okonomiyaki (Half 1 3.90",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x 230. Okonomiyaki (Half size)",
+        "raw_candidate_text": "x 230. Okonomiyaki (Half 1 3.90\nsize)",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_7",
+        "source_line_numbers": [
+          17,
+          18,
+          20
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 17,
+            "text": "x 157. Fried Mackerel with 1 5.90"
+          },
+          {
+            "line_number": 18,
+            "text": "Tartar Sauce"
+          },
+          {
+            "line_number": 20,
+            "text": "ITEMS: 7"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "157",
+            "source_line_number": 17,
+            "source_line_text": "x 157. Fried Mackerel with 1 5.90",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 17,
+            "source_line_text": "x 157. Fried Mackerel with 1 5.90",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "5.90",
+            "source_line_number": 17,
+            "source_line_text": "x 157. Fried Mackerel with 1 5.90",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "7",
+            "source_line_number": 20,
+            "source_line_text": "ITEMS: 7",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x 157. Fried Mackerel with Tartar Sauce ITEMS:",
+        "raw_candidate_text": "x 157. Fried Mackerel with 1 5.90\nTartar Sauce\nITEMS: 7",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_8",
+        "source_line_numbers": [
+          25
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 25,
+            "text": "Exchange Rates R4,000.00"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "000.00",
+            "source_line_number": 25,
+            "source_line_text": "Exchange Rates R4,000.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Exchange Rates R4,000.00",
+        "raw_candidate_text": "Exchange Rates R4,000.00",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_38",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          12,
+          13,
+          15
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "F10 F11"
+          },
+          {
+            "line_number": 3,
+            "text": "Alt G"
+          },
+          {
+            "line_number": 5,
+            "text": "អាស័យដ្ឋានៈ ២៧១ មេហ្គាម៉ល ជាន់ទី ៣ ប.ន លេខ ៣០៣"
+          },
+          {
+            "line_number": 6,
+            "text": "និង ៤០១ ជាន់ទី ៤ ផ្លូវ ២៧១ ភូមិ ព្រែកតានូ ស.ង"
+          },
+          {
+            "line_number": 7,
+            "text": "ចាក់អង្រែលើ មណ្ឌ មានជ័យ ភ.ព"
+          },
+          {
+            "line_number": 9,
+            "text": "ផ្សារ ទំនើប"
+          },
+          {
+            "line_number": 10,
+            "text": "ជីប ម៉ុង"
+          },
+          {
+            "line_number": 12,
+            "text": "#Room 303/3F and 401/IF, Chip Mong 271 Mega"
+          },
+          {
+            "line_number": 13,
+            "text": "Mall, St. 271, Phum Prek Ta Nu, Sangkat Chak Angrue"
+          },
+          {
+            "line_number": 15,
+            "text": "Leu, Khan Mean Chey, Phnom Penl"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "0",
+            "source_line_number": 1,
+            "source_line_text": "F10 F11",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 1,
+            "source_line_text": "F10 F11",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "២៧១",
+            "source_line_number": 5,
+            "source_line_text": "អាស័យដ្ឋានៈ ២៧១ មេហ្គាម៉ល ជាន់ទី ៣ ប.ន លេខ ៣០៣",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៣",
+            "source_line_number": 5,
+            "source_line_text": "អាស័យដ្ឋានៈ ២៧១ មេហ្គាម៉ល ជាន់ទី ៣ ប.ន លេខ ៣០៣",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៣០៣",
+            "source_line_number": 5,
+            "source_line_text": "អាស័យដ្ឋានៈ ២៧១ មេហ្គាម៉ល ជាន់ទី ៣ ប.ន លេខ ៣០៣",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៤០១",
+            "source_line_number": 6,
+            "source_line_text": "និង ៤០១ ជាន់ទី ៤ ផ្លូវ ២៧១ ភូមិ ព្រែកតានូ ស.ង",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៤",
+            "source_line_number": 6,
+            "source_line_text": "និង ៤០១ ជាន់ទី ៤ ផ្លូវ ២៧១ ភូមិ ព្រែកតានូ ស.ង",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "២៧១",
+            "source_line_number": 6,
+            "source_line_text": "និង ៤០១ ជាន់ទី ៤ ផ្លូវ ២៧១ ភូមិ ព្រែកតានូ ស.ង",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "303",
+            "source_line_number": 12,
+            "source_line_text": "#Room 303/3F and 401/IF, Chip Mong 271 Mega",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "401",
+            "source_line_number": 12,
+            "source_line_text": "#Room 303/3F and 401/IF, Chip Mong 271 Mega",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "271",
+            "source_line_number": 12,
+            "source_line_text": "#Room 303/3F and 401/IF, Chip Mong 271 Mega",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "271",
+            "source_line_number": 13,
+            "source_line_text": "Mall, St. 271, Phum Prek Ta Nu, Sangkat Chak Angrue",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "F10 F11 Alt G អាស័យដ្ឋានៈ ២៧១ មេហ្គាម៉ល ជាន់ទី ៣ ប.ន លេខ និង ៤០១ ជាន់ទី ៤ ផ្លូវ ២៧១ ភូមិ ព្រែកតានូ ស.ង ចាក់អង្រែលើ មណ្ឌ មានជ័យ ភ.ព ផ្សារ ទំនើប ជីប ម៉ុង #Room 303/3F and 401/IF, Chip Mong 271 Mega Mall, St. 271, Phum Prek Ta Nu, Sangkat Chak Angrue Leu, Khan Mean Chey, Phnom Penl",
+        "raw_candidate_text": "F10 F11\nAlt G\nអាស័យដ្ឋានៈ ២៧១ មេហ្គាម៉ល ជាន់ទី ៣ ប.ន លេខ ៣០៣\nនិង ៤០១ ជាន់ទី ៤ ផ្លូវ ២៧១ ភូមិ ព្រែកតានូ ស.ង\nចាក់អង្រែលើ មណ្ឌ មានជ័យ ភ.ព\nផ្សារ ទំនើប\nជីប ម៉ុង\n#Room 303/3F and 401/IF, Chip Mong 271 Mega\nMall, St. 271, Phum Prek Ta Nu, Sangkat Chak Angrue\nLeu, Khan Mean Chey, Phnom Penl",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          21
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 21,
+            "text": "លេខទូរសព្ទ័"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "លេខទូរសព្ទ័",
+        "raw_candidate_text": "លេខទូរសព្ទ័",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          25,
+          27,
+          29,
+          31,
+          33
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 25,
+            "text": "លេខបង្កាន់ 0053"
+          },
+          {
+            "line_number": 27,
+            "text": "លេខសំគាល់ហាង : 1005"
+          },
+          {
+            "line_number": 29,
+            "text": "អ្នកគិតលុយ 5"
+          },
+          {
+            "line_number": 31,
+            "text": "ម៉ាស៊ីនកិតលុយ POS04"
+          },
+          {
+            "line_number": 33,
+            "text": "បរិយាយមុខទំនិញ បរិមាណ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "0053",
+            "source_line_number": 25,
+            "source_line_text": "លេខបង្កាន់ 0053",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1005",
+            "source_line_number": 27,
+            "source_line_text": "លេខសំគាល់ហាង : 1005",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "5",
+            "source_line_number": 29,
+            "source_line_text": "អ្នកគិតលុយ 5",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "4",
+            "source_line_number": 31,
+            "source_line_text": "ម៉ាស៊ីនកិតលុយ POS04",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "លេខបង្កាន់ លេខសំគាល់ហាង : អ្នកគិតលុយ ម៉ាស៊ីនកិតលុយ POS04 បរិយាយមុខទំនិញ បរិមាណ",
+        "raw_candidate_text": "លេខបង្កាន់ 0053\nលេខសំគាល់ហាង : 1005\nអ្នកគិតលុយ 5\nម៉ាស៊ីនកិតលុយ POS04\nបរិយាយមុខទំនិញ បរិមាណ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          36,
+          38
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 36,
+            "text": "ថ្លែសាឡាក់ឥណ្ឌូនេស៊ី គីឡូ"
+          },
+          {
+            "line_number": 38,
+            "text": "SAL AK PONDOH"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "ថ្លែសាឡាក់ឥណ្ឌូនេស៊ី គីឡូ SAL AK PONDOH",
+        "raw_candidate_text": "ថ្លែសាឡាក់ឥណ្ឌូនេស៊ី គីឡូ\nSAL AK PONDOH",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          42
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 42,
+            "text": "INDONESIA KG"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "INDONESIA KG",
+        "raw_candidate_text": "INDONESIA KG",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          44,
+          46,
+          47,
+          48
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 44,
+            "text": "ថង់ប្លាស្ទិក កណ្តាល"
+          },
+          {
+            "line_number": 46,
+            "text": "PLASTIC BAGM (31CM"
+          },
+          {
+            "line_number": 47,
+            "text": "+19CM)X"
+          },
+          {
+            "line_number": 48,
+            "text": "50.5CMX003MM"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "3",
+            "source_line_number": 46,
+            "source_line_text": "PLASTIC BAGM (31CM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 47,
+            "source_line_text": "+19CM)X",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "50",
+            "source_line_number": 48,
+            "source_line_text": "50.5CMX003MM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0",
+            "source_line_number": 48,
+            "source_line_text": "50.5CMX003MM",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "ថង់ប្លាស្ទិក កណ្តាល PLASTIC BAGM (31CM +19CM)X 50.5CMX003MM",
+        "raw_candidate_text": "ថង់ប្លាស្ទិក កណ្តាល\nPLASTIC BAGM (31CM\n+19CM)X\n50.5CMX003MM",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_7",
+        "source_line_numbers": [
+          51
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 51,
+            "text": "ការ៉េមធ្ងប វ៉លស៍ ៣អិន១ 700ML"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "70",
+            "source_line_number": 51,
+            "source_line_text": "ការ៉េមធ្ងប វ៉លស៍ ៣អិន១ 700ML",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "ការ៉េមធ្ងប វ៉លស៍ ៣អិន១ 700ML",
+        "raw_candidate_text": "ការ៉េមធ្ងប វ៉លស៍ ៣អិន១ 700ML",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_8",
+        "source_line_numbers": [
+          61
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 61,
+            "text": "nd"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "nd",
+        "raw_candidate_text": "nd",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_9",
+        "source_line_numbers": [
+          65
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 65,
+            "text": "sert Delete"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "sert Delete",
+        "raw_candidate_text": "sert Delete",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_10",
+        "source_line_numbers": [
+          71,
+          72,
+          73
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 71,
+            "text": "WALL'S ICE CREAM"
+          },
+          {
+            "line_number": 72,
+            "text": "TUB NEOPOLIT'ANA 4.00"
+          },
+          {
+            "line_number": 73,
+            "text": "3IN1 700M1"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "4.00",
+            "source_line_number": 72,
+            "source_line_text": "TUB NEOPOLIT'ANA 4.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "70",
+            "source_line_number": 73,
+            "source_line_text": "3IN1 700M1",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "WALL'S ICE CREAM TUB NEOPOLIT'ANA 3IN1 700M1",
+        "raw_candidate_text": "WALL'S ICE CREAM\nTUB NEOPOLIT'ANA 4.00\n3IN1 700M1",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_11",
+        "source_line_numbers": [
+          79
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 79,
+            "text": "KHR"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "KHR",
+        "raw_candidate_text": "KHR",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_12",
+        "source_line_numbers": [
+          87
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 87,
+            "text": "Received By CMCB QR (USD)"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "Received By CMCB QR (USD)",
+        "raw_candidate_text": "Received By CMCB QR (USD)",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_13",
+        "source_line_numbers": [
+          95,
+          96,
+          98,
+          99,
+          101
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 95,
+            "text": "ARD PLUS"
+          },
+          {
+            "line_number": 96,
+            "text": "7% of"
+          },
+          {
+            "line_number": 98,
+            "text": "Bacteria'"
+          },
+          {
+            "line_number": 99,
+            "text": "0.40 19, H3N2, HIN1"
+          },
+          {
+            "line_number": 101,
+            "text": "ylococcus and"
+          }
+        ],
+        "numeric_support_lines": [
+          {
+            "line_number": 97,
+            "text": "10.08 0-19,"
+          },
+          {
+            "line_number": 105,
+            "text": "39,700"
+          }
+        ],
+        "numeric_value_candidates": [
+          {
+            "value": "7",
+            "source_line_number": 96,
+            "source_line_text": "7% of",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "10.08",
+            "source_line_number": 97,
+            "source_line_text": "10.08 0-19,",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0",
+            "source_line_number": 97,
+            "source_line_text": "10.08 0-19,",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "19",
+            "source_line_number": 97,
+            "source_line_text": "10.08 0-19,",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0.40",
+            "source_line_number": 99,
+            "source_line_text": "0.40 19, H3N2, HIN1",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "19",
+            "source_line_number": 99,
+            "source_line_text": "0.40 19, H3N2, HIN1",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "39,700",
+            "source_line_number": 105,
+            "source_line_text": "39,700",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "ARD PLUS 7% of Bacteria' 0.40 19, H3N2, HIN1 ylococcus and",
+        "raw_candidate_text": "ARD PLUS\n7% of\nBacteria'\n0.40 19, H3N2, HIN1\nylococcus and",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_14",
+        "source_line_numbers": [
+          107
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 107,
+            "text": "book"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "book",
+        "raw_candidate_text": "book",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_15",
+        "source_line_numbers": [
+          113,
+          114,
+          116,
+          117,
+          119,
+          121
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 113,
+            "text": "9.68 ASUS Al Noise-Canceling"
+          },
+          {
+            "line_number": 114,
+            "text": "Audio for clear speech"
+          },
+          {
+            "line_number": 116,
+            "text": "Physical webcam"
+          },
+          {
+            "line_number": 117,
+            "text": "privacy shield"
+          },
+          {
+            "line_number": 119,
+            "text": "Num Lk"
+          },
+          {
+            "line_number": 121,
+            "text": "PgUp"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "9.68",
+            "source_line_number": 113,
+            "source_line_text": "9.68 ASUS Al Noise-Canceling",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "9.68 ASUS Al Noise-Canceling Audio for clear speech Physical webcam privacy shield Num Lk PgUp",
+        "raw_candidate_text": "9.68 ASUS Al Noise-Canceling\nAudio for clear speech\nPhysical webcam\nprivacy shield\nNum Lk\nPgUp",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_16",
+        "source_line_numbers": [
+          126,
+          128,
+          130,
+          132,
+          133,
+          135
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 126,
+            "text": "PgDn"
+          },
+          {
+            "line_number": 128,
+            "text": "Enter"
+          },
+          {
+            "line_number": 130,
+            "text": "Hami"
+          },
+          {
+            "line_number": 132,
+            "text": "Fast and stable"
+          },
+          {
+            "line_number": 133,
+            "text": "ASUS WiFi Master"
+          },
+          {
+            "line_number": 135,
+            "text": "Long 1.4 mm key travel"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "1.4",
+            "source_line_number": 135,
+            "source_line_text": "Long 1.4 mm key travel",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "PgDn Enter Hami Fast and stable ASUS WiFi Master Long 1.4 mm key travel",
+        "raw_candidate_text": "PgDn\nEnter\nHami\nFast and stable\nASUS WiFi Master\nLong 1.4 mm key travel",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_41",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "SUNDAY52B"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "SUNDAY52B",
+        "raw_candidate_text": "SUNDAY52B",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          4
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 4,
+            "text": "Thmey, Khan Sen Sok, Phnom Penh."
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "Thmey, Khan Sen Sok, Phnom Penh.",
+        "raw_candidate_text": "Thmey, Khan Sen Sok, Phnom Penh.",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          13
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 13,
+            "text": "Bb white e Shirt"
+          }
+        ],
+        "numeric_support_lines": [
+          {
+            "line_number": 17,
+            "text": "10-11-2026, 16:01"
+          }
+        ],
+        "numeric_value_candidates": [
+          {
+            "value": "10",
+            "source_line_number": 17,
+            "source_line_text": "10-11-2026, 16:01",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "11",
+            "source_line_number": 17,
+            "source_line_text": "10-11-2026, 16:01",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "2026",
+            "source_line_number": 17,
+            "source_line_text": "10-11-2026, 16:01",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "16",
+            "source_line_number": 17,
+            "source_line_text": "10-11-2026, 16:01",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "01",
+            "source_line_number": 17,
+            "source_line_text": "10-11-2026, 16:01",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Bb white e Shirt",
+        "raw_candidate_text": "Bb white e Shirt",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          18
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 18,
+            "text": "B26111307"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "6111307",
+            "source_line_number": 18,
+            "source_line_text": "B26111307",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "B26111307",
+        "raw_candidate_text": "B26111307",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          30
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 30,
+            "text": "បញ្ចុៈតម្លៃ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "បញ្ចុៈតម្លៃ",
+        "raw_candidate_text": "បញ្ចុៈតម្លៃ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          39,
+          40
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 39,
+            "text": "ប្រាក់ទទួល Received ($) : $ 12.2"
+          },
+          {
+            "line_number": 40,
+            "text": "ប្រាក់ទទួល Received (f) : $ 50,000"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "12.2",
+            "source_line_number": 39,
+            "source_line_text": "ប្រាក់ទទួល Received ($) : $ 12.2",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "50,000",
+            "source_line_number": 40,
+            "source_line_text": "ប្រាក់ទទួល Received (f) : $ 50,000",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "ប្រាក់ទទួល Received ($) : ប្រាក់ទទួល Received (f) :",
+        "raw_candidate_text": "ប្រាក់ទទួល Received ($) : $ 12.2\nប្រាក់ទទួល Received (f) : $ 50,000",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_7",
+        "source_line_numbers": [
+          44
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 44,
+            "text": "បញ្ជាក់ ; ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្លូរវិញបានទេ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "បញ្ជាក់ ; ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្លូរវិញបានទេ",
+        "raw_candidate_text": "បញ្ជាក់ ; ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្លូរវិញបានទេ",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_62",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3,
+          4,
+          6,
+          8,
+          10,
+          11
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "វីនសូ គីឡូវម៉ែត្រលេខ៦(ឬស្សីកែវ)"
+          },
+          {
+            "line_number": 3,
+            "text": "លេខអត្តសញ្ញាណកម្ម អតប (VATTIN) : K010-902000959"
+          },
+          {
+            "line_number": 4,
+            "text": "ផ្លូវជាតិលេខ៥ ឬស្សីកែវ រាជធានីភ្នំពេញ។"
+          },
+          {
+            "line_number": 6,
+            "text": "Phone: 096 56 47 472"
+          },
+          {
+            "line_number": 8,
+            "text": "VS11-005"
+          },
+          {
+            "line_number": 10,
+            "text": "Paid By : ABA KHGR"
+          },
+          {
+            "line_number": 11,
+            "text": "Counter POS .04"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "10",
+            "source_line_number": 3,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម អតប (VATTIN) : K010-902000959",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "902000959",
+            "source_line_number": 3,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម អតប (VATTIN) : K010-902000959",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "096",
+            "source_line_number": 6,
+            "source_line_text": "Phone: 096 56 47 472",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "56",
+            "source_line_number": 6,
+            "source_line_text": "Phone: 096 56 47 472",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "47",
+            "source_line_number": 6,
+            "source_line_text": "Phone: 096 56 47 472",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "472",
+            "source_line_number": 6,
+            "source_line_text": "Phone: 096 56 47 472",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 8,
+            "source_line_text": "VS11-005",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "005",
+            "source_line_number": 8,
+            "source_line_text": "VS11-005",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "04",
+            "source_line_number": 11,
+            "source_line_text": "Counter POS .04",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "វីនសូ គីឡូវម៉ែត្រលេខ៦(ឬស្សីកែវ) លេខអត្តសញ្ញាណកម្ម អតប (VATTIN) : K010-902000959 ផ្លូវជាតិលេខ៥ ឬស្សីកែវ រាជធានីភ្នំពេញ។ Phone: VS11-005 Paid By : ABA KHGR Counter POS .04",
+        "raw_candidate_text": "វីនសូ គីឡូវម៉ែត្រលេខ៦(ឬស្សីកែវ)\nលេខអត្តសញ្ញាណកម្ម អតប (VATTIN) : K010-902000959\nផ្លូវជាតិលេខ៥ ឬស្សីកែវ រាជធានីភ្នំពេញ។\nPhone: 096 56 47 472\nVS11-005\nPaid By : ABA KHGR\nCounter POS .04",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          18
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 18,
+            "text": "RECEIPT"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "RECEIPT",
+        "raw_candidate_text": "RECEIPT",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          22,
+          23,
+          25
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 22,
+            "text": "001 50% 1863 PAPER BAG"
+          },
+          {
+            "line_number": 23,
+            "text": "26*32*10CM"
+          },
+          {
+            "line_number": 25,
+            "text": "002 7\"KUROMI"
+          }
+        ],
+        "numeric_support_lines": [
+          {
+            "line_number": 35,
+            "text": "1.10 0% 1,100"
+          }
+        ],
+        "numeric_value_candidates": [
+          {
+            "value": "001",
+            "source_line_number": 22,
+            "source_line_text": "001 50% 1863 PAPER BAG",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "50",
+            "source_line_number": 22,
+            "source_line_text": "001 50% 1863 PAPER BAG",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1863",
+            "source_line_number": 22,
+            "source_line_text": "001 50% 1863 PAPER BAG",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "26",
+            "source_line_number": 23,
+            "source_line_text": "26*32*10CM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "32",
+            "source_line_number": 23,
+            "source_line_text": "26*32*10CM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 23,
+            "source_line_text": "26*32*10CM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "002",
+            "source_line_number": 25,
+            "source_line_text": "002 7\"KUROMI",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "7",
+            "source_line_number": 25,
+            "source_line_text": "002 7\"KUROMI",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.10",
+            "source_line_number": 35,
+            "source_line_text": "1.10 0% 1,100",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0",
+            "source_line_number": 35,
+            "source_line_text": "1.10 0% 1,100",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1,100",
+            "source_line_number": 35,
+            "source_line_text": "1.10 0% 1,100",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "001 50% 1863 PAPER BAG 26*32*10CM 002 7\"KUROMI",
+        "raw_candidate_text": "001 50% 1863 PAPER BAG\n26*32*10CM\n002 7\"KUROMI",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          47
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 47,
+            "text": "RECEIVED (USD): $ 1.82"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "1.82",
+            "source_line_number": 47,
+            "source_line_text": "RECEIVED (USD): $ 1.82",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "RECEIVED (USD):",
+        "raw_candidate_text": "RECEIVED (USD): $ 1.82",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          52,
+          54
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 52,
+            "text": "ទំនិញទិញរួចមិនអាចដូរវិញបានទេ"
+          },
+          {
+            "line_number": 54,
+            "text": "Goods sold are not returnable"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "ទំនិញទិញរួចមិនអាចដូរវិញបានទេ Goods sold are not returnable",
+        "raw_candidate_text": "ទំនិញទិញរួចមិនអាចដូរវិញបានទេ\nGoods sold are not returnable",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_68",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "KOI The"
+          },
+          {
+            "line_number": 3,
+            "text": "ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី"
+          },
+          {
+            "line_number": 4,
+            "text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310"
+          },
+          {
+            "line_number": 5,
+            "text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក"
+          },
+          {
+            "line_number": 6,
+            "text": "សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "01",
+            "source_line_number": 4,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "104016310",
+            "source_line_number": 4,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៣០៣១",
+            "source_line_number": 5,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "២០០៤",
+            "source_line_number": 5,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "raw_candidate_text": "KOI The\nការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310\n#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          12
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 12,
+            "text": "សាខា / Store : REACHTHEANY"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "សាខា / Store : REACHTHEANY",
+        "raw_candidate_text": "សាខា / Store : REACHTHEANY",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          21,
+          22
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 21,
+            "text": "WALK-IN"
+          },
+          {
+            "line_number": 22,
+            "text": "មុខទំនិញ តម្លៃ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "WALK-IN មុខទំនិញ តម្លៃ",
+        "raw_candidate_text": "WALK-IN\nមុខទំនិញ តម្លៃ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 25,
+            "text": "Golden Bubble Milk Tea $2.80"
+          },
+          {
+            "line_number": 26,
+            "text": "M 50% Normal"
+          },
+          {
+            "line_number": 27,
+            "text": "lce"
+          },
+          {
+            "line_number": 28,
+            "text": "Oolong Milk Tea $2.60"
+          },
+          {
+            "line_number": 29,
+            "text": "M 70%Less Ice"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "2.80",
+            "source_line_number": 25,
+            "source_line_text": "Golden Bubble Milk Tea $2.80",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "50",
+            "source_line_number": 26,
+            "source_line_text": "M 50% Normal",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "2.60",
+            "source_line_number": 28,
+            "source_line_text": "Oolong Milk Tea $2.60",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "70",
+            "source_line_number": 29,
+            "source_line_text": "M 70%Less Ice",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Golden Bubble Milk Tea M 50% Normal lce Oolong Milk Tea M 70%Less Ice",
+        "raw_candidate_text": "Golden Bubble Milk Tea $2.80\nM 50% Normal\nlce\nOolong Milk Tea $2.60\nM 70%Less Ice",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          50,
+          51
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 50,
+            "text": "លេខរង់ចាំ/TICKET"
+          },
+          {
+            "line_number": 51,
+            "text": "Enjoy 300MB Fast Speed Internet."
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "30",
+            "source_line_number": 51,
+            "source_line_text": "Enjoy 300MB Fast Speed Internet.",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.",
+        "raw_candidate_text": "លេខរង់ចាំ/TICKET\nEnjoy 300MB Fast Speed Internet.",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          54
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 54,
+            "text": "P ered by Monakom Technoiogy"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "P ered by Monakom Technoiogy",
+        "raw_candidate_text": "P ered by Monakom Technoiogy",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_74",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "KOI The"
+          },
+          {
+            "line_number": 3,
+            "text": "ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី"
+          },
+          {
+            "line_number": 4,
+            "text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310"
+          },
+          {
+            "line_number": 5,
+            "text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក"
+          },
+          {
+            "line_number": 6,
+            "text": "សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "01",
+            "source_line_number": 4,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "104016310",
+            "source_line_number": 4,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៣០៣១",
+            "source_line_number": 5,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "២០០៤",
+            "source_line_number": 5,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "raw_candidate_text": "KOI The\nការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310\n#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          12
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 12,
+            "text": "សាខា / Store : REACHTHEANY"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "សាខា / Store : REACHTHEANY",
+        "raw_candidate_text": "សាខា / Store : REACHTHEANY",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          18,
+          19
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 18,
+            "text": "WALK-IN"
+          },
+          {
+            "line_number": 19,
+            "text": "មុខទំនិញ តម្លៃ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "WALK-IN មុខទំនិញ តម្លៃ",
+        "raw_candidate_text": "WALK-IN\nមុខទំនិញ តម្លៃ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          22,
+          23,
+          24,
+          25
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 22,
+            "text": "Milk Tea $2.60"
+          },
+          {
+            "line_number": 23,
+            "text": "M 25% Normal"
+          },
+          {
+            "line_number": 24,
+            "text": "Ice"
+          },
+          {
+            "line_number": 25,
+            "text": "Coconut Jelly $0.70"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "2.60",
+            "source_line_number": 22,
+            "source_line_text": "Milk Tea $2.60",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "25",
+            "source_line_number": 23,
+            "source_line_text": "M 25% Normal",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0.70",
+            "source_line_number": 25,
+            "source_line_text": "Coconut Jelly $0.70",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Milk Tea M 25% Normal Ice Coconut Jelly",
+        "raw_candidate_text": "Milk Tea $2.60\nM 25% Normal\nIce\nCoconut Jelly $0.70",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          36
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 36,
+            "text": "(Phillip)"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "(Phillip)",
+        "raw_candidate_text": "(Phillip)",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          43,
+          45
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 43,
+            "text": "លេខរង់ចាំ/TICKET"
+          },
+          {
+            "line_number": 45,
+            "text": "Enjoy 300MB Fast Speed Internet."
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "30",
+            "source_line_number": 45,
+            "source_line_text": "Enjoy 300MB Fast Speed Internet.",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.",
+        "raw_candidate_text": "លេខរង់ចាំ/TICKET\nEnjoy 300MB Fast Speed Internet.",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_86",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "KOI The"
+          },
+          {
+            "line_number": 2,
+            "text": "ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី"
+          },
+          {
+            "line_number": 3,
+            "text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) •L001-104016310"
+          },
+          {
+            "line_number": 4,
+            "text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក"
+          },
+          {
+            "line_number": 5,
+            "text": "សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "01",
+            "source_line_number": 3,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) •L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "104016310",
+            "source_line_number": 3,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) •L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៣០៣១",
+            "source_line_number": 4,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "២០០៤",
+            "source_line_number": 4,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) •L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "raw_candidate_text": "KOI The\nការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTIN) •L001-104016310\n#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          10
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 10,
+            "text": "សាខា/ Store : REACHTHEANY"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "សាខា/ Store : REACHTHEANY",
+        "raw_candidate_text": "សាខា/ Store : REACHTHEANY",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          30,
+          31,
+          33,
+          34,
+          36,
+          37
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 17,
+            "text": ": 27/11/2026 15:25 PM"
+          },
+          {
+            "line_number": 19,
+            "text": ": Afternoor"
+          },
+          {
+            "line_number": 21,
+            "text": ": RTN0090739"
+          },
+          {
+            "line_number": 23,
+            "text": ": Mobile"
+          },
+          {
+            "line_number": 25,
+            "text": "PICKUP"
+          },
+          {
+            "line_number": 27,
+            "text": "មុខទំនិញ តម្លៃ"
+          },
+          {
+            "line_number": 29,
+            "text": "Grass Jelly Milk Tea $3.20"
+          },
+          {
+            "line_number": 30,
+            "text": "M 70% No Ice"
+          },
+          {
+            "line_number": 31,
+            "text": "Wintermelon Milk Tea $2.80"
+          },
+          {
+            "line_number": 33,
+            "text": "Spacial Cup"
+          },
+          {
+            "line_number": 34,
+            "text": "M 50% Lees Ice"
+          },
+          {
+            "line_number": 36,
+            "text": "Brown Sugar Chew $0.60"
+          },
+          {
+            "line_number": 37,
+            "text": "Chew"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "27",
+            "source_line_number": 17,
+            "source_line_text": ": 27/11/2026 15:25 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "11",
+            "source_line_number": 17,
+            "source_line_text": ": 27/11/2026 15:25 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "2026",
+            "source_line_number": 17,
+            "source_line_text": ": 27/11/2026 15:25 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "15",
+            "source_line_number": 17,
+            "source_line_text": ": 27/11/2026 15:25 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "25",
+            "source_line_number": 17,
+            "source_line_text": ": 27/11/2026 15:25 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "090739",
+            "source_line_number": 21,
+            "source_line_text": ": RTN0090739",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "3.20",
+            "source_line_number": 29,
+            "source_line_text": "Grass Jelly Milk Tea $3.20",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "70",
+            "source_line_number": 30,
+            "source_line_text": "M 70% No Ice",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "2.80",
+            "source_line_number": 31,
+            "source_line_text": "Wintermelon Milk Tea $2.80",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "50",
+            "source_line_number": 34,
+            "source_line_text": "M 50% Lees Ice",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0.60",
+            "source_line_number": 36,
+            "source_line_text": "Brown Sugar Chew $0.60",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": ": 27/11/2026 15:25 PM : Afternoor : RTN0090739 : Mobile PICKUP មុខទំនិញ តម្លៃ Grass Jelly Milk Tea M 70% No Ice Wintermelon Milk Tea Spacial Cup M 50% Lees Ice Brown Sugar Chew Chew",
+        "raw_candidate_text": ": 27/11/2026 15:25 PM\n: Afternoor\n: RTN0090739\n: Mobile\nPICKUP\nមុខទំនិញ តម្លៃ\nGrass Jelly Milk Tea $3.20\nM 70% No Ice\nWintermelon Milk Tea $2.80\nSpacial Cup\nM 50% Lees Ice\nBrown Sugar Chew $0.60\nChew",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          51
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 51,
+            "text": "Card-OL)"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "Card-OL)",
+        "raw_candidate_text": "Card-OL)",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          57,
+          59
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 57,
+            "text": "លេខរង់ចាំ/TICKET"
+          },
+          {
+            "line_number": 59,
+            "text": "Enjoy 300MB Fast Speed Internet"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "30",
+            "source_line_number": 59,
+            "source_line_text": "Enjoy 300MB Fast Speed Internet",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet",
+        "raw_candidate_text": "លេខរង់ចាំ/TICKET\nEnjoy 300MB Fast Speed Internet",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_95",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "KOI The"
+          },
+          {
+            "line_number": 2,
+            "text": "ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី"
+          },
+          {
+            "line_number": 3,
+            "text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310"
+          },
+          {
+            "line_number": 4,
+            "text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក"
+          },
+          {
+            "line_number": 5,
+            "text": "សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "01",
+            "source_line_number": 3,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "104016310",
+            "source_line_number": 3,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៣០៣១",
+            "source_line_number": 4,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "២០០៤",
+            "source_line_number": 4,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "raw_candidate_text": "KOI The\nការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310\n#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          10
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 10,
+            "text": "សាខា/ Store : REACHTHEANY"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "សាខា/ Store : REACHTHEANY",
+        "raw_candidate_text": "សាខា/ Store : REACHTHEANY",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          16,
+          17,
+          18,
+          19,
+          21
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 16,
+            "text": ": Afternoor"
+          },
+          {
+            "line_number": 17,
+            "text": ": RTN0090767"
+          },
+          {
+            "line_number": 18,
+            "text": ": Mobile"
+          },
+          {
+            "line_number": 19,
+            "text": "PICKUP"
+          },
+          {
+            "line_number": 21,
+            "text": "មុខទំនិញ តម្លៃ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "090767",
+            "source_line_number": 17,
+            "source_line_text": ": RTN0090767",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": ": Afternoor : RTN0090767 : Mobile PICKUP មុខទំនិញ តម្លៃ",
+        "raw_candidate_text": ": Afternoor\n: RTN0090767\n: Mobile\nPICKUP\nមុខទំនិញ តម្លៃ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 24,
+            "text": "Uji Matcha Latte $3.20"
+          },
+          {
+            "line_number": 25,
+            "text": "M 25% Less Ice"
+          },
+          {
+            "line_number": 26,
+            "text": "Matcha Lover 50%"
+          },
+          {
+            "line_number": 27,
+            "text": "OFF"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "3.20",
+            "source_line_number": 24,
+            "source_line_text": "Uji Matcha Latte $3.20",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "25",
+            "source_line_number": 25,
+            "source_line_text": "M 25% Less Ice",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "50",
+            "source_line_number": 26,
+            "source_line_text": "Matcha Lover 50%",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Uji Matcha Latte M 25% Less Ice Matcha Lover OFF",
+        "raw_candidate_text": "Uji Matcha Latte $3.20\nM 25% Less Ice\nMatcha Lover 50%\nOFF",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          40
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 40,
+            "text": "Card-OL)"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "Card-OL)",
+        "raw_candidate_text": "Card-OL)",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          47,
+          49
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 47,
+            "text": "លេខរង់ចាំ/TICKET"
+          },
+          {
+            "line_number": 49,
+            "text": "Enjoy 300MB Fast Speed Internet"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "30",
+            "source_line_number": 49,
+            "source_line_text": "Enjoy 300MB Fast Speed Internet",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet",
+        "raw_candidate_text": "លេខរង់ចាំ/TICKET\nEnjoy 300MB Fast Speed Internet",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_99",
+    "source": "Anaksor-OCR",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 1,
+            "text": "KOI The"
+          },
+          {
+            "line_number": 3,
+            "text": "ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី"
+          },
+          {
+            "line_number": 4,
+            "text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310"
+          },
+          {
+            "line_number": 5,
+            "text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក"
+          },
+          {
+            "line_number": 6,
+            "text": "សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "01",
+            "source_line_number": 4,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "104016310",
+            "source_line_number": 4,
+            "source_line_text": "លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "៣០៣១",
+            "source_line_number": 5,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "២០០៤",
+            "source_line_number": 5,
+            "source_line_text": "#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "raw_candidate_text": "KOI The\nការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310\n#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          10,
+          12
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 10,
+            "text": "សាខា/ Store"
+          },
+          {
+            "line_number": 12,
+            "text": "អ្នកគិតលុយ / Cashiei"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "សាខា/ Store អ្នកគិតលុយ / Cashiei",
+        "raw_candidate_text": "សាខា/ Store\nអ្នកគិតលុយ / Cashiei",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          16,
+          18,
+          20,
+          22,
+          24,
+          25
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 16,
+            "text": ": REACHTHEANY"
+          },
+          {
+            "line_number": 18,
+            "text": ": 27/11/2026 16:58 PM"
+          },
+          {
+            "line_number": 20,
+            "text": ": Afternoon"
+          },
+          {
+            "line_number": 22,
+            "text": ":RTN0090770"
+          },
+          {
+            "line_number": 24,
+            "text": ": Delivery"
+          },
+          {
+            "line_number": 25,
+            "text": "WOWNOW"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "27",
+            "source_line_number": 18,
+            "source_line_text": ": 27/11/2026 16:58 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "11",
+            "source_line_number": 18,
+            "source_line_text": ": 27/11/2026 16:58 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "2026",
+            "source_line_number": 18,
+            "source_line_text": ": 27/11/2026 16:58 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "16",
+            "source_line_number": 18,
+            "source_line_text": ": 27/11/2026 16:58 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "58",
+            "source_line_number": 18,
+            "source_line_text": ": 27/11/2026 16:58 PM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "090770",
+            "source_line_number": 22,
+            "source_line_text": ":RTN0090770",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": ": REACHTHEANY : 27/11/2026 16:58 PM : Afternoon :RTN0090770 : Delivery WOWNOW",
+        "raw_candidate_text": ": REACHTHEANY\n: 27/11/2026 16:58 PM\n: Afternoon\n:RTN0090770\n: Delivery\nWOWNOW",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          29
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 29,
+            "text": "មុខទំនិញ តម្លៃ"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "មុខទំនិញ តម្លៃ",
+        "raw_candidate_text": "មុខទំនិញ តម្លៃ",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          32,
+          34,
+          36
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 32,
+            "text": "Wintermelon Milk Tea $2.80"
+          },
+          {
+            "line_number": 34,
+            "text": "Special Cup"
+          },
+          {
+            "line_number": 36,
+            "text": "M Less Ice 50%"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "2.80",
+            "source_line_number": 32,
+            "source_line_text": "Wintermelon Milk Tea $2.80",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "50",
+            "source_line_number": 36,
+            "source_line_text": "M Less Ice 50%",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Wintermelon Milk Tea Special Cup M Less Ice",
+        "raw_candidate_text": "Wintermelon Milk Tea $2.80\nSpecial Cup\nM Less Ice 50%",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_6",
+        "source_line_numbers": [
+          48
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 48,
+            "text": "(WOWNOW)"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "(WOWNOW)",
+        "raw_candidate_text": "(WOWNOW)",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_7",
+        "source_line_numbers": [
+          56,
+          58
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 56,
+            "text": "លេខរង់ចាំ/TICKET"
+          },
+          {
+            "line_number": 58,
+            "text": "Enjoy 300MB Fast Speed Internet."
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "30",
+            "source_line_number": 58,
+            "source_line_text": "Enjoy 300MB Fast Speed Internet.",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.",
+        "raw_candidate_text": "លេខរង់ចាំ/TICKET\nEnjoy 300MB Fast Speed Internet.",
+        "review_status": "needs_review"
+      }
+    ]
+  }
+]

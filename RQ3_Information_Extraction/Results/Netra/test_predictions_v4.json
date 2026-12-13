@@ -1,0 +1,1035 @@
+[
+  {
+    "receipt_id": "receipt_3",
+    "merchant_name": "Method: Bank (ABA bank)",
+    "date_time": null,
+    "subtotal": "0.45",
+    "discount": "0",
+    "tax": null,
+    "total_usd": "0.45",
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 18,
+        "text": "0.45",
+        "possible_prices": [
+          "0.45"
+        ],
+        "possible_quantities": [
+          "0",
+          "45"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 20,
+        "text": "0.45",
+        "possible_prices": [
+          "0.45"
+        ],
+        "possible_quantities": [
+          "0",
+          "45"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 29,
+        "text": "ទកប្រាកដល់បានទទួល( ជណ្ឋារ) Received $ 0.45",
+        "possible_prices": [
+          "$ 0.45"
+        ],
+        "possible_quantities": [
+          "0",
+          "45"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 30,
+        "text": "thi ) received $ 0.45",
+        "possible_prices": [
+          "$ 0.45"
+        ],
+        "possible_quantities": [
+          "0",
+          "45"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "INVOICE\nCustomer: អតិថិជនពាក់រាណ\nDate Time: 27-1026\n09 29\nMethod: Bank (ABA bank)\nCashier,\nល.វ បរិយាយ\nបរិមាណ តម្លៃ ( បញ្ចុះ\nបរិមាណ តម្លៃ\nបញ្ជា,\nសរុប\nNo Description\nprico Dis.\nQty\nTotal\n1 Scissorsmall#1\n1\n0.45\n096\n0.45\nTotal Qty 1\nទឹកប្រាក់សរុប Sub Total $ 0.45\nទកញ្ញាករាបរុប Sub Total $ 0.45\nLandon States . ទឹកប្រាក់បញ្ជាះតំលៃសរុប Discount $ 0\nទឹកប្រាកបញ្ចុះតលេសរុប Discount $ 0\nទឹកប្រាក់សរុបចុងក្រោយ$ Grand Total $ 0.45\nមក៥វាពុលរុបបុរេ(កាយ$ Grand Total $ 0.45\nទកប្រាកសរុបចុងក្រោយ Grand Total $ 1 845\nទកប្រាកដល់បានទទួល( ជណ្ឋារ) Received $ 0.45\nthi ) received $ 0.45\nទឹកប្រាក់ដែលបានទទួល(វៀល៍) Received រ 1,845\nល) Received $ 1 845\nទក្ខប្រាកអាប(ដុល្លារ) Change $ 0\nទកប្រាកអាប(រៀល) Change 0\nThank you ! Please come again\nទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ\nGoodsold are not returnable\n"
+  },
+  {
+    "receipt_id": "receipt_11",
+    "merchant_name": "TUBE COFFEE",
+    "date_time": "25/10/2026 15:25 PM",
+    "subtotal": "2",
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 32,
+        "text": "$2.43",
+        "possible_prices": [
+          "$2.43"
+        ],
+        "possible_quantities": [
+          "2",
+          "43"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 37,
+        "text": "$2.43 ,",
+        "possible_prices": [
+          "$2.43"
+        ],
+        "possible_quantities": [
+          "2",
+          "43"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 40,
+        "text": "$2.43",
+        "possible_prices": [
+          "$2.43"
+        ],
+        "possible_quantities": [
+          "2",
+          "43"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 47,
+        "text": "$3.00",
+        "possible_prices": [
+          "$3.00"
+        ],
+        "possible_quantities": [
+          "3",
+          "00"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 53,
+        "text": "$0.57",
+        "possible_prices": [
+          "$0.57"
+        ],
+        "possible_quantities": [
+          "0",
+          "57"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "TUBE COFFEE\nស៊ីអេសអូ កាហ្វេ\nលេខអត្តសញ្ញាណកម្ម (Vattin) : E007-240440\nអ្កលញ្ញាណកម្ម (VATTIN)\n#570AE0, Gt.1, Sangkat.Chbar Ampov2, Khan\nJAEO, Gt.1, Sangkat Chbar Ampov2, Khan\nMeanchey, Phnom Penh.\nរកយបត្រ / COMMERCIAL !NVOICE\nលាមា / Store\nChbar Ampov\nកាលបរិច្ឆេទ / Date\n25/10/2026 15:25 PM\nអ្នកគិតលុយ / Cashier\nវិក្កយបត្រ / Invoice Numbe\n= INVO103504\nhway / Invoice Number\nប្រភេទកម្មង់ / Order Type\nប្រភេទកម្មង / Order Type\nDineln\nIN\nមុខទំនិញ\nចំនួន\nសរុប\nតម្លៃ\nitem Name\nTotal\nPrice\nQty\nMatcha Cream\n$2 ,43\n1\n$2.43\nM . Normal Sweet .\nNormal Ice\nសរុបឋម / Subtotal\n$2\n$2.43 ,\n43 .\nសរុប / TOTAL (USD)\n$2.43\nសរុប / TOTAL (KHR)\n#10,០០០\nប្រាក់ទទួល / A\nint Received\n(USD)\nប្រាក់ទទួល / Amount Receive\n$3.00\nប្រាក់អាប់\n(USD)\nChange Giv\nប្រាក់អាប់ / C\nGlven (U\n$0.57\nS M ប្រាក់អាប់\nChange G\nGiven\n(KHR)\nប្រាក់អាប់ /\n2,300\nតម្លៃរួមបញ្ចូលទាំងអាករ\n/lncl.\nVAT\n10% អត្រាប្តូរប្រាក់\n/Exchange\n$1 = KHR\nRate\n4100\n4 1\nលេខរង់ចាំ/TICKET\nexperience\nHow\ntoday?\nyour\nWas\nThank\nback\nplease\ncome\nagain,\nyoul,\nWifi:\nTubecoffeeCAP\nMonakom\nby\nTechnology\npowered\n"
+  },
+  {
+    "receipt_id": "receipt_18",
+    "merchant_name": "poc",
+    "date_time": "26-10-2026, 08:50",
+    "subtotal": "0.3",
+    "discount": "0.00",
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 25,
+        "text": "2.7",
+        "possible_prices": [
+          "2.7"
+        ],
+        "possible_quantities": [
+          "2",
+          "7"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 33,
+        "text": "$ 0.3",
+        "possible_prices": [
+          "$ 0.3"
+        ],
+        "possible_quantities": [
+          "0",
+          "3"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 35,
+        "text": "$ 0.00",
+        "possible_prices": [
+          "$ 0.00"
+        ],
+        "possible_quantities": [
+          "0",
+          "00"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 37,
+        "text": "$ 2.7",
+        "possible_prices": [
+          "$ 2.7"
+        ],
+        "possible_quantities": [
+          "2",
+          "7"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "poc\nYuer Foud $, 000k Station\nVATIN : KOO& 902103502\nទីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ខណ្ឌទួលគោក រាជធានភ្នំពេញ\nLocation: No59, St608, Boeung Kok2 Commune, Youl KorK\nDistrict, Phnom Penh\nHotline.\nលេខរៀង #9\nTK.261026-009\nវិក្កយបត្រ\nលេខបុ ឯ #9\nអតិថិជន\nអ្នក\nលក់\nថ្ងៃលក់ : 26-10-2026, 08:50\n26-10 2026, 08:50\nOutside Table\nលេខតុ : Outside Table\nTable 6\nអ្នកដឹកៈ\nចំនួន តម្លៃ បញ្ចុះ\nសរុប\nបញ្ជា\n# បរិយាយ\n2.7\n10%\n1 - បាយសាច់ជ្រូកចៀន\n3\n1\n1\n$ 3\nសរុប ($)\n$ 0.3\nបញ្ចុះតម្លៃ (0%) ($)\n$ 0.00\nពនអាករ ($) 10%\n$ 2.7\nសរុបរួមអាករ (S)\n$ 11 ,070\nសរុបរួមអាករ (៖)\nAM..Fi: PSC608-floor1 | Password: psc608@608\nW.-Fi: PSC608-floor1 , Passwora.pscovoy\nអត្រាប្តូរប្រាក់ :1$ = 4,100 អ\nអរតាមររបាក់ :16 = 4,100 វី\nរដ្ឋាកីឡា - ១ 4,100 រឺ\nសូមអរគុណ!\nRemain .\n"
+  },
+  {
+    "receipt_id": "receipt_22",
+    "merchant_name": "thanasank",
+    "date_time": "14/10/2026",
+    "subtotal": "0",
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 29,
+        "text": "$0.99",
+        "possible_prices": [
+          "$0.99"
+        ],
+        "possible_quantities": [
+          "0",
+          "99"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 31,
+        "text": "$,០.១៦",
+        "possible_prices": [
+          "០.១៦"
+        ],
+        "possible_quantities": [
+          "០",
+          "១៦"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 36,
+        "text": "$0.១១",
+        "possible_prices": [
+          "$0.១១"
+        ],
+        "possible_quantities": [
+          "0",
+          "១១"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 41,
+        "text": "$0.99",
+        "possible_prices": [
+          "$0.99"
+        ],
+        "possible_quantities": [
+          "0",
+          "99"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "thanasank\n1401 Thន័\nការ៉ាណាកយ កាហ្វេ ភីធីអ៉ី អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTIN) : LOO1-104016310\nលេខអត្តសញ្ញាណកម្ម (VATTIN)\n#អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ\nវិក្កយបត្រ / COMMERCIAL INVOICE\nសាខា / Store\nTOUL KORK\nកាលបរិច្ឆេទ / Date\n14/10/2026 1208 PM\nអ្នកកិតលុយ / Cashier\nវគ្គបរបត្រ / invoice Number\n: TK10065910\nប្រភេទកម្មជ / Order Type\nOrder Type\n, Dineln\nWALK IN\nមុខទំទិញ\nតម្លៃ\nចំនួន\nត) រូប\nitem Name\nprice\nQty\n= Teldi\nKOI Logo V2\n$0.99\nៗ\n$,០.១៦\nU\nសរុបបឋម / Subtotal\nSAR $0 97 %\nសរុប / TOTAL (USD)\n$0.១១\nសរុប / TOTAl. (KHR) .\n4,100\nសរុប / TOTAI- (\nប្រាក់ទទួល / Amount Received\n$0.99\nប្រាក់ទទួល / Amount\n(Phillip)\nតម្លៃរួមបញ្ចូលទាំងអាករ\n/Incl,\nអត្រាប្តូរប្រាក់\nVAT\n10%\n$1 = KHR\nKHR\n/Exchange\n/Exchange Rale\n4100\n64\nលេខាង់ចាំ/TICKET\nលេខាង់ចាំ/\nTICKET\nagain\nវ!\nThank yoil, Sce\nsoon\nThe\nKOI\nDelivering joy & Happiness with\nof\nevery\ncup\nTechnology\npowered by Monakom\n"
+  },
+  {
+    "receipt_id": "receipt_28",
+    "merchant_name": "EMART24",
+    "date_time": "27/Oct/2026 11:47:13",
+    "subtotal": "0,00",
+    "discount": "6.87",
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 31,
+        "text": "1.0 . 1.70",
+        "possible_prices": [
+          "1.0",
+          "1.70"
+        ],
+        "possible_quantities": [
+          "1",
+          "0",
+          "1",
+          "70"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 41,
+        "text": "3.26",
+        "possible_prices": [
+          "3.26"
+        ],
+        "possible_quantities": [
+          "3",
+          "26"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 43,
+        "text": "1 0 3.26",
+        "possible_prices": [
+          "3.26"
+        ],
+        "possible_quantities": [
+          "1",
+          "0",
+          "3",
+          "26"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 44,
+        "text": "AREAM & ONIOH 110 3.26",
+        "possible_prices": [
+          "3.26"
+        ],
+        "possible_quantities": [
+          "110",
+          "3",
+          "26"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 48,
+        "text": "$ 6.87",
+        "possible_prices": [
+          "$ 6.87"
+        ],
+        "possible_quantities": [
+          "6",
+          "87"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 52,
+        "text": "$ 6.87",
+        "possible_prices": [
+          "$ 6.87"
+        ],
+        "possible_quantities": [
+          "6",
+          "87"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 69,
+        "text": "$ 6.87",
+        "possible_prices": [
+          "$ 6.87"
+        ],
+        "possible_quantities": [
+          "6",
+          "87"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "\" mort \" .\n(៣០ ៥\n. EMARI 24 IFL\nEMART24 IFL\n#77, Street 259, P\n#77, Street 253, Poum 10, Sarigkat Fouk\nTil Khan Toul Kork Phniom Penh Camb\nTel:078 222 754\nវិក្កយបត្រ\nINVOICE\nលេខ វិបុល) វត្រាAnvoice Not\nMILO15/2D26/10/0217503\nការលយវិច្ឆេទ/Date, 27/Oct/2026 11:47:13\nប្រតិបត្តិការ/Operation Date: 27/Oct/2026\nលេខ យោង /Ref: S4299-002-0042 -\nគេ ឡោការ/Cashier\nលេខទូ/POS: EF012-POS3\nសរុប\nតម្លៃ\nយញ្ជៈ\nច នូន\nបវរយាយ\nTotal\nDisc\nPrice\nQy\nDescription\nSalmon seaveed\n1-70\n()%\n1.0 . 1.70\n-1 0\nnnigin 140g-\nSamon chaese\n1-91\nU%\n1 0 191\nseaweed onigiri\n140g\nPRINGITSOURCF\n3.26\n096\n1 0 3.26\nAREAM & ONIOH 110 3.26\nCREAM & ONION 10\nCREAM & ONION\n14X158G .\n$ 6.87\nសរុប/Subtutal:\n$ 0,00\nបញ្ចុះ កំលែ/Discounti\n$ 6.87\nGrand Total ($)\n28,500 #\nGrand Total (។):\nGrand Total (។)\nNATInduded)\n- 2017 - 2017 លោក (1 តុល្លារ = 4150 រឿល) - 09\n4150 វៀល)\nបប៉ោក់ (1 គុល្លាវ = 4150 រៀល\nអត្រាប្តូរប្រាក់ (1 42017-4150\nអគាបរប្រាក់ (] A ល្អៗ\n415U Riel)\nអត្រាប្តូរប្រាក់ VOASD 1 = 4150 Riel\n= Rate (USD 1 = 4150 Ke\nchange Rate (USD '\nExchange Rate ( =\nប្រាក់ទទួល/CushPaccomed\n$ 6.87\n17Cash Reccivedi\nប្រាក់ទទួល/Casho\nKHOR AUTO\nABA KHQR AUTC\nABA KHQR AU\nrame Auain .\n, please Come Auall\n, voul please Come \" .\nThank voul please \"\nThank Youn In .\n"
+  },
+  {
+    "receipt_id": "receipt_30",
+    "merchant_name": "please Check Bill",
+    "date_time": null,
+    "subtotal": null,
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 9,
+        "text": "1.00",
+        "possible_prices": [
+          "1.00"
+        ],
+        "possible_quantities": [
+          "1",
+          "00"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 13,
+        "text": "1.00",
+        "possible_prices": [
+          "1.00"
+        ],
+        "possible_quantities": [
+          "1",
+          "00"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 17,
+        "text": "1.00",
+        "possible_prices": [
+          "1.00"
+        ],
+        "possible_quantities": [
+          "1",
+          "00"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 20,
+        "text": "0.5$",
+        "possible_prices": [
+          "0.5"
+        ],
+        "possible_quantities": [
+          "0",
+          "5"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 22,
+        "text": "5.50",
+        "possible_prices": [
+          "5.50"
+        ],
+        "possible_quantities": [
+          "5",
+          "50"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 29,
+        "text": "3.90",
+        "possible_prices": [
+          "3.90"
+        ],
+        "possible_quantities": [
+          "3",
+          "90"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 36,
+        "text": "5.90",
+        "possible_prices": [
+          "5.90"
+        ],
+        "possible_quantities": [
+          "5",
+          "90"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 39,
+        "text": "18.30",
+        "possible_prices": [
+          "18.30"
+        ],
+        "possible_quantities": [
+          "18",
+          "30"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 41,
+        "text": "$18.30",
+        "possible_prices": [
+          "$18.30"
+        ],
+        "possible_quantities": [
+          "18",
+          "30"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 44,
+        "text": "R73,200.00",
+        "possible_prices": [
+          "200.00"
+        ],
+        "possible_quantities": [
+          "200",
+          "00"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 46,
+        "text": "R4,000.00-",
+        "possible_prices": [
+          "000.00"
+        ],
+        "possible_quantities": [
+          "000",
+          "00"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "A2\nplease Check Bill\n29 October 2026 13:56:10\nDate: 29 October 2026 13 5b lu\nheck No. :26102608-1\nCashier.\nDine In\nNo Customer:2\n1.00\n1\nLunch Set A (Salad) 1$\n1\n1.00\n1\nLunch Set A (Tofu) 1$\n1\n1.00\n2\n2 x Lunch Set (Green Tea )\n0.5$\n172, Japanese Hamburg\n5.50\nl\n1\nx 1 /2\nSteak\n230. Okonomiyaki (Half\n1\n3.90\n1 X 230\nsize)\n1 x 157 Fried Mackerel with\n157. Fried Mackerel with\n1 X 157\n1\n5.90\nTartar Sauce\nITEMS:\n18.30\nTotal (USD)\n$18.30\nTotal (RIEL)\nI (RIEL)\nR73,200.00\nExchange\nR4,000.00-\nRates\n"
+  },
+  {
+    "receipt_id": "receipt_38",
+    "merchant_name": "អាស័យដ្ឋានៈ",
+    "date_time": null,
+    "subtotal": "10.08",
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 105,
+        "text": "០.1 0",
+        "possible_prices": [
+          "០.1"
+        ],
+        "possible_quantities": [
+          "០",
+          "1",
+          "0"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 106,
+        "text": "0.10",
+        "possible_prices": [
+          "0.10"
+        ],
+        "possible_quantities": [
+          "0",
+          "10"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 115,
+        "text": "3.6()",
+        "possible_prices": [
+          "3.6"
+        ],
+        "possible_quantities": [
+          "3",
+          "6"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 123,
+        "text": "10.08",
+        "possible_prices": [
+          "10.08"
+        ],
+        "possible_quantities": [
+          "10",
+          "08"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 126,
+        "text": "0.40",
+        "possible_prices": [
+          "0.40"
+        ],
+        "possible_quantities": [
+          "0",
+          "40"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 131,
+        "text": "9.68",
+        "possible_prices": [
+          "9.68"
+        ],
+        "possible_quantities": [
+          "9",
+          "68"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 149,
+        "text": "9.68",
+        "possible_prices": [
+          "9.68"
+        ],
+        "possible_quantities": [
+          "9",
+          "68"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 168,
+        "text": "1.4 mminik",
+        "possible_prices": [
+          "1.4"
+        ],
+        "possible_quantities": [
+          "1",
+          "4"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "F11\nF10\nអាស័យដ្ឋានៈ\n២៧១\nផាន់ទី\nរ មេហ្គាម៉ល\nទី ៣ ប.ន.\nលេខ\n៣០៣.\nនិង\n។ ងាន់ទី\nន់ទី\n៤.\nភូមិ\nនិង ៤០០\nផ្លូវ ២៧១ រ\nផ្លូវ\n២៧១\nព្រែកតានូ\nស.ង\n-)\nងលើ មណ្ឌ\nណ្ឌ មានជ័យ\nចាក់អង្រែ\nមណ្ឌ\nNum\nilk\nក.៧\n=\nផ្សារ ទំនើប\nom 303 /3 F and 40 WII\n140 VIIF , Chip\nផល ទទួលប \" HRoom 303AF and 40 WII\nIF, Chip M\nhip Mong\n8 271 Mega\nI Mega\nMall, St\n71 , Phum Prek Ta Nu, Sangkat Clink Anvr\nTek Ta Nu, Sangkut Chak Angrue ,\nជីប ម៉ុង\nLen, Khan Mear\nMean Chey, Phr\nhey, Phnom Penl\nវិក្កយបត្រ័ / C\nវិក្កយបត្រ័ / Commerclal Involce\n8\nPgUp\nA\nកាលបរិច្ឆេទ\n1 '37 PM\n08-1 l -2026\nme\nលេចសំគាល់ហាង\nលេខទូរសព្ទ័ (អាមេរិក\n\": (100s\n(1005\n5\nc\n12 របស់ អ្នកគិតលុយ\nលេខពន្ធអាករ . Leadio , who\nL\nD\nម៉ាស៊ីនក៏តលុយ\nលេចបង្កាន់\nPOS(M\n0053\nតម្លៃឯកតា\nបរិយាយមុខទំនិញ\nបរិមាណ\nយមុខទំនិញ\nតម្លៃសរុប\nDescription\nUnit Price\nQry.\nDisc, Total\n3\n2\n- ]\nស៊ី គីឡូ\n/ :\n។ ផ្លែសាឡាក់ឥណ្ឌូនេស៊ី គីឡូ\nPgDn\nV\nnd\nSALAN F\nSAL AK PONDOH\n2\n2 99\n$ 98\n. INDONESIA KG\nថង់ប្លាស្វឹក\nងប្លាស្ទិកណ្តាល\nD\nEnter\nAltGr\nCt\nPLASTIC BAG M (31CM\n@\nDelete\nsert\n+19CM)X\nB\nl\n០.1 0\n0.10\n50 SCM XU 03 MMM\n(CASHIFR P\nការ៉េមធូប វ៉លស់ ៣អ៊ិន១ 700ML\n3\n10%\nWALL'S ICE CREAM\nll\n4 00\n3.6()\nIUB NEOPOLITANA\nARD PLUS .\n3IN1 700ML\nin sonel been\n?% of\n)-19,\nសរុប / Sub Total\n10.08\n. Bacteria\"\n9, H3N2, HIN1\n0.40\nបញ្ចុះតម្លៃ / Discount\nបញ្ចុះតម្លៃ\nបញ្ចុះតម្លៃ / Discount\nyloccus and .\n9.68\nGrand Total USD\nសរុបរួម / Grand Total USD\nសរុបរួម\n39,700 _\nKHR\nHOMI\nbook\npeachirial\nVAT Amount\nogyat\n0 34\n10\n. Defall of payment\nReceived By CMCB QR (USD)\nMCB QR (USD)\nReceived By\nFast and stable .\n9.68\n= Canceling =\nASUS AI Noise .\nASUS I\nAl Noise .\n. ASUS Wifi Master\nrspeech .\n. Audio for clears\n. Audio fi\nអត្រាប្តូរប្រាក់ / Exchange\n/ Exchange Ral\nExchange Rale : IS\nexchange Kale : 18 = 4,1 00\nIS = 4,1 00\nThank you! Please a\nThank youl Please come ao\nfor meake come again .\ntravel\nh key !\n1.4 mminik\n. Long '\nI webcam\nphysical\nyshield\n, privacy\n"
+  },
+  {
+    "receipt_id": "receipt_41",
+    "merchant_name": "SUNDAY52D",
+    "date_time": "10-11-2026, 16:01",
+    "subtotal": "0",
+    "discount": "10.5",
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 21,
+        "text": "10.5",
+        "possible_prices": [
+          "10.5"
+        ],
+        "possible_quantities": [
+          "10",
+          "5"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 22,
+        "text": "10.5",
+        "possible_prices": [
+          "10.5"
+        ],
+        "possible_quantities": [
+          "10",
+          "5"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 27,
+        "text": "$ 10.5",
+        "possible_prices": [
+          "$ 10.5"
+        ],
+        "possible_quantities": [
+          "10",
+          "5"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 35,
+        "text": "$ 10.5",
+        "possible_prices": [
+          "$ 10.5"
+        ],
+        "possible_quantities": [
+          "10",
+          "5"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 43,
+        "text": "$ 12.2",
+        "possible_prices": [
+          "$ 12.2"
+        ],
+        "possible_quantities": [
+          "12",
+          "2"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "SUNDAY52D\nAddress. 222 Straat 500 Sanakat Phnom Penh\nAddress: 223C, Street 598, Sangkat Phnom Penn\nKhan Sen Sok. Phnom Penh.\nThmey, Khan Sen Sok, Phnom Ponh\nTel: 087417204\nCustomer default\nCustomer\nCustomer detauit\nSeller\n10-11-2026, 16:01\nSale Date\n.\nB26111307\nInvoice No\nDisc Amount\nOtv Price . Disc Amount\nQty Price\n# Description\n# Description Morical Qty Price Disc Amoun\n10.5\n10.5\n1\nBb white Shirt\nltems Purchase : 1 (Qty : 1 )\nItems Purchase\n$ 10.5\n($):\nSub-Total\nសរុប\n$ 0\n($) :\nDisc. (0% )\nបញ្ចុះតម្លៃ\n$ 10.5\n($) :\nGrand Total\nសរុបរួម\n& 43,050\n(6) :\nGrand Total\nសរុបរួម\n$ 12.2\n($) :\nក់ទទួល Received\nប្រាក់ទទួល Receivea\n# 50,000\n(c) :\nក់ទទួល Recoived\nប្រាក់ទទួល Recoiveu\n$ 1 .7\n($) :\nChange\nប្រាក់អាប់ Change\n# 6,950\n(៩) :\nChange\nប្រាក់អាប់ Change\nបញ្ជាក់ : ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្តូរវិញបានទេ\nបញ្ជាក់ : ទំនុញគេ -\n"
+  },
+  {
+    "receipt_id": "receipt_62",
+    "merchant_name": "វីនសូ គីឡូវម៉ែត្រលេខ៦(ឬស្សកេរ)",
+    "date_time": "11/29/2026 2:26:00 PM",
+    "subtotal": null,
+    "discount": "1",
+    "tax": null,
+    "total_usd": "1",
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 29,
+        "text": "1.10",
+        "possible_prices": [
+          "1.10"
+        ],
+        "possible_quantities": [
+          "1",
+          "10"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 31,
+        "text": "0.550",
+        "possible_prices": [
+          "0.550"
+        ],
+        "possible_quantities": [
+          "0",
+          "550"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 36,
+        "text": "1.100",
+        "possible_prices": [
+          "1.100"
+        ],
+        "possible_quantities": [
+          "1",
+          "100"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 37,
+        "text": "1.10",
+        "possible_prices": [
+          "1.10"
+        ],
+        "possible_quantities": [
+          "1",
+          "10"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 47,
+        "text": "$ 0.000",
+        "possible_prices": [
+          "$ 0.000"
+        ],
+        "possible_quantities": [
+          "0",
+          "000"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "វីនសូ គីឡូវម៉ែត្រលេខ៦(ឬស្សកេរ)\nK010-902000959\nល១អត្តសញ្ញាណកម អតប (VATIN) ៖ KO I\nលេខអត្តសញ្ញាណកម្ម អត់\nផ្លូវជាតិលេខ៥ ស្សីកែវ រាជធានីភ្នំពេញ។\nផ្លូវជាតិលេខ៥ ស្សីកែវ\nPhone. 096 56 472\nPhone. 096 56 4\nKL6P42611000748\nInvoice No KL6P42611000748\nInvoice N\nVS1-00S\n11/29/2026 2:26:00 PM\nte Time\nABA KHQR\nPaid By\nABA KHO\nPaid By : ABA KH(\nCashier\nPOS .U4\nCounter\nRECEIPT\nPRICE D\nTOTAL\nATY PF\nDISC\nO DESCRIPTION\nNO D\n1.10\n50%\n0.550\n1\n001 5000 1863 PAPER BAG\n26*32*10CM\n()%\n1.100\n1.10\nl\n002 7\"KUROMI\n$ 1 .650\nSUB TOTAL\ntotal QTY\n$ 0,165\nVAT(10%):\n2\n0% \"\n$ 0.000\nDISCOUNT\n$ 1 .82\nGRAND TOTAL(USD) :\nR 7 ,442\nGRAND TOTAL (KHR) :\n$ 1 ,82\nRECEIVED\n(USD):\nstick\ncomple\n។ - សម្រាប់ ។\nCIPAND , THE , AND\nagain\nplease\nThank\nyoul\ncoinc\nដូរវិញបានទេ\nទំនិញទិញរួចមិនអាចដូរវិញបានទេ\nមិនអាច\nទំនិញទិញរួច\nreturnable\nsold\nGoods\nnot\nate\n"
+  },
+  {
+    "receipt_id": "receipt_68",
+    "merchant_name": "introcom",
+    "date_time": "27/11/2026",
+    "subtotal": "5.40",
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 60,
+        "text": "$2.80",
+        "possible_prices": [
+          "$2.80"
+        ],
+        "possible_quantities": [
+          "2",
+          "80"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 80,
+        "text": "$5.40",
+        "possible_prices": [
+          "$5.40"
+        ],
+        "possible_quantities": [
+          "5",
+          "40"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 103,
+        "text": "$1.90",
+        "possible_prices": [
+          "$1.90"
+        ],
+        "possible_quantities": [
+          "1",
+          "90"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "introcom\nHOI The\nការ៉ាណាកយ កាហ្វេ ភីធីអ៉ី អិលធីឌី\nការាណាកយ កាហ្វេ ភីធីអ៊ី អិលធខ\nលេខអត្តសញ្ញាណកម្ម\nN) : L001-104016310\n(VATTIN)\n#អាគារលេខ ៣០\nភូមិត្រពាំងឈូក\nខ ៣០៣១ ផ្លូវ\nផ្លូវ ២០០៤ ភូមិ\nផ្លូវ ២០០\nសង្កាត់អូរបែកក្អម ខណ្ឌ\nសុខ រាជធានីភ្នំពេញ\nខណ្ឌសែនសុខ រាជ\n0872151\nវិក្កយបត្រ\nL INVOICE\n/\nCOMMERCIAL IN\nសាខា /\nStore\n: REACHTHEANY\nកាលបរិច្ឆេទ / Date\nកាលបរិច្ឆេទ\nPM'\n14:18 PN\n. Date\n27/11/2026 14\n: 27\nអ្នកគិតលុយ /\nអ្នកគិតលុយ / Cashier\nCashier\nMorning\nM\nវិក្កយបត្រ\nត្រ / Invoice\n: RTN0090713\nNumber\n) ប្រភេទកម្មង់\n/\nOrder\nDineln\nType\nWALK-IN\nមុខទំនិញ\nតម្លៃ\nចំនួន\nសរុប\nItem M\nTotal\n\"Name\nprice\nQty\nGolden B\nBubble.\n$2 80\n. Milk\nTea\n$2.80\n1 .\nM .\n50% .\nNormal\nloe\nMilk\nOolong\nTea\n$2 60\n$2 60\n70% \" Less\"\nM\n70%\n'Less\nice\n. 7\n/ Subtotal\n/\nសរុបបបម\n$5.40\n(USD)\nTOTAL\n./\n$5 40\nសរុប\n(KHR)\nSTOTAL (h\n/\n122,200\nសរុប\n.) , the\nReceived (h\n(KHR)\n/ Amount R\nប្រាក់ទទួល / Amount\nប្រាក់ទទួល\n30,000\nGiven\n(USD)\nប្រាក់អាប់\nChange\n/ Ch\n$1.90\nប្រាក់អាប់\nge Given (KHR\n(KHR)\nChange\n/\n17,800\nតម្លៃរួមបញ្ចូលទាំងអាករ\n/Incl. VA\nI. VAT\nAT 10%អត្រាប្តូរប្រាក់\n/Exchange R\n$1 = KHR 4100\nKHR 4100\n33\nលេខរង់ចាំ/TICKET\nEnjoy 300MB Fast Speed Internet\nThank you and see you again soonl\nred by Munakom Technology\nP.\n"
+  },
+  {
+    "receipt_id": "receipt_74",
+    "merchant_name": "KOI The",
+    "date_time": "27/11/2026",
+    "subtotal": "6.60",
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 61,
+        "text": "$0.70",
+        "possible_prices": [
+          "$0.70"
+        ],
+        "possible_quantities": [
+          "0",
+          "70"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 68,
+        "text": "$6.60",
+        "possible_prices": [
+          "$6.60"
+        ],
+        "possible_quantities": [
+          "6",
+          "60"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 79,
+        "text": "$6.60",
+        "possible_prices": [
+          "$6.60"
+        ],
+        "possible_quantities": [
+          "6",
+          "60"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "KOI The\nការ៉ាណាកយ កាហេ ភីធីអ៊ី អិលធីឌី\nការ៉ាណាកឃ កាហ្វេ ភីធីអ៉ី អិលធម៍\nអត្តសញ្ញាណកម្ម (VAITIN) : L001-104016310\nលេខអត្តសញ្ញាណកម្ម\n(VATTIN)\nភូមិត្រពាំងលរូក\n#អាគារលេខ\n២០០៤\nផ្លូវ\nខ ៣០៣១\nរាជធានីភ្នំពេញ\nសង្កាត់អូរបែកក្អម\nខណ្ឌសែនសុខ\n0872151\nINVOICE\nវិក្កយបត្រ / COMMERCIAL )\nវិក្កយបត្រ\nCOMMERCIAL\n-/\n: REACHTHEANY\nសាខា / Store\nPN .\n15:27\n: 27/11/2026\nកាលបរិច្ឆេទ\n/\nDate\nអ្នកគិតលុយ\n: Afternoon\n/ .\nCashieri\nវិក្កយបត្រ\nRTNG090741\n/ Invoice)\nNumber\nDineln'\nប្រភេទកម្មង់\n/\nOrder\nType\nWALK-IN\nសរុប\nចំនួន\nតម្លៃ\nមុខទំនិញ\nTotal\nQly\nprice\nltem\nName\n560\n2\n$2 60\nMilk\nTea\nNormal\nM . 25% * Normal\n: 2596\nIce\n$0.70\nJeliy\nCoconut\nS60\nSubtotal\n/\nសរុបបឋម\n$6.60\n(USD)\nTOTAL\nf\nសរុប\n$27,10C\n(KHR)\ntotal\n/\nសរុប\nReceived\n$6.60\nAmount\n/ A\nប្រាក់ទទួល\n(Phillip)\nAT 10%អត្រាប្តូរប្រាក់\nតម្លៃរួមបញ្ចូលទាំងអាករ\n/Incl. VAT 1\nVAT 1\n$1 .\n$1 = KHR 41\nKHR 41\nge Rate\n/Exchange R\n61\nលេខរង់ចាំ/TICKET\nov 300MB Fast Speed I\noy 300MB Fa\nEnjoy 3\nsee you again soont\nThank you and see you again soont\nThank you an\nPowered by Monakom Technology\n"
+  },
+  {
+    "receipt_id": "receipt_86",
+    "merchant_name": "kil",
+    "date_time": "27/11/2026",
+    "subtotal": "72",
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 64,
+        "text": "$3.20'",
+        "possible_prices": [
+          "$3.20"
+        ],
+        "possible_quantities": [
+          "3",
+          "20"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 94,
+        "text": "$72.80",
+        "possible_prices": [
+          "$72.80"
+        ],
+        "possible_quantities": [
+          "72",
+          "80"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 106,
+        "text": "$72.80",
+        "possible_prices": [
+          "$72.80"
+        ],
+        "possible_quantities": [
+          "72",
+          "80"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "kil\nOI The\nKOI\nអិលធីឌី\nភីធីអ៉ី\nការ៉ាណាក\nកាហ្វេ\nកយ\n-+LOO1-104016310,\n(VATTIN)\nលេខអត្តសញ្ញាណកម្ម\nភូមិត្រពាំងឈូក\n២០០៤.\n៣០៣១\nផ្លូវ\n#អាគារលេខ\nខណ្ឌសែនសុខ រាជធានីភ្នំពេញ\nខណ្ឌសែនសុខ\nសង្កាត់អូរបែកក្អម\n0872151\nINVOICE\nវិក្កយបត្រ\n/ COMMERCIAL\n/\nសាខា ,\n: REACHTHEANY\nStore\nកាលបរិច្ឆេទ\nកាលបរិច្ឆេទ / Date\n: 27/11/2026\n15 25\nPM\n\" Date\"\nអ្នកគិតលុយ / Cashier\nអ្នកគិតលុយ\n: Afternoon\nCashier\nវិក្កយបត្រ\nវិក្កយបត្រ / Invoice\n. / ,\n\" Invoice\nNumber\n:\nRTN0090739\nប្រភេទកម្មង់'\n/\nOrder\n. Type\n: Mobile\nPICKUP\nមុខទំនិញ\nតម្លៃ\nចំនួន\nសរុប\n'Item\nName\nTotal\nPrice\nQty\nGrass\nJelly\n'Milk\nTea\n$3.20'\n10\n$32 00\nM .\n70%\nINO.\n. Ice ,\nWintermelon\nMilk\n$2 80\nTea\n12\n$40 80\nSpacial\nCup\nM .\n50% \"\nLeas Ice .\nBrown\nChew\n$0 60 .\nsugar\nChew\n/\nSubtotal\n$72 80\nសរុបបបម\n(USD)\nសរុប / TOTAL\nTOTAL\n$72.80\nសរុប /\n(KHR)\nTOTAL\n៖298,500\nសរុប / TOTAL\nសរុប\n/\nReceived\n(KOI\nប្រាក់ទទួល\n/ Amount\n$72.80\nCard-OL)\nតម្លៃរួមបញ្ចូលទាំងអាករ /Incl\n/Incl\nVAT 10%អត្រាប្តូរប្រាក់\n/Exchange\nRate\n$1 = KHR\n$1 =\nKHR )\n4100 ៖\n59\nលេខាងចាំ/TICKET\nFast,\n300MB\nSpeed\nEnjoy\nInternet.\nThank\nagain\nand\nsee\nsyou\nsyou'\nsoonk\nPowered b\nd by\nd by Monakom\nom Technology\n"
+  },
+  {
+    "receipt_id": "receipt_95",
+    "merchant_name": "ot The",
+    "date_time": "27/11/2026",
+    "subtotal": "1.60",
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 81,
+        "text": "-$1.60",
+        "possible_prices": [
+          "$1.60"
+        ],
+        "possible_quantities": [
+          "1",
+          "60"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 85,
+        "text": "$1.60,",
+        "possible_prices": [
+          "$1.60"
+        ],
+        "possible_quantities": [
+          "1",
+          "60"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 97,
+        "text": "$1.60",
+        "possible_prices": [
+          "$1.60"
+        ],
+        "possible_quantities": [
+          "1",
+          "60"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "ot The\nHOI\nអ៊ី អិលធីឌី\nភីធីអ៊ី អិ\nការ៉ាណាក\nកាហ្វេ\nកយ\n: L001-104016310\n(VATTIN),\nលេខអត្តសញ្ញាណកម្ម\nភូមិត្រពាំងឈូក\n២០០៤\nផ្លូវ\n#អាគារលេខ\n៣០៣១\nរាជធានីភ្នំពេញ\nញ៉ៈ\nខណ្ឌសែនសុខ\nសង្កាត់អូរបែកក្អម\n0872151\nINVOICE\nCOMMERCIAL\n/\nវិក្កយបត្រ\n: REACHTHEANY\nសាខា /\nStorel\n16 55 PM\nPM\n16:55\n: 27/11/2026\nsta\nកាលបរិច្ឆេទ\nDate\nAfternoon\n\" In\nអ្នកគិតលុយ !\nអ្នកគិតលុយ / Cashier\nCashier\n-/\n, RTN0090767\nNumber\nវិក្កយបត្រ\n.Invoice\n/ .\n. Mobile\nType\nប្រភេទកម្មង់\n/ :\n. Order\nPICKUP\nសរុប\nចំនួន\nតម្លៃ\nមុខទំនិញ\nTotal\nQty\nPrice\nltem\nName\n$3 20\n4\"\nuji\n$3,20.\nMatcha Latte\nMatcha ,\nbatte\nM . 25% . Less\nM .\nlce\n25%'\nILess\n5096\nMatcha\n. Lover\nOFF\n$3 20\nSubtotal\nសរុបបឋម / Subtotal\nសរុបបឋម\n-$1.60\nការបញ្ចុះតម្លៃទំនិញ\nDiscount\n/ Itemi\n$1.60,\n(USD)\nសរុប / TOTAL\n៖6,600\nសរុប / TOTAL (KHR)\nTOTAL (KHR)\nសរុប\nប្រាក់ទទួល / Amount Received (KO\nReceived\nប្រាក់ទទួល\nប្រាក់ទទួល / Amount\n(KOi\n$1.60\n/ Amount\nCard-OL)\nតម្លៃរួមបញ្ចូលទាំងអាករ /Incl\nVAT 10%អត្រាប្តូរប្រាក់\nតម្លៃរួមបញ្ចូលទាំងអាករ /Incl. VAT 10%អត្រាប្តូរប្រាក់\n/Incl,\n. KHR 4100 ៖\nRate\n$1\n/Exchange\n87\nលេខរង់ចាំ/TICKET\nFast\nSpeed\ninternet.\n300MB\nEnjoy\nagain\nand\nsoont\nThank\nsee\nyou\n, you\nTechnology\nd by Monakom\nPowered b\nd by\n"
+  },
+  {
+    "receipt_id": "receipt_99",
+    "merchant_name": "KI",
+    "date_time": "27/11/2026 16:58 PM",
+    "subtotal": "2",
+    "discount": null,
+    "tax": null,
+    "total_usd": null,
+    "total_khr": null,
+    "item_candidates": [
+      {
+        "line_number": 59,
+        "text": "$2.80",
+        "possible_prices": [
+          "$2.80"
+        ],
+        "possible_quantities": [
+          "2",
+          "80"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 75,
+        "text": "$2.80",
+        "possible_prices": [
+          "$2.80"
+        ],
+        "possible_quantities": [
+          "2",
+          "80"
+        ],
+        "review_status": "needs_review"
+      },
+      {
+        "line_number": 85,
+        "text": "$2.80",
+        "possible_prices": [
+          "$2.80"
+        ],
+        "possible_quantities": [
+          "2",
+          "80"
+        ],
+        "review_status": "needs_review"
+      }
+    ],
+    "source": "Netra-OCR",
+    "extraction_method": "rule_based_v4",
+    "original_ocr_text": "KI\nKOI\nof The\nអិលធីឌី\nការ៉ាណាកយ\nភីធីអ៉ី\nកាហ្វេ\nលេខអត្តសញ្ញាណកម្ម\n: L001-104016310\n(VATTIN)\n#អាគារលេខ\nភូមិត្រពាំងឈូក\n២០០៤\n៣០៣១\nផ្លូវ\nសង្កាត់អូរបែកក្អម\nសង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ\nខណ្ឌសែនសុខ\n0872151\nវិក្កយបត្រ\n/ COMMERCIAL I\nINVOICE\nសាខា /\n\" Store\n. REACHTHEANY\nកាលបរិច្ឆេទ /\n\" Date ,\n: 27/11/2026\n16:58\nPM\nអ្នកគិតលុយ / Cashier\nអ្នកគិតលុយ .\n-/\nCashier\n: Afternoon:\nវិក្កយបត្រ\n/ .\n' Invoice\nNumber\n\" RTN0090770\nប្រភេទកម្មង់\n/ Order\nType\n: Delivery:\nWOWNOW\n5\nមុខទំនិញ\nតម្លៃ\nចំនួន\nសរុប\nltem\n. Name\nPrice\nQty\nTotal\nWintermelon\nMilk\nTea\n$2.80\n$2 80\nSpecial\nCup\nM\n. Less\n. Ice 's\n50%\nសរុបបឋម / Subtotal\nសរុបបបម\nSubtotal\n$2 80\nសរុប / TOTAL\n\" TOTAL\n(USD)\nសរុប\n$2.80\nសរុប / TOTAL\nសរុប /\nTOTAL\n(KHR)\n11,500)\nប្រាក់ទទួល / Amount\nប្រាក់ទទួល\nAmount\nReceived\n$2.80\n(WOWNOW)\nតម្លៃរួមបញ្ចូលទាំងអាករ\n/Incl,\n10%អត្រាប្តូរប្រាក់\nVAT\n/Exchange\nRate\n$1 = KHR\n$1\nKHR ,\n4100\n90\nលេខរង់ចាំ/TICKET\nEnjoy\n300MB\nFast\nSpeed\nInternet,\nThank\nand\nyou\nagain\nsee\nt you ag\nsoon!\nPowered b\nd by\nad by Monakom\nom Technology\n"
+  }
+]

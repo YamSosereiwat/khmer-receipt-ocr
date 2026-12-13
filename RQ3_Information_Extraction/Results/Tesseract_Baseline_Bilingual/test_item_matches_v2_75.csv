@@ -1,0 +1,51 @@
+﻿receipt_id,reference_item_name,candidate_id,candidate_text,similarity,status
+receipt_3,Scissors Small,,,,missed_reference
+receipt_11,"Matcha Cream 
+M.Normal Sweet.
+Normal Ice",,,,missed_reference
+receipt_18,បាយសាច់ជ្រូកចៀន,,,,missed_reference
+receipt_22,KOI Logo V2 U,,,,missed_reference
+receipt_28,"Salmon seaweed 
+origiri 140g",,,,missed_reference
+receipt_28,"Salmon cheese seaweed
+origiri 140g",,,,missed_reference
+receipt_28,"PRINGLE SOUR CREAM
+& ONION 14x158G",,,,missed_reference
+receipt_30,Lunch Set A (Green Tea),candidate_2,x Lunch Set (Green Tea),0.9412,matched
+receipt_30,Lunch Set A (Salad),candidate_1,"x Lunch Set A (Salad) 16
+x Lunch Set A (Tofu) 1%",0.9032,matched
+receipt_30,Japanese Hamburg,candidate_3,"x 172, Japanese Hamburg
+Steak",0.8824,matched
+receipt_30,Lunch Set A (Salad),,,,missed_reference
+receipt_30,Okonomiyaki,,,,missed_reference
+receipt_30,Fried Mackerel,,,,missed_reference
+receipt_30,,candidate_4,"x 230. Okonomiyaki (Half
+size)
+1x 157. Fried Mackerel with",,unmatched_candidate
+receipt_30,,candidate_5,"artar Sauce
+Tota (USD)
+R73, 200.00
+R4,000.00",,unmatched_candidate
+receipt_38,ការ៉េមធូប វលស៍ ៣អិន១ WALL'S ICE CREAM TUB NEOPOLITANA 3IN1 700ML,candidate_3,"ការវេមធូប វលស៍ ៣អិន១ 700ML 10%
+WALL'S ICE CREAM
+TUB NEOPOLITANA 1 1.00 3.60
+3IN1 700ML",0.8689,matched
+receipt_38,ថង់ប្លាស្ទិក កណ្ដាល PLASTIC BAG M (31CM + 19CM)X 50.5 CM X 0.03MM,candidate_2,"ថងប្លាស្វិក កណ្តាល
+PLASTIC BAGM (31CM
+19CM)X
+50.SCMX0.03MM 1 0.10 0.10",0.8654,matched
+receipt_38,ផ្លែសាឡាក់ឥណ្ឌូនេសុី គីឡូ SALAK PONDOH INDONESIA KG,candidate_1,"វផ្ថសាឡាកឥណ្ឌូនេស៊ី គីឡូ
+SALAK PONDOH 550 ន
+INDONESIA KG 3%: 259 598",0.8235,matched
+receipt_41,Bb white Shirt,candidate_1,Bb white Shirt 1 10.5 105,0.7742,matched
+receipt_62,001 50%1863PAPER BAG 26*32*10CM,,,,missed_reference
+receipt_62,002 7''KUROMI,,,,missed_reference
+receipt_68,Golden Bubble Milk Tea M. 50%. Normal Ice,,,,missed_reference
+receipt_68,Oolong Milk Tea M. 70%. Less Ice,,,,missed_reference
+receipt_74,Milk Tea M. 25%. Normal Ice,,,,missed_reference
+receipt_74,Coconut Jelly,,,,missed_reference
+receipt_86,Grass Jelly Milk Tea M. 70%. No Ice,,,,missed_reference
+receipt_86,Wintermelon Milk Tea Special Cup M. 50%. Less Ice,,,,missed_reference
+receipt_86,Brown Sugar Chew Chew,,,,missed_reference
+receipt_95,Uji Matcha Latte M. 25%. Less Ice Matcha Lover 50%,,,,missed_reference
+receipt_99,Wintermelon Milk Tea Special Cup M. Less Ice. 50%,,,,missed_reference

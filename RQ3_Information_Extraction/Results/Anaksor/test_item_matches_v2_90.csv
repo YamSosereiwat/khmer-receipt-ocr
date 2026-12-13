@@ -1,0 +1,117 @@
+﻿receipt_id,reference_item_name,candidate_id,candidate_text,similarity,status
+receipt_3,Scissors Small,candidate_1,Scissors small#1,0.963,matched
+receipt_3,,candidate_2,ទឹកប្រាក់ដែលបានទទួល(ដុល្លារ) Received ទឹកប្រាក់ដែលបានទទួល(រៀល) Received,,unmatched_candidate
+receipt_3,,candidate_3,ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ Goods sold I are not returnable,,unmatched_candidate
+receipt_11,"Matcha Cream 
+M.Normal Sweet.
+Normal Ice",candidate_4,Matcha Cream M • Normal Sweet• Normal Ice,1.0,matched
+receipt_11,,candidate_1,"TUBE COFFEE ស៊ីអេសអូ កាហ្វេ លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440 #570AE0, Gt.1, Sangkat Chbar Ampov2, Khan Meanchey, Phnom Penh.",,unmatched_candidate
+receipt_11,,candidate_2,សាខា/ Store : Chbar Ampov,,unmatched_candidate
+receipt_11,,candidate_3,IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_11,,candidate_5,លេខរង់ចាំ/TICKET How was your experience today?,,unmatched_candidate
+receipt_11,,candidate_6,Wifi: TubecoffeeCAP,,unmatched_candidate
+receipt_18,បាយសាច់ជ្រូកចៀន,candidate_4,បរិយាយ បាយសាច់ជ្រូកចៀន,1.0,matched
+receipt_18,,candidate_1,PSC Yuur Foud & Drink Station,,unmatched_candidate
+receipt_18,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_18,,candidate_3,អ្នក លក់,,unmatched_candidate
+receipt_18,,candidate_5,Remain :,,unmatched_candidate
+receipt_22,KOI Logo V2 U,candidate_4,KOI Logo V2,0.9474,matched
+receipt_22,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_22,,candidate_2,សាខា / Store : TOUL KORK អ្នកកិតលុយ / Cashiei,,unmatched_candidate
+receipt_22,,candidate_3,WALK-IN មុខទំនិញ,,unmatched_candidate
+receipt_22,,candidate_5,(Phillip),,unmatched_candidate
+receipt_22,,candidate_6,លេខាង់ចាំ/TICKET,,unmatched_candidate
+receipt_22,,candidate_7,Delivering joy & Happiness with every cup of KOI The,,unmatched_candidate
+receipt_28,"Salmon seaweed 
+origiri 140g",,,,missed_reference
+receipt_28,"Salmon cheese seaweed
+origiri 140g",,,,missed_reference
+receipt_28,"PRINGLE SOUR CREAM
+& ONION 14x158G",,,,missed_reference
+receipt_28,,candidate_1,"@mart24 EMARI 24 IFL EMART24 IFL #77, Street 259, Poum 10, Sangkat Teuk La'ork Ti1, Khan Toul Kork, Phnom Penh Cambodia",,unmatched_candidate
+receipt_28,,candidate_2,លេខវិញត្រ/nvoice No ML015/2026/10/0217503,,unmatched_candidate
+receipt_28,,candidate_3,លេធយោង/Ref: 54299-002-0042 9/POS: EF012-POS9 បរិយាយ ចនុួន,,unmatched_candidate
+receipt_28,,candidate_4,Salmon seaweed,,unmatched_candidate
+receipt_28,,candidate_5,onigiri 140g Salmon cheese seaweed onigiri 1.00000 140g PRINGIES SOURCE CREAM & ONIOH 1.00000 14X158G,,unmatched_candidate
+receipt_28,,candidate_6,(NVAT Included) អត្រាបូវប្រាក់ (1 ដុល្លារ = 4150 វៀល,,unmatched_candidate
+receipt_28,,candidate_7,បាក់ទមួយ/Cash Received:,,unmatched_candidate
+receipt_30,Lunch Set A (Green Tea),candidate_4,x Lunch Set (Green Tea),0.9412,matched
+receipt_30,Lunch Set A (Salad),candidate_2,x Lunch Set A (Salad) 1$,0.9333,matched
+receipt_30,Lunch Set A (Salad),,,,missed_reference
+receipt_30,Japanese Hamburg,,,,missed_reference
+receipt_30,Okonomiyaki,,,,missed_reference
+receipt_30,Fried Mackerel,,,,missed_reference
+receipt_30,,candidate_1,A2 Please Check Bill Bill Check No.:2610202600008-1,,unmatched_candidate
+receipt_30,,candidate_3,x Lunch Set A (Tofu) 1$,,unmatched_candidate
+receipt_30,,candidate_5,x 172. Japanese Hamburg Steak,,unmatched_candidate
+receipt_30,,candidate_6,x 230. Okonomiyaki (Half size),,unmatched_candidate
+receipt_30,,candidate_7,x 157. Fried Mackerel with Tartar Sauce ITEMS:,,unmatched_candidate
+receipt_30,,candidate_8,"Exchange Rates R4,000.00",,unmatched_candidate
+receipt_38,ថង់ប្លាស្ទិក កណ្ដាល PLASTIC BAG M (31CM + 19CM)X 50.5 CM X 0.03MM,candidate_6,ថង់ប្លាស្ទិក កណ្តាល PLASTIC BAGM (31CM +19CM)X 50.5CMX003MM,0.9796,matched
+receipt_38,ផ្លែសាឡាក់ឥណ្ឌូនេសុី គីឡូ SALAK PONDOH INDONESIA KG,,,,missed_reference
+receipt_38,ការ៉េមធូប វលស៍ ៣អិន១ WALL'S ICE CREAM TUB NEOPOLITANA 3IN1 700ML,,,,missed_reference
+receipt_38,,candidate_1,"F10 F11 Alt G អាស័យដ្ឋានៈ ២៧១ មេហ្គាម៉ល ជាន់ទី ៣ ប.ន លេខ និង ៤០១ ជាន់ទី ៤ ផ្លូវ ២៧១ ភូមិ ព្រែកតានូ ស.ង ចាក់អង្រែលើ មណ្ឌ មានជ័យ ភ.ព ផ្សារ ទំនើប ជីប ម៉ុង #Room 303/3F and 401/IF, Chip Mong 271 Mega Mall, St. 271, Phum Prek Ta Nu, Sangkat Chak Angrue Leu, Khan Mean Chey, Phnom Penl",,unmatched_candidate
+receipt_38,,candidate_2,លេខទូរសព្ទ័,,unmatched_candidate
+receipt_38,,candidate_3,លេខបង្កាន់ លេខសំគាល់ហាង : អ្នកគិតលុយ ម៉ាស៊ីនកិតលុយ POS04 បរិយាយមុខទំនិញ បរិមាណ,,unmatched_candidate
+receipt_38,,candidate_4,ថ្លែសាឡាក់ឥណ្ឌូនេស៊ី គីឡូ SAL AK PONDOH,,unmatched_candidate
+receipt_38,,candidate_5,INDONESIA KG,,unmatched_candidate
+receipt_38,,candidate_7,ការ៉េមធ្ងប វ៉លស៍ ៣អិន១ 700ML,,unmatched_candidate
+receipt_38,,candidate_8,nd,,unmatched_candidate
+receipt_38,,candidate_9,sert Delete,,unmatched_candidate
+receipt_38,,candidate_10,WALL'S ICE CREAM TUB NEOPOLIT'ANA 3IN1 700M1,,unmatched_candidate
+receipt_38,,candidate_11,KHR,,unmatched_candidate
+receipt_38,,candidate_12,Received By CMCB QR (USD),,unmatched_candidate
+receipt_38,,candidate_13,"ARD PLUS 7% of Bacteria' 0.40 19, H3N2, HIN1 ylococcus and",,unmatched_candidate
+receipt_38,,candidate_14,book,,unmatched_candidate
+receipt_38,,candidate_15,9.68 ASUS Al Noise-Canceling Audio for clear speech Physical webcam privacy shield Num Lk PgUp,,unmatched_candidate
+receipt_38,,candidate_16,PgDn Enter Hami Fast and stable ASUS WiFi Master Long 1.4 mm key travel,,unmatched_candidate
+receipt_41,Bb white Shirt,candidate_3,Bb white e Shirt,0.96,matched
+receipt_41,,candidate_1,SUNDAY52B,,unmatched_candidate
+receipt_41,,candidate_2,"Thmey, Khan Sen Sok, Phnom Penh.",,unmatched_candidate
+receipt_41,,candidate_4,B26111307,,unmatched_candidate
+receipt_41,,candidate_5,បញ្ចុៈតម្លៃ,,unmatched_candidate
+receipt_41,,candidate_6,ប្រាក់ទទួល Received ($) : ប្រាក់ទទួល Received (f) :,,unmatched_candidate
+receipt_41,,candidate_7,បញ្ជាក់ ; ទំនិញដែលទិញយកចេញពីហាងមិនអាចប្លូរវិញបានទេ,,unmatched_candidate
+receipt_62,002 7''KUROMI,candidate_3,"001 50% 1863 PAPER BAG 26*32*10CM 002 7""KUROMI",1.0,matched
+receipt_62,001 50%1863PAPER BAG 26*32*10CM,,,,missed_reference
+receipt_62,,candidate_1,វីនសូ គីឡូវម៉ែត្រលេខ៦(ឬស្សីកែវ) លេខអត្តសញ្ញាណកម្ម អតប (VATTIN) : K010-902000959 ផ្លូវជាតិលេខ៥ ឬស្សីកែវ រាជធានីភ្នំពេញ។ Phone: VS11-005 Paid By : ABA KHGR Counter POS .04,,unmatched_candidate
+receipt_62,,candidate_2,RECEIPT,,unmatched_candidate
+receipt_62,,candidate_4,RECEIVED (USD):,,unmatched_candidate
+receipt_62,,candidate_5,ទំនិញទិញរួចមិនអាចដូរវិញបានទេ Goods sold are not returnable,,unmatched_candidate
+receipt_68,Golden Bubble Milk Tea M. 50%. Normal Ice,,,,missed_reference
+receipt_68,Oolong Milk Tea M. 70%. Less Ice,,,,missed_reference
+receipt_68,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_68,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_68,,candidate_3,WALK-IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_68,,candidate_4,Golden Bubble Milk Tea M 50% Normal lce Oolong Milk Tea M 70%Less Ice,,unmatched_candidate
+receipt_68,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_68,,candidate_6,P ered by Monakom Technoiogy,,unmatched_candidate
+receipt_74,Milk Tea M. 25%. Normal Ice,,,,missed_reference
+receipt_74,Coconut Jelly,,,,missed_reference
+receipt_74,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_74,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_74,,candidate_3,WALK-IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_74,,candidate_4,Milk Tea M 25% Normal Ice Coconut Jelly,,unmatched_candidate
+receipt_74,,candidate_5,(Phillip),,unmatched_candidate
+receipt_74,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_86,Grass Jelly Milk Tea M. 70%. No Ice,,,,missed_reference
+receipt_86,Wintermelon Milk Tea Special Cup M. 50%. Less Ice,,,,missed_reference
+receipt_86,Brown Sugar Chew Chew,,,,missed_reference
+receipt_86,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) •L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_86,,candidate_2,សាខា/ Store : REACHTHEANY,,unmatched_candidate
+receipt_86,,candidate_3,: 27/11/2026 15:25 PM : Afternoor : RTN0090739 : Mobile PICKUP មុខទំនិញ តម្លៃ Grass Jelly Milk Tea M 70% No Ice Wintermelon Milk Tea Spacial Cup M 50% Lees Ice Brown Sugar Chew Chew,,unmatched_candidate
+receipt_86,,candidate_4,Card-OL),,unmatched_candidate
+receipt_86,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_95,Uji Matcha Latte M. 25%. Less Ice Matcha Lover 50%,candidate_4,Uji Matcha Latte M 25% Less Ice Matcha Lover OFF,0.9333,matched
+receipt_95,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_95,,candidate_2,សាខា/ Store : REACHTHEANY,,unmatched_candidate
+receipt_95,,candidate_3,: Afternoor : RTN0090767 : Mobile PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_95,,candidate_5,Card-OL),,unmatched_candidate
+receipt_95,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_99,Wintermelon Milk Tea Special Cup M. Less Ice. 50%,candidate_5,Wintermelon Milk Tea Special Cup M Less Ice,0.973,matched
+receipt_99,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_99,,candidate_2,សាខា/ Store អ្នកគិតលុយ / Cashiei,,unmatched_candidate
+receipt_99,,candidate_3,: REACHTHEANY : 27/11/2026 16:58 PM : Afternoon :RTN0090770 : Delivery WOWNOW,,unmatched_candidate
+receipt_99,,candidate_4,មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_99,,candidate_6,(WOWNOW),,unmatched_candidate
+receipt_99,,candidate_7,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate

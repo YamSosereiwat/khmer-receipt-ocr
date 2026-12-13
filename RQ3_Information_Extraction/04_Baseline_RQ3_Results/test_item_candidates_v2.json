@@ -1,0 +1,526 @@
+[
+  {
+    "receipt_id": "receipt_3",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_11",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_18",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_22",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_28",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_30",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          8,
+          9
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 8,
+            "text": "x Lunch Set A (Salad) 16"
+          },
+          {
+            "line_number": 9,
+            "text": "x Lunch Set A (Tofu) 1%"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "16",
+            "source_line_number": 8,
+            "source_line_text": "x Lunch Set A (Salad) 16",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 9,
+            "source_line_text": "x Lunch Set A (Tofu) 1%",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x Lunch Set A (Salad) 16\nx Lunch Set A (Tofu) 1%",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          11
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 11,
+            "text": "x Lunch Set (Green Tea)"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [],
+        "candidate_text": "x Lunch Set (Green Tea)",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          12,
+          13
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 12,
+            "text": "x 172, Japanese Hamburg"
+          },
+          {
+            "line_number": 13,
+            "text": "Steak"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "172",
+            "source_line_number": 12,
+            "source_line_text": "x 172, Japanese Hamburg",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x 172, Japanese Hamburg\nSteak",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_4",
+        "source_line_numbers": [
+          15,
+          16,
+          18
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 15,
+            "text": "x 230. Okonomiyaki (Half"
+          },
+          {
+            "line_number": 16,
+            "text": "size)"
+          },
+          {
+            "line_number": 18,
+            "text": "1x 157. Fried Mackerel with"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "230",
+            "source_line_number": 15,
+            "source_line_text": "x 230. Okonomiyaki (Half",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "157",
+            "source_line_number": 18,
+            "source_line_text": "1x 157. Fried Mackerel with",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "x 230. Okonomiyaki (Half\nsize)\n1x 157. Fried Mackerel with",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_5",
+        "source_line_numbers": [
+          19,
+          21,
+          23,
+          24
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 19,
+            "text": "artar Sauce"
+          },
+          {
+            "line_number": 21,
+            "text": "Tota (USD)"
+          },
+          {
+            "line_number": 23,
+            "text": "R73, 200.00"
+          },
+          {
+            "line_number": 24,
+            "text": "R4,000.00"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "3",
+            "source_line_number": 23,
+            "source_line_text": "R73, 200.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "200.00",
+            "source_line_number": 23,
+            "source_line_text": "R73, 200.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "000.00",
+            "source_line_number": 24,
+            "source_line_text": "R4,000.00",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "artar Sauce\nTota (USD)\nR73, 200.00\nR4,000.00",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_38",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          13,
+          14,
+          15
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 13,
+            "text": "វផ្ថសាឡាកឥណ្ឌូនេស៊ី គីឡូ"
+          },
+          {
+            "line_number": 14,
+            "text": "SALAK PONDOH 550 ន"
+          },
+          {
+            "line_number": 15,
+            "text": "INDONESIA KG 3%: 259 598"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "550",
+            "source_line_number": 14,
+            "source_line_text": "SALAK PONDOH 550 ន",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "3",
+            "source_line_number": 15,
+            "source_line_text": "INDONESIA KG 3%: 259 598",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "259",
+            "source_line_number": 15,
+            "source_line_text": "INDONESIA KG 3%: 259 598",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "598",
+            "source_line_number": 15,
+            "source_line_text": "INDONESIA KG 3%: 259 598",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "វផ្ថសាឡាកឥណ្ឌូនេស៊ី គីឡូ\nSALAK PONDOH 550 ន\nINDONESIA KG 3%: 259 598",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_2",
+        "source_line_numbers": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 16,
+            "text": "ថងប្លាស្វិក កណ្តាល"
+          },
+          {
+            "line_number": 17,
+            "text": "PLASTIC BAGM (31CM"
+          },
+          {
+            "line_number": 18,
+            "text": "19CM)X"
+          },
+          {
+            "line_number": 19,
+            "text": "50.SCMX0.03MM 1 0.10 0.10"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "3",
+            "source_line_number": 17,
+            "source_line_text": "PLASTIC BAGM (31CM",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 18,
+            "source_line_text": "19CM)X",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "50",
+            "source_line_number": 19,
+            "source_line_text": "50.SCMX0.03MM 1 0.10 0.10",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0",
+            "source_line_number": 19,
+            "source_line_text": "50.SCMX0.03MM 1 0.10 0.10",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 19,
+            "source_line_text": "50.SCMX0.03MM 1 0.10 0.10",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0.10",
+            "source_line_number": 19,
+            "source_line_text": "50.SCMX0.03MM 1 0.10 0.10",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "0.10",
+            "source_line_number": 19,
+            "source_line_text": "50.SCMX0.03MM 1 0.10 0.10",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "ថងប្លាស្វិក កណ្តាល\nPLASTIC BAGM (31CM\n19CM)X\n50.SCMX0.03MM 1 0.10 0.10",
+        "review_status": "needs_review"
+      },
+      {
+        "candidate_id": "candidate_3",
+        "source_line_numbers": [
+          21,
+          23,
+          24,
+          25
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 21,
+            "text": "ការវេមធូប វលស៍ ៣អិន១ 700ML 10%"
+          },
+          {
+            "line_number": 23,
+            "text": "WALL'S ICE CREAM"
+          },
+          {
+            "line_number": 24,
+            "text": "TUB NEOPOLITANA 1 1.00 3.60"
+          },
+          {
+            "line_number": 25,
+            "text": "3IN1 700ML"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "៣",
+            "source_line_number": 21,
+            "source_line_text": "ការវេមធូប វលស៍ ៣អិន១ 700ML 10%",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "១",
+            "source_line_number": 21,
+            "source_line_text": "ការវេមធូប វលស៍ ៣អិន១ 700ML 10%",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "70",
+            "source_line_number": 21,
+            "source_line_text": "ការវេមធូប វលស៍ ៣អិន១ 700ML 10%",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "10",
+            "source_line_number": 21,
+            "source_line_text": "ការវេមធូប វលស៍ ៣អិន១ 700ML 10%",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1",
+            "source_line_number": 24,
+            "source_line_text": "TUB NEOPOLITANA 1 1.00 3.60",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "1.00",
+            "source_line_number": 24,
+            "source_line_text": "TUB NEOPOLITANA 1 1.00 3.60",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "3.60",
+            "source_line_number": 24,
+            "source_line_text": "TUB NEOPOLITANA 1 1.00 3.60",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "70",
+            "source_line_number": 25,
+            "source_line_text": "3IN1 700ML",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "ការវេមធូប វលស៍ ៣អិន១ 700ML 10%\nWALL'S ICE CREAM\nTUB NEOPOLITANA 1 1.00 3.60\n3IN1 700ML",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_41",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": [
+      {
+        "candidate_id": "candidate_1",
+        "source_line_numbers": [
+          13
+        ],
+        "item_text_lines": [
+          {
+            "line_number": 13,
+            "text": "Bb white Shirt 1 10.5 105"
+          }
+        ],
+        "numeric_support_lines": [],
+        "numeric_value_candidates": [
+          {
+            "value": "1",
+            "source_line_number": 13,
+            "source_line_text": "Bb white Shirt 1 10.5 105",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "10.5",
+            "source_line_number": 13,
+            "source_line_text": "Bb white Shirt 1 10.5 105",
+            "field_type": null,
+            "review_status": "needs_review"
+          },
+          {
+            "value": "105",
+            "source_line_number": 13,
+            "source_line_text": "Bb white Shirt 1 10.5 105",
+            "field_type": null,
+            "review_status": "needs_review"
+          }
+        ],
+        "candidate_text": "Bb white Shirt 1 10.5 105",
+        "review_status": "needs_review"
+      }
+    ]
+  },
+  {
+    "receipt_id": "receipt_62",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_68",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_74",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_86",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_95",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  },
+  {
+    "receipt_id": "receipt_99",
+    "source": "Tesseract_Baseline_Bilingual",
+    "extraction_method": "item_line_grouping_v2",
+    "item_candidates": []
+  }
+]

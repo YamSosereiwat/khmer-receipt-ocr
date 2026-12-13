@@ -1,0 +1,687 @@
+﻿receipt_id,field,expected,ocr_words,ocr_numeric_tokens,detected,numeric_detected,exact_match,image_width,image_height,padding_pixels
+receipt_1,Unit Price,$3.89,le on Price Qty 1 $2.43,1 243,True,True,False,3024,4032,60.48
+receipt_1,Unit Price,$3.89,"ee ង RL AR JOR, HR ICR SR Rt SUTCI 2S RI IR ECHR SHOR",2,True,True,False,3024,4032,60.48
+receipt_1,Quantity,1,i” Total $2.43,243,True,True,False,3024,4032,60.48
+receipt_1,Quantity,1,"4 >
+5	1	11	1	2	25	1978	2336	11	8	22.494173	'‹
+2	1	12	0	0	0	733	2325	515	149	-1	
+3	1	12	1	0	0	740	2374	508	59	-1	
+4	1	12	1	1	0	733	2325	515	149	-1	
+5	1	12	1	1	1	733	2325	218	149	83.119675	សរុបបបម
+5	1	12	1	1	2	964	2331	39	92	46.670918	J
+5	1	12	1	1	3	1012	2332	236	90	1.156397	Suhel
+2	1	13	0	0	0	790	2458	800	17	-1	
+3	1	13	1	0	0	790	2458	800	17	-1	
+4	1	13	1	1	0	790	2458	800	17	-1	
+5	1	13	1	1	1	790	2461	18	7	33.774643	១
+5	1	13	1	1	2	826	2459	15	10	35.225563	១.
+5	1	13	1	1	3	846	2459	21	10	35.225563	%.១
+5	1	13	1	1	4	875	2460	49	10	28.001804	AE
+5	1	13	1	1	5	930	2460	20	10	23.147917	SL
+5	1	13	1	1	6	962	2460	14	11	27.065411	ELE
+5	1	13	1	1	7	1010	2452	28	29	20.086756	UII
+5	1	13	1	1	8	1054	2461	30	10	39.266621	ZB
+5	1	13	1	1	9	1117	2461	87	11	23.955326	RUST
+5	1	13	1	1	10	1192	2452	21	29	29.624414	RRL
+5	1	13	1	1	11	1223	2452	18	29	22.258692	JR
+5	1	13	1	1	12	1254	2462	18	12	15.938892	TR
+5	1	13	1	1	13	1276	2462	40	10	26.251225	JIC
+5	1	13	1	1	14	1334	2462	7	10	5.063353	a
+5	1	13	1	1	15	1363	2462	19	12	8.377514	SR
+5	1	13	1	1	16	1384	2463	40	10	35.907001	TO
+5	1	13	1	1	17	1445	2463	7	10	71.404129	+
+5	1	13	1	1	18	1463	2462	17	12	42.241142	TO
+5	1	13	1	1	19	1501	2463	20	11	32.526741	Te
+5	1	13	1	1	20	1532	2452	23	29	28.264332	POU
+5	1	13	1	1	21	1578	2464	12	11	16.597996	ALC)
+2	1	14	0	0	0	733	2509	528	182	-1	
+3	1	14	1	0	0	733	2509	528	149	-1	
+4	1	14	1	1	0	737	2509	524	62	-1	
+5	1	14	1	1	1	737	2515	106	56	59.971626	សរុប
+5	1	14	1	1	2	867	2510	23	49	85.141899	/
+5	1	14	1	1	3	914	2511	174	47	96.646629	TOTAL
+5	1	14	1	1	4	1113	2509	148	57	96.315590	(USD)
+4	1	14	1	2	0	733	2589	524	102	-1	
+5	1	14	1	2	1	733	2589	106	73	68.233719	សរុប
+5	1	14	1	2	2	864	2596	23	95	88.632416	/
+5	1	14	1	2	3	910	2597	176	45	96.512825	TOTAL
+5	1	14	1	2	4	1103	2593	154	91	7.873898	KRY
+2	1	15	0	0	0	725	2679	139	13	-1	
+3	1	15	1	0	0	725	2679	126	13	-1	
+4	1	15	1	1	0	725	2679	139	13	-1	
+5	1	15	1	1	1	725	2679	46	13	15.359917	Te
+5	1	15	1	1	2	802	2675	62	25	19.276285	tee
+2	1	16	0	0	0	1630	2456	155	21	-1	
+3	1	16	1	0	0	1630	2456	155	21	-1	
+4	1	16	1	1	0	1630	2456	155	21	-1	
+5	1	16	1	1	1	1630	2464	70	11	27.067722	OCHO
+5	1	16	1	1	2	1738	2464	19	11	0.000000	.
+5	1	16	1	1	3	1762	2456	23	21	53.805954	,។
+2	1	17	0	0	0	6	2462	3018	1570	-1	
+3	1	17	1	0	0	6	2462	3018	1570	-1	
+4	1	17	1	1	0	550	2462	2474	140	-1	
+5	1	17	1	1	1	550	2462	155	18	95.000000	  
+5	1	17	1	1	2	1333	2480	1691	122	95.000000	 
+4	1	17	1	2	0	6	2480	3018	1552	-1	
+5	1	17	1	2	1	6	2480	3018	1552	95.000000	   
+5	1	17	1	2	2	1086	2602	1938	99	95.000000	    
+2	1	18	0	0	0	1555	2462	105	18	-1	
+3	1	18	1	0	0	1555	2462	105	18	-1	
+4	1	18	1	1	0	1555	2462	105	18	-1	
+5	1	18	1	1	1	1555	2462	105	18	95.000000	  
+2	1	19	0	0	0	502	2576	11	44	-1	
+3	1	19	1	0	0	502	2576	11	44	-1	
+4	1	19	1	1	0	502	2576	11	44	-1	
+5	1	19	1	1	1	502	2576	11	44	49.133560	La
+2	1	20	0	0	0	884	2675	389	31	-1	
+3	1	20	1	0	0	905	2679	352	15	-1	
+4	1	20	1	1	0	884	2675	389	31	-1	
+5	1	20	1	1	1	884	2675	29	31	35.558289	MALI
+5	1	20	1	1	2	929	2681	14	11	0.000000	AC
+5	1	20	1	1	3	944	2675	24	31	0.000000	EON
+5	1	20	1	1	4	975	2680	22	15	4.602547	fo
+5	1	20	1	1	5	1033	2679	68	23	29.072409	យ",4 5111122519782336118224941732112000733232551514913112100740237450859141121107332325515149151121117332325218149831196755112112964233139924667091851121131012233223690115639721130007902458800171311310079024588001714113110790245880017151131117902461187337746431511311282624591510352255631511311384624592110352255631511311487524604910280018045113115930246020102314791751131169622460141127065411511311710102452282920086756511311810542461301039266621511311911172461871123955326511311101192245221292962441451131111122324521829222586925113111212542462181215938892511311131276246240102625122551131114133424627105063353511311151363246219128377514511311161384246340103590700151131117144524637107140412951131118146324621712422411425113111915012463201132526741511311201532245223292826433251131121157824641211165979962114000733250952818213114100733250952814914114110737250952462151141117372515106565997162651141128672510234985141899511411391425111744796646629511411411132509148579631559041141207332589524102151141217332589106736823371951141228642596239588632416511412391025971764596512825511412411032593154917873898211500072526791391313115100725267912613141151107252679139131511511172526794613153599175115112802267562251927628521160001630245615521131161001630245615521141161101630245615521151161111630246470112706772251161121738246419110000000511611317622456232153805954211700062462301815701311710062462301815701411711055024622474140151171115502462155189500000051171121333248016911229500000041171206248030181552151171216248030181552950000005117122108626021938999500000021180001555246210518131181001555246210518141181101555246210518151181111555246210518950000002119000502257611441311910050225761144141191105022576114415119111502257611444913356021200008842675389311312010090526793521514120110884267538931151201118842675293135558289512011292926811411000000051201139442675243100000005120114975268022154602547512011510332679682329072409,True,True,False,3024,4032,60.48
+receipt_1,Total Amount,3.89,,,False,False,False,3024,4032,60.48
+receipt_1,Total Amount,3.89,,,False,False,False,3024,4032,60.48
+receipt_2,Quantity,1,,,False,False,False,3024,4032,60.48
+receipt_2,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_2,Quantity,1,,,False,False,False,3024,4032,60.48
+receipt_2,Quantity,1,,,False,False,False,3024,4032,60.48
+receipt_2,Quantity,1,,,False,False,False,3024,4032,60.48
+receipt_2,Quantity,1,,,False,False,False,3024,4032,60.48
+receipt_2,Unit Price,5.800,គ 800,800,True,True,False,3024,4032,60.48
+receipt_2,Unit Price,7.900,"Pon,",,True,False,False,3024,4032,60.48
+receipt_2,Unit Price,6.800,,,False,False,False,3024,4032,60.48
+receipt_2,Unit Price,2.500,,,False,False,False,3024,4032,60.48
+receipt_2,Unit Price,2.250,,,False,False,False,3024,4032,60.48
+receipt_2,Unit Price,0.050,,,False,False,False,3024,4032,60.48
+receipt_2,Total Amount,5.80,80 “8,80 8,True,True,False,3024,4032,60.48
+receipt_2,Total Amount,7.90,,,False,False,False,3024,4032,60.48
+receipt_2,Total Amount,6.80,,,False,False,False,3024,4032,60.48
+receipt_2,Total Amount,2.50,,,False,False,False,3024,4032,60.48
+receipt_2,Total Amount,2.25,,,False,False,False,3024,4032,60.48
+receipt_2,Total Amount,0.05,,,False,False,False,3024,4032,60.48
+receipt_4,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_4,Unit Price,2.5,2.5,25,True,True,True,3024,4032,60.48
+receipt_4,Total Amount,2.5,Amount 2D,2,True,True,False,3024,4032,60.48
+receipt_5,Quantity,2,Qty,,True,False,False,3024,4032,60.48
+receipt_5,Quantity,1,|,,True,False,False,3024,4032,60.48
+receipt_5,Quantity,2,,,False,False,False,3024,4032,60.48
+receipt_5,Unit Price,1.45,Pace,,True,False,False,3024,4032,60.48
+receipt_5,Unit Price,0.5,{5,5,True,True,False,3024,4032,60.48
+receipt_5,Unit Price,0.63,{5,5,True,True,False,3024,4032,60.48
+receipt_5,Total Amount,2.9,Aout,,True,False,False,3024,4032,60.48
+receipt_5,Total Amount,0.5,0.5,05,True,True,True,3024,4032,60.48
+receipt_5,Total Amount,1.25,,,False,False,False,3024,4032,60.48
+receipt_6,Quantity,1 ដប,ពប |,,True,False,False,3024,4032,60.48
+receipt_6,Quantity,1 ប្រអប់,ប្រអប់ 1,1,True,True,True,3024,4032,60.48
+receipt_6,Quantity,1 កញ្ចប់,កញ្ចប់ |,,True,False,False,3024,4032,60.48
+receipt_6,Unit Price,10000.00,Pros | 1 រ 10000.00,1 1000000,True,True,True,3024,4032,60.48
+receipt_6,Unit Price,6500.00,6500.00៖,650000,True,True,True,3024,4032,60.48
+receipt_6,Unit Price,3000.00,3000.00§ ily,300000,True,True,True,3024,4032,60.48
+receipt_6,Total Amount,10000.00,"Prices | ,-( | , § 00 10000",00 10000,True,True,False,3024,4032,60.48
+receipt_6,Total Amount,6500.00,§ 6500.00,650000,True,True,True,3024,4032,60.48
+receipt_6,Total Amount,3000.00,3000.00 ៖ Ee,300000,True,True,True,3024,4032,60.48
+receipt_7,Quantity,1,Qty,,True,False,False,3024,4032,60.48
+receipt_7,Quantity,1,រ,,True,False,False,3024,4032,60.48
+receipt_7,Quantity,1,រ 4,4,True,True,False,3024,4032,60.48
+receipt_7,Quantity,1,4 vy %,4,True,True,False,3024,4032,60.48
+receipt_7,Unit Price,0.23,Price 28,28,True,True,False,3024,4032,60.48
+receipt_7,Unit Price,3.45,345,345,True,True,True,3024,4032,60.48
+receipt_7,Unit Price,0.45,345 045.,345 045,True,True,True,3024,4032,60.48
+receipt_7,Unit Price,0.98,១ = --,1,True,True,False,3024,4032,60.48
+receipt_7,Total Amount,0.23,Amount 0.23,023,True,True,True,3024,4032,60.48
+receipt_7,Total Amount,3.45,0.23 3.45,023 345,True,True,True,3024,4032,60.48
+receipt_7,Total Amount,0.45,45 0 0.98,45 0 098,True,True,False,3024,4032,60.48
+receipt_7,Total Amount,0.98,0.98 »= =» »% = = = = =,098,True,True,True,3024,4032,60.48
+receipt_8,Quantity,2,ន,,True,False,False,3024,4032,60.48
+receipt_8,Quantity,1,4,4,True,True,False,3024,4032,60.48
+receipt_8,Unit Price,0.45,"Puce ) ២,",2,True,True,False,3024,4032,60.48
+receipt_8,Unit Price,3.95,nag ន :,,True,False,False,3024,4032,60.48
+receipt_8,Total Amount,0.9,Amount 0.,0,True,True,False,3024,4032,60.48
+receipt_8,Total Amount,3.95,A 3 ង ព,3,True,True,False,3024,4032,60.48
+receipt_9,Quantity,1 ប្រអប់,៣5757 ប្រអប់ 1,35757 1,True,True,True,3024,4032,60.48
+receipt_9,Unit Price,18000.00,18000.00 ៖,1800000,True,True,True,3024,4032,60.48
+receipt_9,Total Amount,18000.00,18000.00 រ,1800000,True,True,True,3024,4032,60.48
+receipt_10,Quantity,x1 Cup,,,False,False,False,3024,4032,60.48
+receipt_10,Quantity,x1 Cup,,,False,False,False,3024,4032,60.48
+receipt_10,Quantity,x1 Unit,,,False,False,False,3024,4032,60.48
+receipt_10,Quantity,x1 Unit,,,False,False,False,3024,4032,60.48
+receipt_10,Quantity,x1 Unit,,,False,False,False,3024,4032,60.48
+receipt_10,Quantity,x1 Unit,,,False,False,False,3024,4032,60.48
+receipt_10,Unit Price,$2.00,,,False,False,False,3024,4032,60.48
+receipt_10,Unit Price,$1.80,,,False,False,False,3024,4032,60.48
+receipt_10,Unit Price,$0.65,,,False,False,False,3024,4032,60.48
+receipt_10,Unit Price,$5.30,,,False,False,False,3024,4032,60.48
+receipt_10,Unit Price,$2.75,,,False,False,False,3024,4032,60.48
+receipt_10,Unit Price,$3.35,,,False,False,False,3024,4032,60.48
+receipt_10,Total Amount,$2.00,,,False,False,False,3024,4032,60.48
+receipt_10,Total Amount,$1.80,,,False,False,False,3024,4032,60.48
+receipt_10,Total Amount,$0.65,,,False,False,False,3024,4032,60.48
+receipt_10,Total Amount,$5.30,,,False,False,False,3024,4032,60.48
+receipt_10,Total Amount,$2.75,,,False,False,False,3024,4032,60.48
+receipt_10,Total Amount,$3.35,,,False,False,False,3024,4032,60.48
+receipt_12,Unit Price,$2.43,Price $2.43,243,True,True,True,3024,4032,60.48
+receipt_12,Unit Price,$2.43,$2.43,243,True,True,True,3024,4032,60.48
+receipt_12,Unit Price,$2.43,$2.43,243,True,True,True,3024,4032,60.48
+receipt_12,Quantity,1,Qty 1,1,True,True,True,3024,4032,60.48
+receipt_12,Quantity,1,1.,1,True,True,True,3024,4032,60.48
+receipt_12,Quantity,1,ay 1 ee,1,True,True,True,3024,4032,60.48
+receipt_12,Total Amount,$2.43,Total $2.43,243,True,True,True,3024,4032,60.48
+receipt_12,Total Amount,$2.43,3 ?,3,True,True,False,3024,4032,60.48
+receipt_12,Total Amount,$2.43,,,False,False,False,3024,4032,60.48
+receipt_13,Quantity,1,,,False,False,False,3024,4032,60.48
+receipt_13,Unit Price,1.5,,,False,False,False,3024,4032,60.48
+receipt_13,Total Amount,1.5,,,False,False,False,3024,4032,60.48
+receipt_14,Quantity,1,1%,1,True,True,True,3024,4032,60.48
+receipt_14,Quantity,1,190,190,True,True,False,3024,4032,60.48
+receipt_14,Unit Price,5,តម្លៃ,,True,False,False,3024,4032,60.48
+receipt_14,Unit Price,0,190,190,True,True,False,3024,4032,60.48
+receipt_14,Total Amount,4,a,,True,False,False,3024,4032,60.48
+receipt_14,Total Amount,0,,,False,False,False,3024,4032,60.48
+receipt_15,Quantity,1,G8 1,8 1,True,True,True,3024,4032,60.48
+receipt_15,Quantity,1,1 2.:3,1 23,True,True,True,3024,4032,60.48
+receipt_15,Quantity,2,2.:3,23,True,True,False,3024,4032,60.48
+receipt_15,Quantity,2,2,2,True,True,True,3024,4032,60.48
+receipt_15,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_15,Quantity,2,2,2,True,True,True,3024,4032,60.48
+receipt_15,Unit Price,2.5,28,28,True,True,False,3024,4032,60.48
+receipt_15,Unit Price,0,0,0,True,True,True,3024,4032,60.48
+receipt_15,Unit Price,3,2.:3,23,True,True,False,3024,4032,60.48
+receipt_15,Unit Price,0,0,0,True,True,True,3024,4032,60.48
+receipt_15,Unit Price,4,41,41,True,True,False,3024,4032,60.48
+receipt_15,Unit Price,4.5,45,45,True,True,True,3024,4032,60.48
+receipt_15,Total Amount,2.5,a 2.5,25,True,True,True,3024,4032,60.48
+receipt_15,Total Amount,0,2.5 0,25 0,True,True,True,3024,4032,60.48
+receipt_15,Total Amount,4.2,do,,True,False,False,3024,4032,60.48
+receipt_15,Total Amount,0,,,False,False,False,3024,4032,60.48
+receipt_15,Total Amount,2.8,,,False,False,False,3024,4032,60.48
+receipt_15,Total Amount,6.3,,,False,False,False,3024,4032,60.48
+receipt_16,Quantity,2,ចំនួន 7 20,7 20,True,True,False,3024,4032,60.48
+receipt_16,Quantity,2,20,20,True,True,False,3024,4032,60.48
+receipt_16,Unit Price,0,a,,True,False,False,3024,4032,60.48
+receipt_16,Unit Price,4,4,4,True,True,True,3024,4032,60.48
+receipt_16,Total Amount,0,សរុប 0 6.4,0 64,True,True,True,3024,4032,60.48
+receipt_16,Total Amount,6.4,6.4,64,True,True,True,3024,4032,60.48
+receipt_17,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_17,Unit Price,2,TTT 2,2,True,True,True,3024,4032,60.48
+receipt_17,Total Amount,2,2,2,True,True,True,3024,4032,60.48
+receipt_19,Quantity,2,5,5,True,True,False,3024,4032,60.48
+receipt_19,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_19,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_19,Quantity,1,1 1,1 1,True,True,True,3024,4032,60.48
+receipt_19,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_19,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_19,Unit Price,0.6,,,False,False,False,3024,4032,60.48
+receipt_19,Unit Price,6,6,6,True,True,True,3024,4032,60.48
+receipt_19,Unit Price,0,0,0,True,True,True,3024,4032,60.48
+receipt_19,Unit Price,5.5,55,55,True,True,True,3024,4032,60.48
+receipt_19,Unit Price,0,55 0,55 0,True,True,True,3024,4032,60.48
+receipt_19,Unit Price,1.25,128,128,True,True,False,3024,4032,60.48
+receipt_19,Total Amount,1.2,2 4.2,2 42,True,True,False,3024,4032,60.48
+receipt_19,Total Amount,4.2,2 4.2 0,2 42 0,True,True,True,3024,4032,60.48
+receipt_19,Total Amount,0,0,0,True,True,True,3024,4032,60.48
+receipt_19,Total Amount,3.85,88s,88,True,True,False,3024,4032,60.48
+receipt_19,Total Amount,0,0 1.25,0 125,True,True,True,3024,4032,60.48
+receipt_19,Total Amount,1.25,1.25,125,True,True,True,3024,4032,60.48
+receipt_20,Quantity,1,ចំនួន 1 1,1 1,True,True,True,3024,4032,60.48
+receipt_20,Quantity,1,1 1 Er,1 1,True,True,True,3024,4032,60.48
+receipt_20,Quantity,1,Er,,True,False,False,3024,4032,60.48
+receipt_20,Quantity,1,", !)",,True,False,False,3024,4032,60.48
+receipt_20,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_20,Quantity,1,1!,1,True,True,True,3024,4032,60.48
+receipt_20,Quantity,1,1! 1 1,1 1 1,True,True,True,3024,4032,60.48
+receipt_20,Quantity,1,1 1,1 1,True,True,True,3024,4032,60.48
+receipt_20,Unit Price,0,តម្លៃ ប 45,45,True,True,False,3024,4032,60.48
+receipt_20,Unit Price,4.5,45 Er,45,True,True,True,3024,4032,60.48
+receipt_20,Unit Price,1,Er,,True,False,False,3024,4032,60.48
+receipt_20,Unit Price,3,3,3,True,True,True,3024,4032,60.48
+receipt_20,Unit Price,4.5,45,45,True,True,True,3024,4032,60.48
+receipt_20,Unit Price,3,3 0,3 0,True,True,True,3024,4032,60.48
+receipt_20,Unit Price,0,0,0,True,True,True,3024,4032,60.48
+receipt_20,Unit Price,3.5,0 83,0 83,True,True,False,3024,4032,60.48
+receipt_20,Total Amount,0,០ 2.7,0 27,True,True,True,3024,4032,60.48
+receipt_20,Total Amount,2.7,០ 2.7 1,0 27 1,True,True,True,3024,4032,60.48
+receipt_20,Total Amount,1,2.7 1,27 1,True,True,True,3024,4032,60.48
+receipt_20,Total Amount,1.8,!:,,True,False,False,3024,4032,60.48
+receipt_20,Total Amount,2.7,2.7,27,True,True,True,3024,4032,60.48
+receipt_20,Total Amount,1.8,,,False,False,False,3024,4032,60.48
+receipt_20,Total Amount,2.1,,,False,False,False,3024,4032,60.48
+receipt_21,Quantity,1,9,9,True,True,False,3024,4032,60.48
+receipt_21,Unit Price,1.75,NTE,,True,False,False,3024,4032,60.48
+receipt_21,Total Amount,1.75,1.75,175,True,True,True,3024,4032,60.48
+receipt_23,Unit Price,$2.60,Price $2 60,2 60,True,True,True,3024,4032,60.48
+receipt_23,Unit Price,$0.70,$0.70,070,True,True,True,3024,4032,60.48
+receipt_23,Quantity,1,Qty 1,1,True,True,True,3024,4032,60.48
+receipt_23,Total Amount,$3.30,,,False,False,False,3024,4032,60.48
+receipt_24,Quantity,1,1,1,True,True,True,3024,4032,60.48
+receipt_24,Quantity,1,1 !,1,True,True,True,3024,4032,60.48
+receipt_24,Quantity,1,!,,True,False,False,3024,4032,60.48
+receipt_24,Quantity,1,143,143,True,True,False,3024,4032,60.48
+receipt_24,Quantity,1,=,,True,False,False,3024,4032,60.48
+receipt_24,Quantity,1,= 1,1,True,True,True,3024,4032,60.48
+receipt_24,Quantity,1,។,,True,False,False,3024,4032,60.48
+receipt_24,Quantity,1,,,False,False,False,3024,4032,60.48
+receipt_24,Unit Price,0,,,False,False,False,3024,4032,60.48
+receipt_24,Unit Price,4.5,45,45,True,True,True,3024,4032,60.48
+receipt_24,Unit Price,1,!,,True,False,False,3024,4032,60.48
+receipt_24,Unit Price,3,143,143,True,True,False,3024,4032,60.48
+receipt_24,Unit Price,4.5,4.6 =,46,True,True,False,3024,4032,60.48
+receipt_24,Unit Price,3,= 3,3,True,True,True,3024,4032,60.48
+receipt_24,Unit Price,0,0,0,True,True,True,3024,4032,60.48
+receipt_24,Unit Price,3.5,,,False,False,False,3024,4032,60.48
+receipt_24,Total Amount,0,សរុប 27,27,True,True,False,3024,4032,60.48
+receipt_24,Total Amount,2.7,27 1,27 1,True,True,True,3024,4032,60.48
+receipt_24,Total Amount,1,1,1,True,True,True,3024,4032,60.48
+receipt_24,Total Amount,1.8,1.8,18,True,True,True,3024,4032,60.48
+receipt_24,Total Amount,2.7,ទា,,True,False,False,3024,4032,60.48
+receipt_24,Total Amount,1.8,1.8,18,True,True,True,3024,4032,60.48
+receipt_24,Total Amount,0,0,0,True,True,True,3024,4032,60.48
+receipt_24,Total Amount,2.1,,,False,False,False,3024,4032,60.48
+receipt_25,Total Amount,75.00,,,False,False,False,4032,3024,60.48
+receipt_26,Quantity,1,1 =” I. eld Mb,1,True,True,True,3024,4032,60.48
+receipt_26,Unit Price,2.5,2. dint Ta 0 i =”,2 0,True,True,False,3024,4032,60.48
+receipt_26,Total Amount,2.5,,,False,False,False,3024,4032,60.48
+receipt_27,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_27,Unit Price,$18.00,,,False,False,False,960,1280,19.2
+receipt_29,Quantity,1,ay 1,1,True,True,True,487,1280,9.74
+receipt_29,Unit Price,$1.90,Price $190,190,True,True,True,487,1280,9.74
+receipt_29,Unit Price,$0.50,,,False,False,False,487,1280,9.74
+receipt_29,Total Amount,$2.40,$240,240,True,True,True,487,1280,9.74
+receipt_31,Unit Price,"10,400","រ10,400",10400,True,True,True,960,1280,19.2
+receipt_31,Total Amount,"20,600","រ20,600",20600,True,True,True,960,1280,19.2
+receipt_32,Quantity,2 បន្ទះ,៤ 21g: 1កញ្ចប់,4 21 1,True,True,False,1920,2560,38.4
+receipt_32,Quantity,1 កញ្ចប់,1កញ្ចប់ 1ដប,1 1,True,True,True,1920,2560,38.4
+receipt_32,Quantity,1 ដប,1ដប,1,True,True,True,1920,2560,38.4
+receipt_32,Quantity,1 ដុំ,1,1,True,True,True,1920,2560,38.4
+receipt_32,Quantity,1 កញ្ចប់,1កញ្ចប់,1,True,True,True,1920,2560,38.4
+receipt_32,Quantity,1 ប្រអប់,1កញ្ចប់ ប្រអប់ 1,1 1,True,True,True,1920,2560,38.4
+receipt_32,Quantity,1 ដប,ដប 1,1,True,True,True,1920,2560,38.4
+receipt_32,Unit Price,3000.00,|! LTH 8000.00 ៖,800000,True,True,False,1920,2560,38.4
+receipt_32,Unit Price,2500.00,8000.00 ៖ 250000% ៖,800000 250000,True,True,True,1920,2560,38.4
+receipt_32,Unit Price,10000.00,250000% ៖ 10000.00,250000 1000000,True,True,True,1920,2560,38.4
+receipt_32,Unit Price,9000.00,9000.00 ៖,900000,True,True,True,1920,2560,38.4
+receipt_32,Unit Price,1000.00,1000.00,100000,True,True,True,1920,2560,38.4
+receipt_32,Unit Price,6500.00,1000.00 6500008,100000 6500008,True,True,False,1920,2560,38.4
+receipt_32,Unit Price,20000.00,20000.00 ៖,2000000,True,True,True,1920,2560,38.4
+receipt_32,Total Amount,6000.00,//| |! 6000.00 ៖,600000,True,True,True,1920,2560,38.4
+receipt_32,Total Amount,2500.00,6000.00 ៖ 2600.00៖,600000 260000,True,True,False,1920,2560,38.4
+receipt_32,Total Amount,10000.00,2600.00៖ 10000.00 ៖ ៖,260000 1000000,True,True,True,1920,2560,38.4
+receipt_32,Total Amount,9000.00,9000.00 ៖ ៖,900000,True,True,True,1920,2560,38.4
+receipt_32,Total Amount,1000.00,1000.00 ៖,100000,True,True,True,1920,2560,38.4
+receipt_32,Total Amount,6500.00,1000.00 ៖ 6500.00,100000 650000,True,True,True,1920,2560,38.4
+receipt_32,Total Amount,20000.00,20000.00 ៖ ៖,2000000,True,True,True,1920,2560,38.4
+receipt_33,Unit Price,$3.89,$383,383,True,True,False,480,1280,9.6
+receipt_33,Unit Price,$3.89,$385,385,True,True,False,480,1280,9.6
+receipt_33,Quantity,1,យ 1,1,True,True,True,480,1280,9.6
+receipt_33,Quantity,1,,,False,False,False,480,1280,9.6
+receipt_33,Total Amount,$3.89,Total $369,369,True,True,False,480,1280,9.6
+receipt_33,Total Amount,$3.89,,,False,False,False,480,1280,9.6
+receipt_34,Quantity,1,1,1,True,True,True,1920,2560,38.4
+receipt_34,Quantity,1,1,1,True,True,True,1920,2560,38.4
+receipt_34,Quantity,1,4,4,True,True,False,1920,2560,38.4
+receipt_34,Quantity,1,1,1,True,True,True,1920,2560,38.4
+receipt_34,Unit Price,3.600,600 3,600 3,True,True,False,1920,2560,38.4
+receipt_34,Unit Price,2.500,2 500,2 500,True,True,True,1920,2560,38.4
+receipt_34,Unit Price,0.350,0.350,0350,True,True,True,1920,2560,38.4
+receipt_34,Unit Price,0.050,0.050 វិ,0050,True,True,True,1920,2560,38.4
+receipt_34,Total Amount,3.60,} 360,360,True,True,True,1920,2560,38.4
+receipt_34,Total Amount,2.50,50 2 រ,50 2,True,True,False,1920,2560,38.4
+receipt_34,Total Amount,1.40,1.40 :,140,True,True,True,1920,2560,38.4
+receipt_34,Total Amount,0.05,,,False,False,False,1920,2560,38.4
+receipt_35,Quantity,1,Qty 1,1,True,True,True,1920,2560,38.4
+receipt_35,Quantity,1,1,1,True,True,True,1920,2560,38.4
+receipt_35,Quantity,2,2,2,True,True,True,1920,2560,38.4
+receipt_35,Quantity,1,1,1,True,True,True,1920,2560,38.4
+receipt_35,Unit Price,"5,000",5000,5000,True,True,True,1920,2560,38.4
+receipt_35,Unit Price,"2,500","2,500",2500,True,True,True,1920,2560,38.4
+receipt_35,Unit Price,"5,000",5000,5000,True,True,True,1920,2560,38.4
+receipt_35,Unit Price,"10,000","10,000",10000,True,True,True,1920,2560,38.4
+receipt_35,Total Amount,"5,000",5000,5000,True,True,True,1920,2560,38.4
+receipt_35,Total Amount,"2,500","5000 2,500",5000 2500,True,True,True,1920,2560,38.4
+receipt_35,Total Amount,"10,000","10,000 -",10000,True,True,True,1920,2560,38.4
+receipt_35,Total Amount,"10,000","10,000",10000,True,True,True,1920,2560,38.4
+receipt_36,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_36,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_36,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_36,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_36,Unit Price,$1.48,,,False,False,False,960,1280,19.2
+receipt_36,Unit Price,$2.34,,,False,False,False,960,1280,19.2
+receipt_36,Unit Price,$4.14,,,False,False,False,960,1280,19.2
+receipt_36,Unit Price,$4.14,,,False,False,False,960,1280,19.2
+receipt_36,Total Amount,$1.48,,,False,False,False,960,1280,19.2
+receipt_36,Total Amount,$2.34,,,False,False,False,960,1280,19.2
+receipt_36,Total Amount,$4.14,,,False,False,False,960,1280,19.2
+receipt_36,Total Amount,$4.14,,,False,False,False,960,1280,19.2
+receipt_37,Unit Price,$2.43,Price $2.43,243,True,True,True,3024,4032,60.48
+receipt_37,Unit Price,$2.43,$2.43,243,True,True,True,3024,4032,60.48
+receipt_37,Unit Price,$2.43,$2.43,243,True,True,True,3024,4032,60.48
+receipt_37,Quantity,1,Qty 1,1,True,True,True,3024,4032,60.48
+receipt_37,Quantity,1,1.,1,True,True,True,3024,4032,60.48
+receipt_37,Quantity,1,ay 1 ee,1,True,True,True,3024,4032,60.48
+receipt_37,Total Amount,$2.43,Total $2.43,243,True,True,True,3024,4032,60.48
+receipt_37,Total Amount,$2.43,3 ?,3,True,True,False,3024,4032,60.48
+receipt_37,Total Amount,$2.43,,,False,False,False,3024,4032,60.48
+receipt_39,Quantity,2,2,2,True,True,True,960,1280,19.2
+receipt_39,Unit Price,3.75,375 កចិ,375,True,True,True,960,1280,19.2
+receipt_39,Total Amount,7.50,7.50,750,True,True,True,960,1280,19.2
+receipt_40,Quantity,1,1,1,True,True,True,1920,2560,38.4
+receipt_40,Unit Price,$24.9,0% 524.9 1,0 5249 1,True,True,False,1920,2560,38.4
+receipt_40,Total Amount,$24.9,924.,924,True,True,False,1920,2560,38.4
+receipt_42,Quantity,2,2,2,True,True,True,1920,2560,38.4
+receipt_42,Quantity,1,1,1,True,True,True,1920,2560,38.4
+receipt_42,Unit Price,0.73,073,073,True,True,True,1920,2560,38.4
+receipt_42,Unit Price,0.63,063,063,True,True,True,1920,2560,38.4
+receipt_42,Total Amount,1.46,1.46,146,True,True,True,1920,2560,38.4
+receipt_42,Total Amount,0.63,0.63,063,True,True,True,1920,2560,38.4
+receipt_43,Quantity,1,1,1,True,True,True,518,1280,10.36
+receipt_43,Quantity,1,,,False,False,False,518,1280,10.36
+receipt_43,Quantity,1,1,1,True,True,True,518,1280,10.36
+receipt_43,Quantity,1,1,1,True,True,True,518,1280,10.36
+receipt_43,Quantity,1,1,1,True,True,True,518,1280,10.36
+receipt_43,Unit Price,4.5,45,45,True,True,True,518,1280,10.36
+receipt_43,Unit Price,2.5,182.5,1825,True,True,False,518,1280,10.36
+receipt_43,Unit Price,3.5,35,35,True,True,True,518,1280,10.36
+receipt_43,Unit Price,2.5,2.5,25,True,True,True,518,1280,10.36
+receipt_43,Unit Price,4,4,4,True,True,True,518,1280,10.36
+receipt_43,Total Amount,3.6,"3,",3,True,True,False,518,1280,10.36
+receipt_43,Total Amount,2.5,25,25,True,True,True,518,1280,10.36
+receipt_43,Total Amount,2.8,28,28,True,True,True,518,1280,10.36
+receipt_43,Total Amount,2.5,25,25,True,True,True,518,1280,10.36
+receipt_43,Total Amount,3.2,3.2,32,True,True,True,518,1280,10.36
+receipt_44,Quantity,1,1,1,True,True,True,455,1280,9.1
+receipt_44,Quantity,1,1,1,True,True,True,455,1280,9.1
+receipt_44,Quantity,2,2,2,True,True,True,455,1280,9.1
+receipt_44,Unit Price,$2.43,$2.43,243,True,True,True,455,1280,9.1
+receipt_44,Unit Price,$2.43,$243,243,True,True,True,455,1280,9.1
+receipt_44,Unit Price,$2.43,$2.43,243,True,True,True,455,1280,9.1
+receipt_44,Total Amount,$2.43,$2.43,243,True,True,True,455,1280,9.1
+receipt_44,Total Amount,$2.43,$2.43,243,True,True,True,455,1280,9.1
+receipt_44,Total Amount,$4.86,$4.86,486,True,True,True,455,1280,9.1
+receipt_45,Quantity,1,|,,True,False,False,481,1280,9.62
+receipt_45,Unit Price,$2.80,Price $280,280,True,True,True,481,1280,9.62
+receipt_45,Unit Price,$0.20,$120,120,True,True,False,481,1280,9.62
+receipt_45,Total Amount,$3.00,Tota 3300,3300,True,True,False,481,1280,9.62
+receipt_46,Quantity,1 PCS,,,False,False,False,447,1280,8.94
+receipt_46,Quantity,1 PCS,PCS. 1,1,True,True,True,447,1280,8.94
+receipt_46,Unit Price,$11.95,,,False,False,False,447,1280,8.94
+receipt_46,Unit Price,$9.95,$9.95,995,True,True,True,447,1280,8.94
+receipt_46,Total Amount,$11.95,,,False,False,False,447,1280,8.94
+receipt_46,Total Amount,$9.95,$9.9¢,99,True,True,False,447,1280,8.94
+receipt_47,Quantity,2.00,itil,,True,False,False,1920,2560,38.4
+receipt_47,Unit Price,15.99,g 15.99,1599,True,True,True,1920,2560,38.4
+receipt_47,Total Amount,$25.58,,,False,False,False,1920,2560,38.4
+receipt_48,Quantity,1,1,1,True,True,True,459,1280,9.18
+receipt_48,Quantity,1,1,1,True,True,True,459,1280,9.18
+receipt_48,Unit Price,1.70,1.70,170,True,True,True,459,1280,9.18
+receipt_48,Unit Price,0.50,0.50,050,True,True,True,459,1280,9.18
+receipt_48,Total Amount,1.70,1.70,170,True,True,True,459,1280,9.18
+receipt_48,Total Amount,0.50,0.50,050,True,True,True,459,1280,9.18
+receipt_49,Unit Price,$2.43,,,False,False,False,426,1280,8.52
+receipt_49,Unit Price,$2.43,,,False,False,False,426,1280,8.52
+receipt_49,Unit Price,$2.43,,,False,False,False,426,1280,8.52
+receipt_49,Quantity,1,1,1,True,True,True,426,1280,8.52
+receipt_49,Quantity,1,1,1,True,True,True,426,1280,8.52
+receipt_49,Quantity,1,1,1,True,True,True,426,1280,8.52
+receipt_49,Total Amount,$2.43,$243,243,True,True,True,426,1280,8.52
+receipt_49,Total Amount,$2.43,$243,243,True,True,True,426,1280,8.52
+receipt_49,Total Amount,$2.43,$243,243,True,True,True,426,1280,8.52
+receipt_50,Quantity,2,2,2,True,True,True,508,1280,10.16
+receipt_50,Quantity,1,1,1,True,True,True,508,1280,10.16
+receipt_50,Unit Price,$2.43,$2.43,243,True,True,True,508,1280,10.16
+receipt_50,Unit Price,$2.43,$2.43,243,True,True,True,508,1280,10.16
+receipt_50,Total Amount,$4.86,$4.86,486,True,True,True,508,1280,10.16
+receipt_50,Total Amount,$2.43,,,False,False,False,508,1280,10.16
+receipt_51,Unit Price,"1,700","11,700",11700,True,True,False,720,1280,14.4
+receipt_51,Unit Price,"3,000","13,000",13000,True,True,False,720,1280,14.4
+receipt_51,Unit Price,"2,500","12,500",12500,True,True,False,720,1280,14.4
+receipt_51,Unit Price,"5,000","16,000",16000,True,True,False,720,1280,14.4
+receipt_51,Quantity,3,3,3,True,True,True,720,1280,14.4
+receipt_51,Quantity,1,1,1,True,True,True,720,1280,14.4
+receipt_51,Quantity,2,2,2,True,True,True,720,1280,14.4
+receipt_51,Quantity,1,1,1,True,True,True,720,1280,14.4
+receipt_51,Total Amount,"5,100","16,100",16100,True,True,False,720,1280,14.4
+receipt_51,Total Amount,"3,000","13,000",13000,True,True,False,720,1280,14.4
+receipt_51,Total Amount,"5,000","16,000",16000,True,True,False,720,1280,14.4
+receipt_51,Total Amount,"5,000","រុខ,០០០",000,True,True,False,720,1280,14.4
+receipt_52,Unit Price,$2.43,,,False,False,False,395,1280,7.9
+receipt_52,Unit Price,$2.43,,,False,False,False,395,1280,7.9
+receipt_52,Unit Price,$2.43,,,False,False,False,395,1280,7.9
+receipt_52,Unit Price,$2.43,,,False,False,False,395,1280,7.9
+receipt_52,Unit Price,$2.43,,,False,False,False,395,1280,7.9
+receipt_52,Unit Price,$2.43,,,False,False,False,395,1280,7.9
+receipt_52,Quantity,1,,,False,False,False,395,1280,7.9
+receipt_52,Quantity,1,,,False,False,False,395,1280,7.9
+receipt_52,Quantity,1,,,False,False,False,395,1280,7.9
+receipt_52,Quantity,1,,,False,False,False,395,1280,7.9
+receipt_52,Quantity,1,,,False,False,False,395,1280,7.9
+receipt_52,Quantity,1,,,False,False,False,395,1280,7.9
+receipt_52,Total Amount,$2.43,,,False,False,False,395,1280,7.9
+receipt_52,Total Amount,$2.43,$243,243,True,True,True,395,1280,7.9
+receipt_52,Total Amount,$2.43,$2.43,243,True,True,True,395,1280,7.9
+receipt_52,Total Amount,$2.43,$2.43,243,True,True,True,395,1280,7.9
+receipt_52,Total Amount,$2.43,$2.43,243,True,True,True,395,1280,7.9
+receipt_52,Total Amount,$2.43,$2.43,243,True,True,True,395,1280,7.9
+receipt_53,Total Amount,14.99,,,False,False,False,462,1280,9.24
+receipt_54,Quantity,1,,,False,False,False,400,1280,8.0
+receipt_54,Quantity,1,,,False,False,False,400,1280,8.0
+receipt_54,Quantity,1,,,False,False,False,400,1280,8.0
+receipt_54,Quantity,1,!,,True,False,False,400,1280,8.0
+receipt_54,Quantity,1,1,1,True,True,True,400,1280,8.0
+receipt_54,Quantity,1,1,1,True,True,True,400,1280,8.0
+receipt_54,Unit Price,0.10,,,False,False,False,400,1280,8.0
+receipt_54,Unit Price,1.30,,,False,False,False,400,1280,8.0
+receipt_54,Unit Price,1.40,,,False,False,False,400,1280,8.0
+receipt_54,Unit Price,1.90,1.90,190,True,True,True,400,1280,8.0
+receipt_54,Unit Price,1.50,1.50,150,True,True,True,400,1280,8.0
+receipt_54,Unit Price,2.10,2.10,210,True,True,True,400,1280,8.0
+receipt_54,Total Amount,0.10,,,False,False,False,400,1280,8.0
+receipt_54,Total Amount,1.30,,,False,False,False,400,1280,8.0
+receipt_54,Total Amount,1.40,,,False,False,False,400,1280,8.0
+receipt_54,Total Amount,1.90,1.90,190,True,True,True,400,1280,8.0
+receipt_54,Total Amount,1.50,1.50,150,True,True,True,400,1280,8.0
+receipt_54,Total Amount,2.10,2.10,210,True,True,True,400,1280,8.0
+receipt_55,Quantity,1 បន្ទះ,Quanity 1បន្ទះ 1ដប,1 1,True,True,True,1920,2560,38.4
+receipt_55,Quantity,1 ដប,1បន្ទះ 1ដប,1 1,True,True,True,1920,2560,38.4
+receipt_55,Unit Price,4500.00,Unt Poe 4500.00§,450000,True,True,True,1920,2560,38.4
+receipt_55,Unit Price,10000.00,§ 10000.00,1000000,True,True,True,1920,2560,38.4
+receipt_55,Total Amount,4500.00,4500.00,450000,True,True,True,1920,2560,38.4
+receipt_55,Total Amount,10000.00,10000.00 ៖,1000000,True,True,True,1920,2560,38.4
+receipt_56,Quantity,1,,,False,False,False,644,1280,12.88
+receipt_56,Quantity,1,,,False,False,False,644,1280,12.88
+receipt_56,Unit Price,$13.99,,,False,False,False,644,1280,12.88
+receipt_56,Unit Price,$7.10,,,False,False,False,644,1280,12.88
+receipt_56,Total Amount,$13.99,$1399 .,1399,True,True,True,644,1280,12.88
+receipt_56,Total Amount,$4.97,,,False,False,False,644,1280,12.88
+receipt_57,Quantity,1 ដុំ,,,False,False,False,1920,2560,38.4
+receipt_57,Quantity,1 ដប,1ដប,1,True,True,True,1920,2560,38.4
+receipt_57,Quantity,2 កញ្ចប់,2 កញ្ចប់ ដរ |,2,True,True,True,1920,2560,38.4
+receipt_57,Quantity,1 ដប,2 កញ្ចប់ ដរ |,2,True,True,False,1920,2560,38.4
+receipt_57,Quantity,1 ប្រអប់,1ប្រអប់,1,True,True,True,1920,2560,38.4
+receipt_57,Unit Price,9000.00,Cid Brn 9000.00 ¢,900000,True,True,True,1920,2560,38.4
+receipt_57,Unit Price,10000.00,10000.00 §,1000000,True,True,True,1920,2560,38.4
+receipt_57,Unit Price,3500.00,3500.00 ៖ 2500០០.០០,350000 25000000,True,True,True,1920,2560,38.4
+receipt_57,Unit Price,25000.00,៖ 2500០០.០០ រ,25000000,True,True,False,1920,2560,38.4
+receipt_57,Unit Price,14000.00,14000.00 F,1400000,True,True,True,1920,2560,38.4
+receipt_57,Total Amount,9000.00,3 9000.00 §,3 900000,True,True,True,1920,2560,38.4
+receipt_57,Total Amount,10000.00,10000.00 § រ,1000000,True,True,True,1920,2560,38.4
+receipt_57,Total Amount,7000.00,7000.00 រ,700000,True,True,True,1920,2560,38.4
+receipt_57,Total Amount,25000.00,7000.00 ៖ រ 25000.00 រ §,700000 2500000,True,True,True,1920,2560,38.4
+receipt_57,Total Amount,4000.00,§ 14000.00,1400000,True,True,False,1920,2560,38.4
+receipt_58,Quantity,1,1,1,True,True,True,691,1280,13.82
+receipt_58,Quantity,1,1,1,True,True,True,691,1280,13.82
+receipt_58,Unit Price,$13.00,Price $13.00,1300,True,True,True,691,1280,13.82
+receipt_58,Unit Price,$10.00,$10.00,1000,True,True,True,691,1280,13.82
+receipt_58,Total Amount,13.00,13.00,1300,True,True,True,691,1280,13.82
+receipt_58,Total Amount,10.00,10.00,1000,True,True,True,691,1280,13.82
+receipt_59,Quantity,1,Qty Wy Description. 1,1,True,True,True,1920,2560,38.4
+receipt_59,Quantity,1,1. -------------------------------”-”””,1,True,True,True,1920,2560,38.4
+receipt_59,Unit Price,6,Price Price 6,6,True,True,True,1920,2560,38.4
+receipt_59,Unit Price,5,5,5,True,True,True,1920,2560,38.4
+receipt_59,Total Amount,6,om 6,6,True,True,True,1920,2560,38.4
+receipt_59,Total Amount,5,6 5,6 5,True,True,True,1920,2560,38.4
+receipt_60,Unit Price,"10,400","110,400",110400,True,True,False,818,1280,16.36
+receipt_60,Unit Price,"2,500","12,500",12500,True,True,False,818,1280,16.36
+receipt_60,Quantity,2,2,2,True,True,True,818,1280,16.36
+receipt_60,Quantity,1,1,1,True,True,True,818,1280,16.36
+receipt_60,Total Amount,"20,800","120,600",120600,True,True,False,818,1280,16.36
+receipt_60,Total Amount,"2,500","12,500",12500,True,True,False,818,1280,16.36
+receipt_61,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_61,Quantity,2,ស,,True,False,False,960,1280,19.2
+receipt_61,Quantity,1,1,1,True,True,True,960,1280,19.2
+receipt_61,Unit Price,0.95,,,False,False,False,960,1280,19.2
+receipt_61,Unit Price,0.5,១,1,True,True,False,960,1280,19.2
+receipt_61,Unit Price,4.49,១ 449,1 449,True,True,True,960,1280,19.2
+receipt_61,Total Amount,0.95,,,False,False,False,960,1280,19.2
+receipt_61,Total Amount,1,=,,True,False,False,960,1280,19.2
+receipt_61,Total Amount,4.49,49 4,49 4,True,True,False,960,1280,19.2
+receipt_63,Quantity,1,1 រៈ,1,True,True,True,960,1280,19.2
+receipt_63,Quantity,1,1 រៈ,1,True,True,True,960,1280,19.2
+receipt_63,Quantity,1,រៈ 1,1,True,True,True,960,1280,19.2
+receipt_63,Quantity,1,14403 1 1,14403 1 1,True,True,True,960,1280,19.2
+receipt_63,Quantity,1,1 1,1 1,True,True,True,960,1280,19.2
+receipt_63,Unit Price,1.10,L110,110,True,True,True,960,1280,19.2
+receipt_63,Unit Price,1.10,L110 110,110 110,True,True,True,960,1280,19.2
+receipt_63,Unit Price,1.10,14403,14403,True,True,False,960,1280,19.2
+receipt_63,Unit Price,1.10,14403 120 110,14403 120 110,True,True,True,960,1280,19.2
+receipt_63,Unit Price,1.10,110,110,True,True,True,960,1280,19.2
+receipt_63,Total Amount,1.100,1.100 1.100,1100 1100,True,True,True,960,1280,19.2
+receipt_63,Total Amount,1.100,1.100 1.100 1.100,1100 1100 1100,True,True,True,960,1280,19.2
+receipt_63,Total Amount,1.100,1.100 1.100 1.100,1100 1100 1100,True,True,True,960,1280,19.2
+receipt_63,Total Amount,1.100,1.100,1100,True,True,True,960,1280,19.2
+receipt_63,Total Amount,1.100,1.100 1.100,1100 1100,True,True,True,960,1280,19.2
+receipt_64,Quantity,1.000,1.000 x,1000,True,True,True,960,1280,19.2
+receipt_64,Quantity,1,1 x,1,True,True,True,960,1280,19.2
+receipt_64,Total Amount,"28,000",,,False,False,False,960,1280,19.2
+receipt_64,Total Amount,"24,000","24,000 KHR",24000,True,True,True,960,1280,19.2
+receipt_65,Quantity,1,QTY 1 A,1,True,True,True,845,1280,16.9
+receipt_65,Unit Price,2.200,2.200,2200,True,True,True,845,1280,16.9
+receipt_65,Total Amount,2.20,Amount 2.20 Le,220,True,True,True,845,1280,16.9
+receipt_66,Quantity,1,Qiy 1,1,True,True,True,960,1280,19.2
+receipt_66,Quantity,1,1,1,True,True,True,960,1280,19.2
+receipt_66,Quantity,1,/,,True,False,False,960,1280,19.2
+receipt_66,Quantity,1,10.25,1025,True,True,False,960,1280,19.2
+receipt_66,Quantity,1,1,1,True,True,True,960,1280,19.2
+receipt_66,Unit Price,0.38,Price 038,038,True,True,True,960,1280,19.2
+receipt_66,Unit Price,0.4,04 |,04,True,True,True,960,1280,19.2
+receipt_66,Unit Price,0.25,0?,0,True,True,False,960,1280,19.2
+receipt_66,Unit Price,0.25,10.25,1025,True,True,False,960,1280,19.2
+receipt_66,Unit Price,2.48,28248,28248,True,True,False,960,1280,19.2
+receipt_66,Total Amount,0.38,Amount 0.38,038,True,True,True,960,1280,19.2
+receipt_66,Total Amount,0.4,04,04,True,True,True,960,1280,19.2
+receipt_66,Total Amount,0.25,0.25,025,True,True,True,960,1280,19.2
+receipt_66,Total Amount,0.25,0.25 025,025 025,True,True,True,960,1280,19.2
+receipt_66,Total Amount,2.48,2.48,248,True,True,True,960,1280,19.2
+receipt_67,Unit Price,$2.60,,,False,False,False,960,1280,19.2
+receipt_67,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_67,Total Amount,$2.60,,,False,False,False,960,1280,19.2
+receipt_69,Unit Price,$3.20,Price,,True,False,False,959,1280,19.18
+receipt_69,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_69,Total Amount,$3.20,,,False,False,False,959,1280,19.18
+receipt_70,Unit Price,$4.10,,,False,False,False,959,1280,19.18
+receipt_70,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_70,Total Amount,$4.10,,,False,False,False,959,1280,19.18
+receipt_71,Unit Price,$2.00,Price,,True,False,False,960,1280,19.2
+receipt_71,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_71,Total Amount,$2.00,,,False,False,False,960,1280,19.2
+receipt_72,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_72,Unit Price,$2.30,,,False,False,False,959,1280,19.18
+receipt_72,Total Amount,$2.30,,,False,False,False,959,1280,19.18
+receipt_73,Unit Price,$2.10,,,False,False,False,960,1280,19.2
+receipt_73,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_73,Total Amount,$2.10,,,False,False,False,960,1280,19.2
+receipt_75,Unit Price,$3.20,,,False,False,False,959,1280,19.18
+receipt_75,Unit Price,$0.20,,,False,False,False,959,1280,19.18
+receipt_75,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_75,Total Amount,$3.40,,,False,False,False,959,1280,19.18
+receipt_76,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_76,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_76,Unit Price,$2.60,,,False,False,False,959,1280,19.18
+receipt_76,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_76,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_76,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_76,Quantity,4,,,False,False,False,959,1280,19.18
+receipt_76,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_76,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_76,Total Amount,$13.60,,,False,False,False,959,1280,19.18
+receipt_76,Total Amount,$3.20,,,False,False,False,959,1280,19.18
+receipt_76,Total Amount,$3.40,,,False,False,False,959,1280,19.18
+receipt_77,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_77,Unit Price,$3.60,,,False,False,False,960,1280,19.2
+receipt_77,Total Amount,$3.60,,,False,False,False,960,1280,19.2
+receipt_78,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_78,Unit Price,$3.30,,,False,False,False,959,1280,19.18
+receipt_78,Total Amount,$3.30,,,False,False,False,959,1280,19.18
+receipt_79,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_79,Unit Price,$1.90,,,False,False,False,959,1280,19.18
+receipt_79,Total Amount,$1.90,,,False,False,False,959,1280,19.18
+receipt_80,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_80,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_80,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_80,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_80,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_80,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_80,Total Amount,$3.40,,,False,False,False,959,1280,19.18
+receipt_80,Total Amount,$3.40,,,False,False,False,959,1280,19.18
+receipt_81,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_81,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_81,Total Amount,$2.80,,,False,False,False,959,1280,19.18
+receipt_82,Unit Price,$2.00,,,False,False,False,959,1280,19.18
+receipt_82,Unit Price,$0.50,,,False,False,False,959,1280,19.18
+receipt_82,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_82,Total Amount,$2.50,,,False,False,False,959,1280,19.18
+receipt_83,Quantity,2,,,False,False,False,959,1280,19.18
+receipt_83,Unit Price,$4.20,,,False,False,False,959,1280,19.18
+receipt_83,Total Amount,$8.40,,,False,False,False,959,1280,19.18
+receipt_84,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_84,Unit Price,$2.30,,,False,False,False,960,1280,19.2
+receipt_84,Total Amount,$2.30,,,False,False,False,960,1280,19.2
+receipt_85,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_85,Unit Price,$3.30,,,False,False,False,960,1280,19.2
+receipt_85,Total Amount,$3.30,,,False,False,False,960,1280,19.2
+receipt_87,Quantity,1,,,False,False,False,960,1280,19.2
+receipt_87,Unit Price,$2.30,,,False,False,False,960,1280,19.2
+receipt_87,Total Amount,$2.30,,,False,False,False,960,1280,19.2
+receipt_88,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_88,Unit Price,$2.00,,,False,False,False,959,1280,19.18
+receipt_88,Total Amount,$2.00,,,False,False,False,959,1280,19.18
+receipt_89,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_89,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_89,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_89,Total Amount,$3.40,,,False,False,False,959,1280,19.18
+receipt_90,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_90,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_90,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_90,Total Amount,$3.40,,,False,False,False,959,1280,19.18
+receipt_91,Unit Price,$2.60,,,False,False,False,959,1280,19.18
+receipt_91,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_91,Total Amount,$2.60,,,False,False,False,959,1280,19.18
+receipt_92,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_92,Unit Price,$2.30,,,False,False,False,959,1280,19.18
+receipt_92,Total Amount,$2.30,,,False,False,False,959,1280,19.18
+receipt_93,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_93,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_93,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_93,Total Amount,$3.40,,,False,False,False,959,1280,19.18
+receipt_94,Unit Price,$2.80,,,False,False,False,959,1280,19.18
+receipt_94,Unit Price,$0.60,,,False,False,False,959,1280,19.18
+receipt_94,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_94,Total Amount,$3.40,,,False,False,False,959,1280,19.18
+receipt_96,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_96,Unit Price,$2.60,,,False,False,False,959,1280,19.18
+receipt_96,Total Amount,$2.60,,,False,False,False,959,1280,19.18
+receipt_97,Unit Price,$3.20,,,False,False,False,959,1280,19.18
+receipt_97,Quantity,1,,,False,False,False,959,1280,19.18
+receipt_97,Total Amount,$3.20,,,False,False,False,959,1280,19.18
+receipt_98,Unit Price,$2.80,,,False,False,False,959,1278,19.18
+receipt_98,Unit Price,$0.60,,,False,False,False,959,1278,19.18
+receipt_98,Unit Price,$2.80,,,False,False,False,959,1278,19.18
+receipt_98,Unit Price,$0.60,,,False,False,False,959,1278,19.18
+receipt_98,Quantity,1,,,False,False,False,959,1278,19.18
+receipt_98,Quantity,1,,,False,False,False,959,1278,19.18
+receipt_98,Total Amount,$3.40,,,False,False,False,959,1278,19.18
+receipt_98,Total Amount,$3.40,,,False,False,False,959,1278,19.18
+receipt_100,Quantity,1,,,False,False,False,628,1280,12.56
+receipt_100,Quantity,1,,,False,False,False,628,1280,12.56
+receipt_100,Unit Price,$1.25,,,False,False,False,628,1280,12.56
+receipt_100,Unit Price,$1.50,,,False,False,False,628,1280,12.56

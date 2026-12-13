@@ -1,0 +1,92 @@
+{
+  "model": "Anaksor",
+  "split": "test",
+  "ground_truth_source": "enriched_receipts_all_100.json",
+  "receipt_field_metrics": {
+    "merchant_name": {
+      "TP": 3,
+      "FP": 11,
+      "FN": 9,
+      "precision": 21.43,
+      "recall": 25.0,
+      "f1": 23.08
+    },
+    "date_time": {
+      "TP": 11,
+      "FP": 2,
+      "FN": 3,
+      "precision": 84.62,
+      "recall": 78.57,
+      "f1": 81.48
+    },
+    "subtotal": {
+      "TP": 10,
+      "FP": 2,
+      "FN": 4,
+      "precision": 83.33,
+      "recall": 71.43,
+      "f1": 76.92
+    },
+    "discount": {
+      "TP": 3,
+      "FP": 3,
+      "FN": 4,
+      "precision": 50.0,
+      "recall": 42.86,
+      "f1": 46.15
+    },
+    "tax": {
+      "TP": 0,
+      "FP": 2,
+      "FN": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "total_usd": {
+      "TP": 5,
+      "FP": 0,
+      "FN": 9,
+      "precision": 100.0,
+      "recall": 35.71,
+      "f1": 52.63
+    },
+    "total_khr": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 13,
+      "precision": 100.0,
+      "recall": 7.14,
+      "f1": 13.33
+    }
+  },
+  "item_candidate_metrics": [
+    {
+      "threshold": 0.75,
+      "TP": 17,
+      "FP": 77,
+      "FN": 11,
+      "precision": 18.09,
+      "recall": 60.71,
+      "f1": 27.87
+    },
+    {
+      "threshold": 0.85,
+      "TP": 12,
+      "FP": 82,
+      "FN": 16,
+      "precision": 12.77,
+      "recall": 42.86,
+      "f1": 19.67
+    },
+    {
+      "threshold": 0.9,
+      "TP": 11,
+      "FP": 83,
+      "FN": 17,
+      "precision": 11.7,
+      "recall": 39.29,
+      "f1": 18.03
+    }
+  ]
+}

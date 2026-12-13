@@ -1,0 +1,92 @@
+{
+  "model": "Tesseract_Baseline_Bilingual",
+  "split": "dev",
+  "ground_truth_source": "enriched_receipts_all_100.json",
+  "receipt_field_metrics": {
+    "merchant_name": {
+      "TP": 16,
+      "FP": 12,
+      "FN": 68,
+      "precision": 57.14,
+      "recall": 19.05,
+      "f1": 28.57
+    },
+    "date_time": {
+      "TP": 29,
+      "FP": 19,
+      "FN": 54,
+      "precision": 60.42,
+      "recall": 34.94,
+      "f1": 44.27
+    },
+    "subtotal": {
+      "TP": 4,
+      "FP": 2,
+      "FN": 66,
+      "precision": 66.67,
+      "recall": 5.71,
+      "f1": 10.53
+    },
+    "discount": {
+      "TP": 6,
+      "FP": 0,
+      "FN": 38,
+      "precision": 100.0,
+      "recall": 13.64,
+      "f1": 24.0
+    },
+    "tax": {
+      "TP": 0,
+      "FP": 3,
+      "FN": 11,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "total_usd": {
+      "TP": 5,
+      "FP": 4,
+      "FN": 80,
+      "precision": 55.56,
+      "recall": 5.88,
+      "f1": 10.64
+    },
+    "total_khr": {
+      "TP": 1,
+      "FP": 1,
+      "FN": 83,
+      "precision": 50.0,
+      "recall": 1.19,
+      "f1": 2.33
+    }
+  },
+  "item_candidate_metrics": [
+    {
+      "threshold": 0.75,
+      "TP": 22,
+      "FP": 79,
+      "FN": 180,
+      "precision": 21.78,
+      "recall": 10.89,
+      "f1": 14.52
+    },
+    {
+      "threshold": 0.85,
+      "TP": 11,
+      "FP": 90,
+      "FN": 191,
+      "precision": 10.89,
+      "recall": 5.45,
+      "f1": 7.26
+    },
+    {
+      "threshold": 0.9,
+      "TP": 7,
+      "FP": 94,
+      "FN": 195,
+      "precision": 6.93,
+      "recall": 3.47,
+      "f1": 4.62
+    }
+  ]
+}

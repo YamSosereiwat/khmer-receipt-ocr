@@ -1,0 +1,694 @@
+﻿receipt_id,reference_item_name,candidate_id,candidate_text,similarity,status
+receipt_1,Iced Thnol Coffee,candidate_3,: Chbar Ampov : 25/10/2026 15:32 PM : INV0103505 : Dinelr IN មុខទំនិញ តម្លៃ Iced Thnol Coffee L • No Sweet• Normal Ice Iced Matcha Latte M • Less Sweet• Green Milk Tea L Normal Ice,0.9091,matched
+receipt_1,Green Milk Tea WN,,,,missed_reference
+receipt_1,,candidate_1,"TUBE COFFEE ស៊ីអេសអូ កាហ្វេ លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440 #570AE0, St.1, Sangkat Chbar Ampov2, Khan Meanchey, Phnom Penh.",,unmatched_candidate
+receipt_1,,candidate_2,សាខា / Store,,unmatched_candidate
+receipt_1,,candidate_4,លេខរង់ចាំ/TICKET How was your experience today?,,unmatched_candidate
+receipt_1,,candidate_5,Wifi: TubecoffeeCAP,,unmatched_candidate
+receipt_2,"សាប៊ូទឺកOraកុលាប3l Ora Kolab 
+3l",candidate_2,សាប៊ូទឹកOraកុលាប 31 ORA Kolab,0.8889,matched
+receipt_2,"ទឺកអប់ម្លិះដបតូច 8ml Ahsan
+Perfumes Altar Full 8ml",candidate_4,ទឹកអប់ម្លិះដបតូច 8ml Ahsan Perfumes Attar Full 8ml ថង់ 200R,0.8842,matched
+receipt_2,សាប៊ូដុសខ្លួនShokubutsu Clean Fresh Orange 900ml,,,,missed_reference
+receipt_2,"សាប៊ូកក់សក់ហេដអេនស៊ូលឌីពណ៌ឈុូក
+720ml head&shoulders anti-dandruff shampoo smooth&silky 720ml",,,,missed_reference
+receipt_2,"ទឹកដោះSo Natural Daily Milk 
+Full Cream ខៀវ 1L So Natural Daily Milk Full
+Cream 1L 1x12",,,,missed_reference
+receipt_2,ថង់ 200R,,,,missed_reference
+receipt_2,,candidate_1,វិក័យប័ត្រ,,unmatched_candidate
+receipt_2,,candidate_3,សាប៊ូដុសខ្លូនShokubulsu Clean Fersh Orange 900ml Shokubutsu Clean Fersh Orange 900ml សាប៊ូកក់សក់ហេដអេនស៊ូលឌីពណ៌ ឈូក 720ml head&shoulders anti-dandruff shampoo smooth&silky?720ml ទឹកដោះគោSo Natuiral Daily Milk Full Cream ខៀវ1L So Natural Daily Milk Full Cream 1L 1x12,,unmatched_candidate
+receipt_2,,candidate_5,Grand Tolal Riel R,,unmatched_candidate
+receipt_2,,candidate_6,ទំនិញទិពរបមិនកាចដវវិណានមេ Goods sold are not returnable,,unmatched_candidate
+receipt_4,Orange Jasmine TeaL,candidate_3,Orange Jasmine TeaL,1.0,matched
+receipt_4,,candidate_1,The,,unmatched_candidate
+receipt_4,,candidate_2,"សង្កាត់ផ្សារដេប៉ូទី ២ , khan toul kork , st",,unmatched_candidate
+receipt_4,,candidate_4,Received ($) Return ($) Return (៛),,unmatched_candidate
+receipt_4,,candidate_5,Thong Kim Heang and Chhun Tol...,,unmatched_candidate
+receipt_4,,candidate_6,Bank: 2.5 (Bank: ABA bank),,unmatched_candidate
+receipt_5,ដង្កៀប2500,candidate_7,ដង្កៀប,1.0,matched
+receipt_5,Keychain2000,candidate_6,Keychain2000,1.0,matched
+receipt_5,តុក្តតា 16cm,,,,missed_reference
+receipt_5,,candidate_1,Bestie Store,,unmatched_candidate
+receipt_5,,candidate_2,Khan Toul Kork. Phnom Penh,,unmatched_candidate
+receipt_5,,candidate_3,Customel,,unmatched_candidate
+receipt_5,,candidate_4,Invorce No,,unmatched_candidate
+receipt_5,,candidate_5,ភក្ខកតា16cm,,unmatched_candidate
+receipt_5,,candidate_8,B0783258,,unmatched_candidate
+receipt_5,,candidate_9,ប្រាក់ទទួល Received ($) : ប្រាក់ទទួលវ Recoived (6).,,unmatched_candidate
+receipt_5,,candidate_10,Accounl Hame Bestie STM by S.DINA រាល់ទំនិញដែលទិញហើយមិនអាចម្តរវិញបានឡើយ,,unmatched_candidate
+receipt_5,,candidate_11,"Bank 4.65 (Number 050b6-sbc711431574a6200(3634459! Mame 1088520261001183406, Bank ABA bank)",,unmatched_candidate
+receipt_6,ទឹកដោះគោNatural1734,,,,missed_reference
+receipt_6,នំប័ុងសាំងវិចគៀបប៊័រ(ក្រែម),,,,missed_reference
+receipt_6,សំឡីអនាម័យសូត្រនារី155mm0018,,,,missed_reference
+receipt_6,,candidate_1,M P មានពេជ្រ ម៉ាត MP MEANPECH MART លេខអត្តសញ្ញាណកម្ម អគបៈ E108-25000000156 St.No21 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង,,unmatched_candidate
+receipt_6,,candidate_2,រាយមុខទំនិញ N Desctipton ដោះគោSo កម្លរាយ Quantit Unit Prie,,unmatched_candidate
+receipt_6,,candidate_3,ដប,,unmatched_candidate
+receipt_6,,candidate_4,otal Prices,,unmatched_candidate
+receipt_6,,candidate_5,"Natural1734 នំប៉័ងសាំងវិចគៀបប៊័រ( 1 ប្រអប់ ក្រែម) សំឡីអនាម័យសូត្រនារំ 1 កញ្ចប់ 155mm សរប បពចះតម្លៃ 19,500.00 ៛",,unmatched_candidate
+receipt_6,,candidate_6,បរាក់ទទួល 0.00 $,,unmatched_candidate
+receipt_6,,candidate_7,ប្រាក់អាប់ 0.00 $ ប្រាក់អាប់,,unmatched_candidate
+receipt_6,,candidate_8,សូបផ្ទៀងផ្ទាត់ឥវ៉ាន់ឲ្យបានគ្រប់ចំនួន បើខ្វះខាតក្រោយចាកចេល យើងខ្ញុំមិនទទួលខុសត្រូវឡើយ។ ទនិញទិញហើយមិនអាចដូរយកលុយវិញ ភវវទេ ។,,unmatched_candidate
+receipt_7,ផ្ទេរទឹកអប់,candidate_3,ផ្ទេរទឹកអប់,1.0,matched
+receipt_7,ដែកចាប់រោមភ្នែក1800,candidate_4,កាបូបស្តាយ345 ដែកចាប់រោមភ្នែក1800 +1 រោមភ្នែក3900,0.8444,matched
+receipt_7,កាបូបស្ពាយ345,,,,missed_reference
+receipt_7,រោមភ្នែក3900,,,,missed_reference
+receipt_7,,candidate_1,Bestie Store,,unmatched_candidate
+receipt_7,,candidate_2,"Khan Toul Kork, Phnom Ponh",,unmatched_candidate
+receipt_7,,candidate_5,ប្រាក់ទទួល Received ($) : ប្រាក់ទទួល Received (រ) :,,unmatched_candidate
+receipt_7,,candidate_6,Account Name: Bestie STM by S.DINA រាល់ទំនិញដែលទិញហើយមិនអាចប្តូរវិញបានឡើយ,,unmatched_candidate
+receipt_7,,candidate_7,Bank: 5.11 (Number: 9b37900c7697a2c9f03f41b7c8b5d Name: 1088520261007114468. Bank. ABA bank),,unmatched_candidate
+receipt_8,ម៉ាស៊ីនក្រឡុក,candidate_4,ម៉ាស៊ីនក្រឡូក អំតិថិជនលក់រាយ,0.9231,matched
+receipt_8,រូបតាំងL,candidate_3,រូមតាំង L,0.875,matched
+receipt_8,,candidate_1,"Bestie Store Agdress: #653BCE0 Sangkal Tuek Liak Khan Toul Kork, Phnom Penh",,unmatched_candidate
+receipt_8,,candidate_2,Custome,,unmatched_candidate
+receipt_8,,candidate_5,B0643266,,unmatched_candidate
+receipt_8,,candidate_6,Grand Tctal 0): ក្រក់ទទួល Received ($) ប្រាក់ទទួល Received (),,unmatched_candidate
+receipt_8,,candidate_7,Account Name : Eestie STM by S.DINA រាល់ទំនិញដែលាិំញហើយមិនអាចបួរវិញបានឡើយ,,unmatched_candidate
+receipt_9,ក្លៀកMissតូច0688,,,,missed_reference
+receipt_9,,candidate_1,M P មានពេជ្រ ម៉ាត MP MEANPECH MART លេខអត្តសញ្ញាណកម្ម អតបៈ E108-25000000156 St.No21 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង,,unmatched_candidate
+receipt_9,,candidate_2,រាយមុខទំនិញ ក្លៀកMissតូ ច0688 1 ប្រអប់ កម្លែសរប Coal Prics,,unmatched_candidate
+receipt_9,,candidate_3,សរប បពាះតមលៃ,,unmatched_candidate
+receipt_9,,candidate_4,ប្រាក់ទទល 0.00 $,,unmatched_candidate
+receipt_9,,candidate_5,បាក់អាប់ 0.00 $ របាក់អាប់,,unmatched_candidate
+receipt_9,,candidate_6,សូមផ្ទៀងថ្ទាត់តវ៉ាន់ឲ្យបានគ្រប់ចំនួន បើខ្វះខាតក្រោយចាស់ច៣ យើងខ្ញុំមិនទទួលខុសត្រូវឡើយ។ ទ័ពាញទិញហើយមិនអាចដូរយកលុយវិញបានទេ ។,,unmatched_candidate
+receipt_10,SMF-Square Muffin Pandan,candidate_7,8847105461211 x1 SMF-Square Muffin Pandan Unit,0.913,matched
+receipt_10,Cashew Nut With Skin,candidate_8,8849282469523 x1 Cashew Nuts With Skin (S) Unit,0.85,matched
+receipt_10,Lotus Seed (S),candidate_9,8845456249564 x1 Lotus Seed (S) Unit,0.8333,matched
+receipt_10,Ice Latte/កាហ្វេឡាតេទឹកក,,,,missed_reference
+receipt_10,Hot Latte/កាហ្វេឡាតេក្តៅ,,,,missed_reference
+receipt_10,NIE  COCONUT & CHOCOLATE 300g,,,,missed_reference
+receipt_10,,candidate_1,"boniour Near Techo International Airport, Xi Jinping Blvd , Kandal Province, Cambodia សាខា / Store",,unmatched_candidate
+receipt_10,,candidate_2,ស្តង់ / Outlet,,unmatched_candidate
+receipt_10,,candidate_3,ប្រភេទ / Type មុខទំនិញ,,unmatched_candidate
+receipt_10,,candidate_4,Bonjour Cafe & Mart Airport) RE007451 10/17/2026 9:27:06 AN Outlet01 ABA POS Termina Dine In,,unmatched_candidate
+receipt_10,,candidate_5,Iced Latte / Lag x1 កាហ្វេឡាតេទឹកកក / Lag Cup ស្ករ,,unmatched_candidate
+receipt_10,,candidate_6,Hot Latte / Lag x1 កាហ្វេឡាតេក្តៅ / Lag Cup - ស្ករ,,unmatched_candidate
+receipt_10,,candidate_10,8846600196703 x1 NIE COCONUT & Unit CHOCOLATE 300g,,unmatched_candidate
+receipt_10,,candidate_11,"៛65,000",,unmatched_candidate
+receipt_10,,candidate_12,ប្រាក់ទទួល / Received (USD) សូមអញ្ជើញបកម្តងទៀត!,,unmatched_candidate
+receipt_10,,candidate_13,share feedback Glad to serve you Pawered by kstore BizAdvisar,,unmatched_candidate
+receipt_12,"Ice Thnol Coffee
+L.No Sweet.
+Normal Ice",,,,missed_reference
+receipt_12,"Ice Matcha Latte
+M.Less Sweet.
+Normal Ice",,,,missed_reference
+receipt_12,"Green Milk Tea
+L.Normal Ice",,,,missed_reference
+receipt_12,,candidate_1,"TUBE COFFEE ស៊ីអេសអូ កាហ្វេ លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440 #570AE0, St.1, Sangkat Chbar Ampov2, Khan Meanchey, Phnom Penh.",,unmatched_candidate
+receipt_12,,candidate_2,សាខា / Store,,unmatched_candidate
+receipt_12,,candidate_3,: Chbar Ampov : 25/10/2026 15:32 PM : INV0103505 : Dinelr IN មុខទំនិញ តម្លៃ Iced Thnol Coffee L • No Sweet• Normal Ice Iced Matcha Latte M • Less Sweet• Green Milk Tea L Normal Ice,,unmatched_candidate
+receipt_12,,candidate_4,លេខរង់ចាំ/TICKET How was your experience today?,,unmatched_candidate
+receipt_12,,candidate_5,Wifi: TubecoffeeCAP,,unmatched_candidate
+receipt_13,នំប័ុងសាច់,candidate_4,នំប៉័ងសាច់,0.9,matched
+receipt_13,,candidate_1,PSC Yuur Foud & Drink Station,,unmatched_candidate
+receipt_13,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_13,,candidate_3,លក់,,unmatched_candidate
+receipt_13,,candidate_5,Remain :,,unmatched_candidate
+receipt_14,+មីកញ្ចប់,candidate_5,មីកញ្ចប់,1.0,matched
+receipt_14,ខគោ,candidate_4,បរិយាយ ខគោ,1.0,matched
+receipt_14,,candidate_1,PSC Your Foud & Dtink Station,,unmatched_candidate
+receipt_14,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_14,,candidate_3,លក់,,unmatched_candidate
+receipt_14,,candidate_6,"Bank: 4 (Number: 2582c193e5d583685d55cb13e4bff036 Name: 1065520261024124908, Bank: ABA bank) Remain :",,unmatched_candidate
+receipt_15,បាយមាន់ហៃណាំ,candidate_4,កាហ្វេឡាតេ ផ្អែម បាយមាន់ចៀន បាយមាន់ហៃណាំ អ្នក លក់,1.0,matched
+receipt_15,"កាហ្វេឡាតេក្តៅ ផ្អែម 
++25%",candidate_3,បរិយាយ កាហ្វេឡាតេក្តៅ ផ្អែម,0.8261,matched
+receipt_15,"កាហ្វេឡាតេ 
++ផ្អែម50%",,,,missed_reference
+receipt_15,បាយមាន់ចៀន,,,,missed_reference
+receipt_15,,candidate_1,PSC Yuur Foud & Drink Statioon,,unmatched_candidate
+receipt_15,,candidate_2,District. Phnom Penh,,unmatched_candidate
+receipt_15,,candidate_5,O O,,unmatched_candidate
+receipt_15,,candidate_6,Remain : Bank: 15.8 (Bank: ABA bank),,unmatched_candidate
+receipt_16,+គុយទាវប្រហិតសាច់គោលាយសាច់គោ ហើយមួយធម្មតាមួយទៀតអត់យកជីនិងសណ្តែកបណ្តុះ,candidate_5,+ គុយទាវប្រហិតសាច់គោ លាយសាច់គោ ហើយមួយ ធម្មតាមួយទៀតអត់យកជី និងសណ្តែកបណ្តុះ,1.0,matched
+receipt_16,គុយទាវ,candidate_4,គុយទាវ,1.0,matched
+receipt_16,,candidate_1,PSC Your Foud & Drink Station,,unmatched_candidate
+receipt_16,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_16,,candidate_3,លក់,,unmatched_candidate
+receipt_16,,candidate_6,"Bank: 6.4 (Number: a7f63a476b6c1ea242c7a5ec72fc6042 Name: 1065520261026094527, Bank: ABA bank) Remain :",,unmatched_candidate
+receipt_17,បបរសត្រីងៀតពងទាប្រៃ,candidate_4,បបរសត្រីងៀតពងទាប្រៃ,1.0,matched
+receipt_17,,candidate_1,PSC Yuur Foud & Drink Station,,unmatched_candidate
+receipt_17,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_17,,candidate_3,លក់,,unmatched_candidate
+receipt_17,,candidate_5,Remain :,,unmatched_candidate
+receipt_19,,candidate_1,PSC Yuur Foud & Drink Station,,unmatched_candidate
+receipt_19,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_19,,candidate_3,លក់,,unmatched_candidate
+receipt_19,,candidate_4,បរិយាយ បង្អែមចាហ៊ួយ,,unmatched_candidate
+receipt_19,,candidate_5,ឆាក្តៅមាន់ អត់យកហឺរ,,unmatched_candidate
+receipt_19,,candidate_6,សាច់មាន់,,unmatched_candidate
+receipt_19,,candidate_7,សម្លរប្រហើរទំពាំង,,unmatched_candidate
+receipt_19,,candidate_8,ត្រីកែ,,unmatched_candidate
+receipt_19,,candidate_9,បាយសមួយឆ្នាំង,,unmatched_candidate
+receipt_19,,candidate_10,Remain : Bank: 10.5 (Bank: ABA bank),,unmatched_candidate
+receipt_20,នំបញ្ចុកក្តាម ដាក់បន្លែចូល,candidate_5,នំបញ្ចុកក្តាម ដាក់បន្លែ ចូល,1.0,matched
+receipt_20,បាយឆា,candidate_4,បាយឆា + បាយឆាសាច់គោឆ្នាំងដី ឌុបសាច់ ទឹក ស៊ុបយកគឿងក្នុង បាយសាច់ជ្រូកចៀន យកសាច់ជាប់ខ្លាញ់ បាយ តិច,1.0,matched
+receipt_20,បាយឆ្អឹងជំនីជ្រូក,candidate_7,បាយឆ្អឺងជំនីជ្រូក,0.9412,matched
+receipt_20,"កាហ្វេ ភី អែល ស៊ី 608 
++ផ្អែម 75%",candidate_6,កាហ្វេ ភី អែស ស៊ី ផ្អែម,0.8372,matched
+receipt_20,+បាយឆាសាច់គោឆ្នាំងដី,,,,missed_reference
+receipt_20,ឌុបសាច់ ទឹកស៊ុបយកគ្រឿងក្នុង,,,,missed_reference
+receipt_20,បាយសាច់ជ្រូកចៀន យកសាច់ជាប់ខ្លាញ់ បាយតិច,,,,missed_reference
+receipt_20,,candidate_1,PSC Yuur Foud & Drink Station,,unmatched_candidate
+receipt_20,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_20,,candidate_3,លក់,,unmatched_candidate
+receipt_20,,candidate_8,"Bank: 12.1 (Number: 26699f52ec6bbe01770ffaf5a2d3ae4e, Name: 1065520261026101605, Bank: ABA bank) Remain :",,unmatched_candidate
+receipt_21,នំប័ុងផាកឡូវ,candidate_5,នំប៉័ងផាកឡូវ,0.9167,matched
+receipt_21,,candidate_1,PSC Yaur Foud & Dtink Station,,unmatched_candidate
+receipt_21,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_21,,candidate_3,លេខរៀង #18,,unmatched_candidate
+receipt_21,,candidate_4,អ្នក លក់,,unmatched_candidate
+receipt_21,,candidate_6,Remain : Bank: 1.75 (Bank: ABA bank),,unmatched_candidate
+receipt_23,"Ice.Golden Bubble
+Aloe Vera",candidate_4,Milk Tea M 70% •Normal Ice • Golden Bubble Aloe Vera,0.7895,matched
+receipt_23,"Milk Tea 
+M.70%.Normal",,,,missed_reference
+receipt_23,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ិ អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_23,,candidate_2,សាខា / Store : TOUL KORK,,unmatched_candidate
+receipt_23,,candidate_3,WALK-IN Jen មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_23,,candidate_5,(Phillip),,unmatched_candidate
+receipt_23,,candidate_6,លេខរង់ចាំ/TICKET,,unmatched_candidate
+receipt_23,,candidate_7,Delivering joy & Happiness with every cup of KOI The,,unmatched_candidate
+receipt_24,,candidate_1,PSC Yuur Fond & Drink Station,,unmatched_candidate
+receipt_24,,candidate_2,"District, Phnom Penh",,unmatched_candidate
+receipt_24,,candidate_3,បរិយាយ បាយឆា ( mak yey បាយឆាសាច់គោឆ្នាំងដី,,unmatched_candidate
+receipt_24,,candidate_4,ឌុបសាច់ ទឹកស៊ុបយកគឿង ក្នុង Any បាយសាច់ជ្រូកចៀន យក សាច់ជាប់ខ្លាញ់ បាយតិចAny នំបញ្ចុកក្តាម ដាក់បន្លែចូលen កាហ្វេ ភី អែស ស៊ី ផ្អែម 75% Bvag Sumbo O,,unmatched_candidate
+receipt_24,,candidate_5,បាយឆ្អឺងជំនីជ្រូក Pung Sutg បញ្ចុះតម្ល (0%) ($),,unmatched_candidate
+receipt_24,,candidate_6,Remain :,,unmatched_candidate
+receipt_25,Elegant,candidate_4,Elegant ថែម Delivery (VET) 14-Oct 6+1 25-Oct Asiata Cafe Your Everyday Shine លេខ ៖ កណ្តាល-លើកដែក,1.0,matched
+receipt_25,,candidate_1,អាស័ដ្ឋាន៖ លេខទូរស័ព្ទ៖ No. NH,,unmatched_candidate
+receipt_25,,candidate_2,10-Sep 19-Sep 24-Sep 4+1 30-Sep 7-Oct 6+1 7-Oct,,unmatched_candidate
+receipt_25,,candidate_3,លើកដែក ខេត្តកណ្តាល,,unmatched_candidate
+receipt_25,,candidate_5,Kilogram,,unmatched_candidate
+receipt_25,,candidate_6,(Kg) $ O $,,unmatched_candidate
+receipt_25,,candidate_7,Delivery Buyer,,unmatched_candidate
+receipt_26,Honey Lemon,candidate_3,Honey lemon B0025466,1.0,matched
+receipt_26,,candidate_1,Tha,,unmatched_candidate
+receipt_26,,candidate_2,"សង្កាត់ផ្សារដេប៉ូទី ២ , khan toul kork , st",,unmatched_candidate
+receipt_26,,candidate_4,Take Away,,unmatched_candidate
+receipt_26,,candidate_5,Received ($) Return ($) Return (f),,unmatched_candidate
+receipt_26,,candidate_6,Thong Kim Heang and Chhun Tol...,,unmatched_candidate
+receipt_26,,candidate_7,Bank: 2.5 (Bank: ABA bank),,unmatched_candidate
+receipt_27,KHM03 Black (S),,,,missed_reference
+receipt_27,,candidate_1,larh Brekyp Ahsora World 587 Oknha Kleang Moeung St.(70). Phinom Penh,,unmatched_candidate
+receipt_27,,candidate_2,Customei,,unmatched_candidate
+receipt_27,,candidate_3,KHM03,,unmatched_candidate
+receipt_27,,candidate_4,Black (S),,unmatched_candidate
+receipt_27,,candidate_5,Paid by: Cash,,unmatched_candidate
+receipt_29,"Milk Tea
+S.70%.Normal",,,,missed_reference
+receipt_29,"Ice.Golden Bubble
+Aloe Vera
+Birthday",,,,missed_reference
+receipt_29,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អរៈគាមលេខ ៣០៣១ ធ្នូរ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែតក្កម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_29,,candidate_2,MiE/ Stowe : CHROY CHANGVA អ្នកគិតលុយ / Cashie,,unmatched_candidate
+receipt_29,,candidate_3,WALK-IN Jen មុខទំនិញ តម្លៃ Milk Tea 570% Normal IceGolder Bubble Aloe Vera Biithday,,unmatched_candidate
+receipt_29,,candidate_4,លេខរង់ចាំ/TICKET,,unmatched_candidate
+receipt_29,,candidate_5,Delivering Joy & Happiness with every cup of KOI The,,unmatched_candidate
+receipt_31,ទឹកដោះគោឡើងទំងន់,candidate_2,ឈ្មោះសាខា:Lucky Express Prek Leap |i ទូរស័ព្ទ អ្នកគិតលុយ ម៉ាស៊ីនគិតលុយ: បរិយាយមុខទំនិញ ទឹកដោះគោឡើងទំងន់ ថ្លៃឯកតា បរិមាណ ថ្លៃទំនិញ,1.0,matched
+receipt_31,,candidate_1,Lucky | អេហ្វ អាយ ឡាក់គី ប្រាយវេត លីមីធឺត លេខអត្តសញ្ញាណកម្មសារពើពន្ធ (VATTIN):L001-100181805 អាសយដ្ឋាន: អគារលេខ ១ ផ្លូវ៥៥P ភូមិទ្រុងមាន់ សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ ភ្នំពេញ,,unmatched_candidate
+receipt_31,,candidate_3,MEMEBER ID 8055096447291201 POINTS,,unmatched_candidate
+receipt_31,,candidate_4,RECEIPT REQUIRED FOR EXCHANGE WITH OTHER ITEMS,,unmatched_candidate
+receipt_32,រាយម៉ាសmiss0497,,,,missed_reference
+receipt_32,COSY80-2g,,,,missed_reference
+receipt_32,ទឹកដោះគោSo Natural1734,,,,missed_reference
+receipt_32,ទឹកដោះគោINIMILK7115,,,,missed_reference
+receipt_32,មីmidas2383,,,,missed_reference
+receipt_32,នំប័ុងសាំងវិចគៀបប័រ(ក្រែម),,,,missed_reference
+receipt_32,សាប៊ូបោកទឹកOra164,,,,missed_reference
+receipt_32,,candidate_1,M P មានពេជ្រ ម៉ាត MP MEANPECH MART លេខអត្តសញ្ញាណកម្ម អតបៈ E108-25000000156 St.No21 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង !,,unmatched_candidate
+receipt_32,,candidate_2,ចនះទេ aloath . al1'0 រាយម៉ាសmiss0497 2 បន្ទះ COSY80-2g 1 កញ្ចប់ ដោះគោរSo 1 ដ ប Natural1 ដោះគោINDOMILK71,,unmatched_candidate
+receipt_32,,candidate_3,"មីmidas2383 1 កញ្ចប់ នំប៉័ងសាំងវិចគៀបប៊័រ 1 ប្រអប់ ក្រែម) សាប៊ូបោកទឹកOra1642 1 ដប 55,000.00 ៛",,unmatched_candidate
+receipt_32,,candidate_4,បពាះតម្លៃ,,unmatched_candidate
+receipt_32,,candidate_5,រប្រាក់ទទួល 0.00 $,,unmatched_candidate
+receipt_32,,candidate_6,របរាក់អាប់ 0.00 $ របាក់អាប់,,unmatched_candidate
+receipt_32,,candidate_7,សូមផ្ទៀងផ្ទាត់ឥវ៉ាន់ឲ្យបានគ្រប់ចំនួន បើខ្វះខាតក្រោយចាកចេញ យើងខ្ញុំមិនទទួលខុសត្រូវឡើយ។ ទំនិញទិញហើយមិនអាចដូរយកលុយវិញបានទេ ។,,unmatched_candidate
+receipt_33,Iced Thnol Coffee,candidate_4,មុខទំនិញ តម្លៃ X2 Iced Thnol Coffee WN,0.8571,matched
+receipt_33,Green Milk Tea WN,candidate_5,1x L-iced Thnol l Coftea No Sweet. Normal Ice 1x L-Iced Thnol Coffee No Sweet • X2 Green Milk Tea WN ! | 1x L-Green Milk Tea,0.8485,matched
+receipt_33,,candidate_1,"TUBE COFFEE ធីអេចអេសអិម ខហ្វហ៏ លេខអត្តសញ្ញាណកម្ម (VATTiN) :E008-2400003182 1618, National Road 6. Sangkat Prek Leap, Khan Chroy Changvar, Phnom Penh",,unmatched_candidate
+receipt_33,,candidate_2,សាមា / Store : Prek Leap,,unmatched_candidate
+receipt_33,,candidate_3,ប្រភេទកម្មង់ / Ordei Type Delivery WOWNOW,,unmatched_candidate
+receipt_33,,candidate_6,1x L-Green Milk Tea Norrnal Ice,,unmatched_candidate
+receipt_33,,candidate_7,។,,unmatched_candidate
+receipt_33,,candidate_8,លេមរង់ចាំ/TICKET how was your axperience today?,,unmatched_candidate
+receipt_33,,candidate_9,Wifl TuboCoffae@tpl powered py Monakom Technology,,unmatched_candidate
+receipt_34,ទឹកដោះគោឈូក So Natural Daily Milk 1L So Natural Daily Milk 1L 1x12,candidate_3,ទឹកដោះគោឈូក So o Natural Daily Milk 1L So Natural Daily Milk 1L 1x12,0.991,matched
+receipt_34,ប្រេងឆាផ្កាឈូករ័ត្ន Sunpark 1L Sunpark Sunflower Oil 1L,candidate_2,ប្រេងឆាផ្កាឈូក័ត្នSunpark1L Sunpark Sunflower Oil 1L,0.9897,matched
+receipt_34,យ៉ាអួ Angkor Milk រសជាតិផ្លែស្តប៊ឺរី 100g ANGKORMILK STRAWBERRY YOGURT,candidate_4,យ៉ាអួរANGKORMILKIសជាតិថ្លែស្ត ប៉ឺរី 100g ANGKORMILK STRAWBERRY YOGHURT ថង់ 200R,0.8889,matched
+receipt_34,ថង់ 200R,,,,missed_reference
+receipt_34,,candidate_1,វិក័យប័ក្រ,,unmatched_candidate
+receipt_34,,candidate_5,ទំនិញមិញរួចមិនអាចដូរវិញបានទេ Goods sold are not returnable,,unmatched_candidate
+receipt_35,ច្រាស់ដុះធ្មេញ,candidate_3,"ច្រាស់ដុះធ្មេញ 27,500 ៛",1.0,matched
+receipt_35,ដងកោររោម 3020L/144,candidate_2,CASH ល.រ បរិយាយ ដងកោររោម3020L/144,1.0,matched
+receipt_35,ក្ដារខៀន 10inch,,,,missed_reference
+receipt_35,ឈុតដេកយប់05,,,,missed_reference
+receipt_35,,candidate_1,BIG SO ប៊ីក សូ BIG SO ហានហ្វា អ៊ីមផត អ៊ិចផត ឯ.ក VATTIN: K010-902004082 ដីលេខ៥៥០[ ផ្លូវលេខ១៩២៨ ភូមិបាយ៉ាប់ សង្កាត់ភ្នំពេញថ្មី ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_35,,candidate_4,ក្តារខៀន10inch ឈុតដេកយប់05,,unmatched_candidate
+receipt_35,,candidate_5,ប្រាក់ទទួល Received,,unmatched_candidate
+receipt_35,,candidate_6,"$1.00= 4,086R",,unmatched_candidate
+receipt_35,,candidate_7,ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ sol not returnable,,unmatched_candidate
+receipt_36,Anchor TP Whiten&Protect 16,candidate_3,Guru TB Whitening Soft Anchor TP Whiten&Protect 16(,1.0,matched
+receipt_36,OrganicC Cond Dry Nouri 400,candidate_4,OrganicC Shamp Dry Nouri400 OrganicC Cond Dry Nouri,0.8846,matched
+receipt_36,Guru TB Whitening Soft,,,,missed_reference
+receipt_36,OrganicC Shamp Dry Nouri40,,,,missed_reference
+receipt_36,,candidate_1,Sales Receipt #751771 កាម៉ាក រីផេល ឯ.ក,,unmatched_candidate
+receipt_36,,candidate_2,"#៣៧ ផ្លូវ៥៧, បឹងកេងកងទី១ ខណ្ឌ ចំការមន Super Duper #13, Street 337, Sangkat Beng Kok Ti Khan Tuol Kork, Phnom n Penh",,unmatched_candidate
+receipt_36,,candidate_5,ប្រាក់បានទទួល ប្រាក់អាប់ សូមត្រួតពិនិត្យសារចំប្រាក់អនអចាកចេញ។,,unmatched_candidate
+receipt_37,Iced Thnol Coffee L. No Sweet. Normal Ice,,,,missed_reference
+receipt_37,Iced Matcha Latte M. Less Sweet. Normal Ice,,,,missed_reference
+receipt_37,Green Milk Tea L. Normal Ice,,,,missed_reference
+receipt_37,,candidate_1,"TUBE COFFEE ស៊ីអេសអូ កាហ្វេ លេខអត្តសញ្ញាណកម្ម (VATTIN) : E007-2400000440 #570AE0, St.1, Sangkat Chbar Ampov2, Khan Meanchey, Phnom Penh.",,unmatched_candidate
+receipt_37,,candidate_2,សាខា / Store,,unmatched_candidate
+receipt_37,,candidate_3,: Chbar Ampov : 25/10/2026 15:32 PM : INV0103505 : Dinelr IN មុខទំនិញ តម្លៃ Iced Thnol Coffee L • No Sweet• Normal Ice Iced Matcha Latte M • Less Sweet• Green Milk Tea L Normal Ice,,unmatched_candidate
+receipt_37,,candidate_4,លេខរង់ចាំ/TICKET How was your experience today?,,unmatched_candidate
+receipt_37,,candidate_5,Wifi: TubecoffeeCAP,,unmatched_candidate
+receipt_39,តុំយុំា,,,,missed_reference
+receipt_39,,candidate_1,Vidotl Sabaidee Vientiane,,unmatched_candidate
+receipt_39,,candidate_2,QLieue Item,,unmatched_candidate
+receipt_39,,candidate_3,fer_ព៌ឃ»(តុំយ៉ាំ),,unmatched_candidate
+receipt_39,,candidate_4,'T-59,,unmatched_candidate
+receipt_39,,candidate_5,៛,,unmatched_candidate
+receipt_39,,candidate_6,"Phnom Penh, Cambodia",,unmatched_candidate
+receipt_40,Polkadot Bow -37- SKY BLUE- MARY JANE,candidate_5,Polkadot Bow -37 -SKY BLUE -MARY JANE,1.0,matched
+receipt_40,,candidate_1,ABA VEY Clasette: IMANI ABA VEV ABA VEV ABA VEV ABA VOVA STUDIO ABA,,unmatched_candidate
+receipt_40,,candidate_2,ផ្ទះលេខ 417 ផ្លូវរ៉ាដា សែនសុខ សង្កាត់ភ្នំពេញថ្មី Order #:0 BILL,,unmatched_candidate
+receipt_40,,candidate_3,VEABA,,unmatched_candidate
+receipt_40,,candidate_4,VEY ABA VEV ABA VEV ABA,,unmatched_candidate
+receipt_40,,candidate_6,AB,,unmatched_candidate
+receipt_40,,candidate_7,Received S $ 23.66 ARA Return $ $0 VABA Return រ ៛ 0 ABA,,unmatched_candidate
+receipt_40,,candidate_8,A VEV ABA VEV ABA VEV ABA VEVABA VEV ABA VEV ABA VEV ABA VEV ABA VEV ABA VEV ABA VEV ABA VEV ABA VEV ABA VEV ABA VEVABA VEV ABA VEV ABA VEV ABA VEV ABA VEY ABA VEV ABA VEY A,,unmatched_candidate
+receipt_40,,candidate_9,CLOSETTE BY P.PEL,,unmatched_candidate
+receipt_42,ដែកកៀបច្រមុះ,candidate_4,ដែកកៀបច្រមុះ,1.0,matched
+receipt_42,រូបបិតជញ្ជាំង29,candidate_3,រូបបិតជញ្ជាំង29,1.0,matched
+receipt_42,,candidate_1,Bestie Store,,unmatched_candidate
+receipt_42,,candidate_2,"Khan Toul Kork, Phnom Penh",,unmatched_candidate
+receipt_42,,candidate_5,B0946275,,unmatched_candidate
+receipt_42,,candidate_6,ប្រាក់ទទួល Received ($): ប្រាក់ទទួល ប្រាក់អាប់ Received (រ) :,,unmatched_candidate
+receipt_42,,candidate_7,Account Name : Bestie STM by S.DINA រាល់ទំនិញដែលទិញហើយមិនអាចប្តូរវិញបានឡើយ,,unmatched_candidate
+receipt_43,Khmer fresh noodle with samlor pro haer,candidate_7,Khmer fresh noodle with samlor pro haer,1.0,matched
+receipt_43,Pho,candidate_5,បរិយាយ Pho Namya Khmer Fresh Noodle,1.0,matched
+receipt_43,Matcha Cream Egg +100%,candidate_6,Matcha Cream Egg,0.9032,matched
+receipt_43,Namya Khmer Fresh Noodle,,,,missed_reference
+receipt_43,Khmer fresh noodle with chicken curry,,,,missed_reference
+receipt_43,,candidate_1,PSC Yuur Foud & Drink Station,,unmatched_candidate
+receipt_43,,candidate_2,"អាស័យដ្ឋានៈ តូបទី១២ សួន Coconut Park 3,ផ្លូវ ពន្ធដារ សង្កាត់ជ្រោយ ចង្វារ ខណ្ឌជ្រោយចង្វារ រាជធានីភ្នំពេញ",,unmatched_candidate
+receipt_43,,candidate_3,"Changvar, Phnom Penh",,unmatched_candidate
+receipt_43,,candidate_4,អ្នក លក់,,unmatched_candidate
+receipt_43,,candidate_8,chicken curry,,unmatched_candidate
+receipt_43,,candidate_9,Remain : Bank: 14.6 (Bank: ABA bank),,unmatched_candidate
+receipt_44,Iced Thnol Coffee L. No Sweet. Normal Ice,,,,missed_reference
+receipt_44,Iced Latte L. No Sweet. Normal Sweet,,,,missed_reference
+receipt_44,Matcha Cream M. Normal Sweet. Normal Ice,,,,missed_reference
+receipt_44,,candidate_1,"TUBE COFFEE ធីអេចអេសអិម ខហ្ងហ្វី លេខអត្តសញ្ញាណកម្ម (VATTIN) :E008-2400003182 1618, National Road 6, Sangkat Prek Leap, Khan Chroy Changvar, Phnom Penh",,unmatched_candidate
+receipt_44,,candidate_2,សាខា/ Store,,unmatched_candidate
+receipt_44,,candidate_3,: Prek Leap : 16/11/2026 10:20 AM : Morning :INV0168774 : Dineln IN មុខទំនិញ តម្លៃ Iced Thnol Coffee L•No Sweet• Normal Ice Iced Latte Matcha Cream M Normal Sweet•,,unmatched_candidate
+receipt_44,,candidate_4,"៛39,900",,unmatched_candidate
+receipt_44,,candidate_5,(Phillip),,unmatched_candidate
+receipt_44,,candidate_6,លេខរង់ចាំ/TICKET How was your experlence today?,,unmatched_candidate
+receipt_44,,candidate_7,Wifi: TubeCoffee@tpl,,unmatched_candidate
+receipt_45,Ovaltine M. Normal Ice. 70%,,,,missed_reference
+receipt_45,Golden Bubble,,,,missed_reference
+receipt_45,,candidate_1,KOI The ភាវ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី >លេខអត្តសញ្ញាណកម្ម (VATTN) .L001-104016310 ៩អាការលេខ ៣០៣១ ធ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្នម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_45,,candidate_2,សខ/ Store,,unmatched_candidate
+receipt_45,,candidate_3,ប្រភេទកម្មង់ Order Typs : Delivery WOWNOW,,unmatched_candidate
+receipt_45,,candidate_4,មុនទំនិញ តម្លៃ,,unmatched_candidate
+receipt_45,,candidate_5,Ovaltine M Normmal Ice Golder Bubbie,,unmatched_candidate
+receipt_45,,candidate_6,(WOW'NOW),,unmatched_candidate
+receipt_45,,candidate_7,"លេខរង់ហាំ/TICKET Thack you, see you again soon!",,unmatched_candidate
+receipt_46,5152511033BKXL-Men Long Sleeve T-shirt,candidate_5,5152511033BKXL-Men Long Sleeve T-shirt,1.0,matched
+receipt_46,5262610069BXL- Women Sports Pants,candidate_6,5262610069BKXL-Women Sports Pants,0.9831,matched
+receipt_46,,candidate_1,"ZANDO ZANDO CCV ZANDO CO., LTD VATTIN: L001-901801264",,unmatched_candidate
+receipt_46,,candidate_2,រាជធានីភ្នំពេញ។,,unmatched_candidate
+receipt_46,,candidate_3,INV: Z.CCV-2636622,,unmatched_candidate
+receipt_46,,candidate_4,បរិយាយ,,unmatched_candidate
+receipt_46,,candidate_7,PCS,,unmatched_candidate
+receipt_46,,candidate_8,PCS,,unmatched_candidate
+receipt_46,,candidate_9,KHR,,unmatched_candidate
+receipt_46,,candidate_10,Cash Received (USD ប្រាក់អាប់(ដុល្លារ),,unmatched_candidate
+receipt_46,,candidate_11,"--គោលការណ៍ប្តូរទំនិញ ទំនិញដែលទិញរួចមិនអាចផ្លាស់ប្តូរជាសាច់ប្រាក់ ឬប្តូរជាទំនិញដទៃទៀតបានឡើយ។ -EXCHANGE POLICY . Any items purchased during this perlod cannot be refund & cannot be exchange. . Custo mers can apply membership, but willnot earn points on purchases during this sale TEN11 Valid Until: COFFEE 10/11/2026 រាល់ការទិញទំនិញនៅZANDO",,unmatched_candidate
+receipt_46,,candidate_12,COFFEE POP UP,,unmatched_candidate
+receipt_47,7758 BLACK LONGPANT,,,,missed_reference
+receipt_47,,candidate_1,"ឱ.គឱ A-Y Collection #138E), St. 13. Sangkat Phsa kandal Phnom Penh",,unmatched_candidate
+receipt_47,,candidate_2,អត្រាប្កូរ ប្រាក់ $1=R4100 អ្នកលក ថ្ងៃខឆ្នា 13/11/2025 10:22 SALE រេខវិក័យ បត្រ PO5/2026/00363,,unmatched_candidate
+receipt_47,,candidate_3,7758 5 BLACK $,,unmatched_candidate
+receipt_47,,candidate_4,LONG PANT,,unmatched_candidate
+receipt_47,,candidate_5,ចញ្ចុះតំលៃ,,unmatched_candidate
+receipt_47,,candidate_6,Grand Tocal (USD),,unmatched_candidate
+receipt_47,,candidate_7,Received(USD): Received(Riel) ទំនិញមិញហើយមិនអាចមូវវិញបានទេ។ Goods sold not returnable អះគុណចំពេះការទិញចំនិញនៅហាងយើងខ្ញុំ សូខអញ្ជើញមក ម្តងទៀត,,unmatched_candidate
+receipt_48,ភេសជ្ជះប៉ូវកម្លាំង,candidate_2,តេសផ្ជះប៉ូវកម្លាំង Iter prono $1.30 -0.40 684 002431704 1។ ទឹកពេសាវីតាល់ 150OML,0.8889,matched
+receipt_48,ទឹកពិសាវីតាល 1500ML,,,,missed_reference
+receipt_48,,candidate_1,"EON ែបត្រធម្មត/ Commercial Involce ក្រុមហ៊ុនអ៊ីអន(ខេមបូឌា)(L001-107016060) ផ្សារទំនើប អ៊ីអនភ្នំពេញ / Phnom Penh Store qt ១៣២,ផ្លូវសុរារស,សង្កាត់ទន្លេបាសាក់ ខណ្ឌបំការមន ភ្នំពេញ (+855) ម៉ោងបើកលក់ Shoppina Hours 8 AM - 10 PM ផលិតផល បរិមាណ តម្លៃឯកតា",,unmatched_candidate
+receipt_48,,candidate_3,ABA QR:8800040000000000 race No:,,unmatched_candidate
+receipt_48,,candidate_4,ហាង Store: C1001 បុគ្គលិក 0365038 Bo Vicheka,,unmatched_candidate
+receipt_49,Iced Thnol Coffee GD L. No Sweet. Normal Ice,,,,missed_reference
+receipt_49,Green Milk Tea GD L. Ice Seperate,,,,missed_reference
+receipt_49,Iced Thnol Coffee GD L. No Sweet. Ice Seperate,,,,missed_reference
+receipt_49,,candidate_1,"TUBE COFFEE ធីអេចអេសអិម ខហ្ងហ្វី លេខត្តសញ្ញាណកម្ម (VATTIN) :E008-2400003182 1618, National Road 6, Sangkat Prek Leap, Khan Chroy Changvar, Phnom Penh",,unmatched_candidate
+receipt_49,,candidate_2,សាទា/ Store : Prek Leap,,unmatched_candidate
+receipt_49,,candidate_3,: 18/11/2026 09:55 AM,,unmatched_candidate
+receipt_49,,candidate_4,: Morning,,unmatched_candidate
+receipt_49,,candidate_5,IN មុខទំនិញ Iced Thnol Coffee GD L No Sweet • Normal Ice Green Milk Tea GD L•Ice Separate Iced Thnol Coffee GL LNo Sweet Ice Separate Buy 2G1 OFF,,unmatched_candidate
+receipt_49,,candidate_6,(Phillip),,unmatched_candidate
+receipt_49,,candidate_7,លេខរង់ចាំ/TICKET How was your experience today?,,unmatched_candidate
+receipt_49,,candidate_8,Wifl: TubeCoffee@tpl,,unmatched_candidate
+receipt_50,Iced Thnol Coffee GD L. No Sweet. Normal Ice,,,,missed_reference
+receipt_50,Green Milk Tea GD L. Ice Seperate,,,,missed_reference
+receipt_50,,candidate_1,"TUBE COFFEE ធីអេចអេសអិម ខហ្វហ្លី លេខអត្តសញ្ញាណកម្ម (VATTIN) : E008-2400003182 1618, Natlonal Road 6, Sangkat Prek Leap, Khan Chroy Changvar, Phnom Penh",,unmatched_candidate
+receipt_50,,candidate_2,: Prek Leap សាខា / Store : 19/11/2026 09:29 AM,,unmatched_candidate
+receipt_50,,candidate_3,: Morning,,unmatched_candidate
+receipt_50,,candidate_4,: INV0170233,,unmatched_candidate
+receipt_50,,candidate_5,IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_50,,candidate_6,Iced Thnol Coffee GD L •No Sweet Normal Ice Green Milk Tea GD LIce Separate Buy 2G1 OFF,,unmatched_candidate
+receipt_50,,candidate_7,"៛20,000",,unmatched_candidate
+receipt_50,,candidate_8,(Phillip),,unmatched_candidate
+receipt_50,,candidate_9,លេខរង់ចាំ/TICKET How was your experlence today?,,unmatched_candidate
+receipt_50,,candidate_10,Wifi: Tuber Powe,,unmatched_candidate
+receipt_51,ទឹកកក,candidate_6,ភេសជ្ជៈប៉ូវកម្លាំង ន៍បំពង់រសជាតិសូកូឡា ទឹកកក BB46022780016,1.0,matched
+receipt_51,ទឹកដោះគោផ្អែម,candidate_3,ទឹកដោះគោផ្អែម,1.0,matched
+receipt_51,ភេសជ្ជះប៉ូវកម្លាំង,,,,missed_reference
+receipt_51,នំបំពងរសជាតិសូកូឡា,,,,missed_reference
+receipt_51,,candidate_1,Lucky ឌី អេហ្វ អាយ ឡាក់គី ប្រាយវេត លីមីធឺត លេខអត្តសញ្ញាណកម្មសារពើពន្ធ (VATTIN) L001-100161805 អាសយដ្ឋាន អគារលេខ ១ ផ្លូវ៥៥P ភូមិទ្រុងមាន់ សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ ភ្នំពេញ,,unmatched_candidate
+receipt_51,,candidate_2,ទូរស័ព្ទ ឈ្មោះសាខា Lucky Express Prek Leap II ម៉ាស៊ីនគិតលុយៈ អ្នកគិតលុយ បរិយាយមុខទំនិញ,,unmatched_candidate
+receipt_51,,candidate_4,ថ្លៃឯកតា បរិមាណ,,unmatched_candidate
+receipt_51,,candidate_5,"៛1,700 ថ្លៃទំនិញ Amt",,unmatched_candidate
+receipt_51,,candidate_7,USD 4100.0$,,unmatched_candidate
+receipt_51,,candidate_8,MEMEBER ID B055096447291201 POINTS,,unmatched_candidate
+receipt_51,,candidate_9,RECEIPT REQUIRED FOR EXCHANGE WITH OTHER ITEMS,,unmatched_candidate
+receipt_52,Iced Thnol Coffee GD L. No Sweet. Normal Ice,,,,missed_reference
+receipt_52,Iced Thnol Coffee GD L. Normal Sweet. Normal Ice,,,,missed_reference
+receipt_52,Green Milk Tea GD L. Normal Ice,,,,missed_reference
+receipt_52,Green Milk Tea GD L. Normal Ice,,,,missed_reference
+receipt_52,Ice Latte GD L. Less Sweet. Ice Seperate,,,,missed_reference
+receipt_52,Ice Thnol Coffee GD L. Less Sweet. Ice Seperate,,,,missed_reference
+receipt_52,,candidate_1,"TUBE COFFEE ធីអេចអេសអ៉ិម ខហ្លហ្វ៊ី លេខអត្តសញ្ញាណកម្ម (VATTIN) :E008-2400003182 1618. National Road 6, Sangkat Prek Leap, Khat Chroy Changvar, Phnom Penh",,unmatched_candidate
+receipt_52,,candidate_2,សាចា/ Store : Prek L eap,,unmatched_candidate
+receipt_52,,candidate_3,អ្នកគិតលុយ / Cashie : Morning,,unmatched_candidate
+receipt_52,,candidate_4,IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_52,,candidate_5,Iced Thnol Coffee GD LNo Sweet: Normal Ice LNormal Sweet Green Milk Tea GL L•Normal ice Buy 2G1 OFF Green Milk Tea GD L Normal !ce,,unmatched_candidate
+receipt_52,,candidate_6,Iced Latte GD I •Iass Sweet ice Separate Iced Thnol Coffee GD,,unmatched_candidate
+receipt_52,,candidate_7,L Less Sweet Ice Separate Buy 2G1 OFF,,unmatched_candidate
+receipt_52,,candidate_8,(Phillip),,unmatched_candidate
+receipt_52,,candidate_9,លេមរង់ចាំ/TICKFT How was your axporionce today?,,unmatched_candidate
+receipt_52,,candidate_10,witi TuboCoffoo@pl,,unmatched_candidate
+receipt_53,SPORT BAG 55L ESSEN 4335746,candidate_3,SPORT BAG 55L ESSEN Serial Number:,0.8205,matched
+receipt_53,,candidate_1,DECATHLON,,unmatched_candidate
+receipt_53,,candidate_2,ខេមបូ ស្ពិតធីង ហ្កូដស៍ អិលធីឌី អាសយដ្ឋាន: #១៩និង២០ អគារExchangeSquare ជាន់ទី១៦ ផ្លូវលេខ១០៦ ភូមិ២សង្កាត់វត្តភ្នំ ខណ្ឌដូនពេញ រាជធានីភ្នំពេញ លេខអត្តសញ្ញាណ កម្មសារពើពន្ធ៖ L001-104006935 Decathlon Sen Sok (AEON II ទូរស័ព្ទ: (+855) Original Loyalty Card Number: ផលិតផល ចំនួន,,unmatched_candidate
+receipt_53,,candidate_4,Bank Information for: TID: TRANSACTION ID: APV: PAYER:,,unmatched_candidate
+receipt_53,,candidate_5,2026-11-21 09:46 Till Operator,,unmatched_candidate
+receipt_54,សំឡីអនាម័យលីប្រេស្ស,candidate_3,ថង់ដាក់ឥវាន-T-XU ថង់សំរាមខ្មៅ (46X6 ថង់សោំម 65X45CM (50 សំឡីអនាម័យ លីប្រេស្ស សំឡីអនាម័យ 20'9 ដែលក្លិនប៉ាមកម្ចាត់ក,1.0,matched
+receipt_54,ថង់ដាក់ឥវ៉ាន់-T-XL,,,,missed_reference
+receipt_54,ថង់សំរាមខ្មៅ46x6,,,,missed_reference
+receipt_54,ថង់សំរាម55x45CM,,,,missed_reference
+receipt_54,សំឡីអនាម័យ 20'S,,,,missed_reference
+receipt_54,ជែលក្លិនប៉ោមកម្ចាត់ក,,,,missed_reference
+receipt_54,,candidate_1,/EON,,unmatched_candidate
+receipt_54,,candidate_2,ក្រុមហ៊ុនអ៊ីអន(ខេមបូឌា) (L001-107016060) ផ្សារទំនើបអ៊ីអនម៉េកវេលយូ បឹងកក់ AEON MAXVALU BOEUNC KAK បឹងកក់ Mx០៤ (CBD៦) ផ្លូវ ភូមិ សង្កាត់ ស្រះចក ខណ្ឌ ដូនពេញ ភ្នំពេញ ម៉ោងបើកលក់ Shupping Hours 7AM - 10PM,,unmatched_candidate
+receipt_54,,candidate_4,ហាង Store: បុគ្គលិក,,unmatched_candidate
+receipt_54,,candidate_5,អរគុណសម្រាប់ការគាំទ្រ ! Thank Youl,,unmatched_candidate
+receipt_55,ថ្មនាលិកា0326,candidate_2,0.រ រយបនទំនិញ N Desa fiplien ថ្មនាលិកា0326 ចំន្ទន កររាយ Quanhts Unn Put.,1.0,matched
+receipt_55,ដោះគោ So Natural 1734,candidate_5,ដោះគោSo 1 ដប Natural1734,0.9231,matched
+receipt_55,,candidate_1,M P មានពេជ្រ ម៉ាត MP MEANPECH MART លេខអត្តសញ្ញាណកម្ម អតបៈ E108-25000000156 St.No21 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង,,unmatched_candidate
+receipt_55,,candidate_3,បន្ទះ,,unmatched_candidate
+receipt_55,,candidate_4,boal Pu,,unmatched_candidate
+receipt_55,,candidate_6,បពាះតមលៃ,,unmatched_candidate
+receipt_55,,candidate_7,របរាក់ទទល 0.00 $,,unmatched_candidate
+receipt_55,,candidate_8,ប្រាក់អាប់ 0.00 $ ប្រាក់អាប់,,unmatched_candidate
+receipt_55,,candidate_9,សូមផ្ទៀងផ្ទាត់ឥវ៉ាន់ឲ្យបានគ្រប់ចំនួន បើខ្វះខាតក្រោយឆាកចេញ,,unmatched_candidate
+receipt_56,Pan Pizza Seafood Cocktail (S),candidate_7,Pan Pizza Seafood Cocktail (S),1.0,matched
+receipt_56,Happy Family Set,candidate_6,Happy Family set,1.0,matched
+receipt_56,,candidate_1,PASTA Corner ភីស៊ីស៊ីវី PCCV អតប/VATTIN: E008-2400003576 #ប្លុកដីលេខB-០២០ និង B-០២១ ផ្លូវអូស៊ីអាយស៊ី ភូមិគៀនឃ្លាំង សង្កាត់ជ្រោយចង្វារ ខណ្ឌជ្រោយចង្វារ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_56,,candidate_2,វិត្កយបត្រ/mv#,,unmatched_candidate
+receipt_56,,candidate_3,Take Away 21-10-2026 05:23 PM,,unmatched_candidate
+receipt_56,,candidate_4,ល.រ បរិយាយ,,unmatched_candidate
+receipt_56,,candidate_5,"$1 - R4,100",,unmatched_candidate
+receipt_57,ដោះគោ So Natural1734,candidate_4,ដោះគោS 1 ដប Natural1734 មីហឺរkoreno5641 2កញ្ចប់ សាប៊ូកក់សក់ហ្វីប៊ែលា 1 ដប ហ្វូមMAMIZA 1 ប្រអប់,0.7586,matched
+receipt_57,INDOMILK BANANA7146,,,,missed_reference
+receipt_57,មីហិរkoreano5641,,,,missed_reference
+receipt_57,សាប៊ូកក់សក់ហ្វីប៊ែល668,,,,missed_reference
+receipt_57,ហ្វូមMAMIZA,,,,missed_reference
+receipt_57,,candidate_1,M P មានពេជ្រ ម៉ាត MP MEANPECH MART លេខអត្តសញ្ញាណកម្ម អតបៈ E108-25000000156 St.No21 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង,,unmatched_candidate
+receipt_57,,candidate_2,n).រ រាយ់មុខទំនិញ NO Deseniptien INDOMILK BANANA7146 បន្ទរ តម្លៃមយ Quantic Uan Prie,,unmatched_candidate
+receipt_57,,candidate_3,ដុំ,,unmatched_candidate
+receipt_57,,candidate_5,បពាះតម្លៃ,,unmatched_candidate
+receipt_57,,candidate_6,ប្រាក់ទទួល 0.00 $,,unmatched_candidate
+receipt_57,,candidate_7,ប្រាក់អាប់ 0.00 $ ប្រាក់អាប់,,unmatched_candidate
+receipt_57,,candidate_8,សូមផ្ទៀងផ្ទាត់ឥវ៉ាន់ឲ្យបានគ្រប់ចំនួន បើខ្វះខាតក្រោយចាកចេញ យើងខ្ញុំមិនទទួលខុសត្រូវឡើយ។ ទំនិញទិញហើយមិនអាចដូរយកលុយវិញបានទេ ។,,unmatched_candidate
+receipt_58,J003325-1,candidate_3,J003325-1,1.0,matched
+receipt_58,អាវ#997,,,,missed_reference
+receipt_58,,candidate_1,លក់ឥតល្ហែ |I (សាខា សន្ធរមុខ) #792Eo ផូវ កម្ពុជាក្រោម សង្កាត់ ទឹកល្អក់ទី១ ខណ្ឌ ទួលគោក ភ្នំពេញ,,unmatched_candidate
+receipt_58,,candidate_2,Inv No :PC21,,unmatched_candidate
+receipt_58,,candidate_4,អាវ#997 $10.00 0.00%,,unmatched_candidate
+receipt_58,,candidate_5,Cash,,unmatched_candidate
+receipt_58,,candidate_6,#លក្ខខណ្ឌក្នុងការប្តូរទំនិញ -គ្រប់ទំនិញទាំងអស់អាចប្តូរវិញបានក្នុងរយៈពេល១សប្តាហ៍ -អាចផ្លាស់ប្តូរជាទំនិញបាន ប៉ុន្តែមិនអាចផ្លាស់ប្តូរជាទឹកប្រាក់វិញបានទេ អាចប្តូរវិញបានលុះត្រាតែមិនប្រឡាក់ឬដាច់ផ្លាក -អាចប្តូរបានតែទំនិញមិនមានdiscountតែប៉ុណ្ណោះ។,,unmatched_candidate
+receipt_59,ក្រែម Focallure,candidate_2,Aita UV ក្រែម Focallure,1.0,matched
+receipt_59,Aita UV,,,,missed_reference
+receipt_59,,candidate_1,អ៊ិមអិម ម៉ី ម៉ឹ រៀល Mey Real Skin Care,,unmatched_candidate
+receipt_59,,candidate_3,please come again!,,unmatched_candidate
+receipt_60,នំបំពង់រសជាតិសូកូឡា,candidate_4,ន់បំពង់រសជាតិសូកូឡា,0.9474,matched
+receipt_60,ទឹកដោះគោឡេីងទំងន់,candidate_3,ទឹកដោះគោឡើងទំងន់ ម៉ាស៊ីនគិតលុយ ថ្លៃឯកតា បរិមាណ ថ្លៃទំនិញ,0.9091,matched
+receipt_60,,candidate_1,Luckyl ឌី អេហ្វ អាយ ឡាក់គី ប្រាយវេត លីមីធីត លេខអត្តសញ្ញាណកម្មសារពើពន្ធ (VATTIN) L001-100181605 អាសយដ្ឋាន អគារលេខ ១ ផ្លូវ៥៥P ភូមិទ្រុងមាន់ សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ ភ្នំពេញ,,unmatched_candidate
+receipt_60,,candidate_2,ឈ្មោះសាខា:Lucky Express Prek Leap I ទូរស័ព្ទ អ្នកគិតលុយ បរិយាយមុខទំនិញ,,unmatched_candidate
+receipt_60,,candidate_5,MEMERERID 8065096447291201 POINTS,,unmatched_candidate
+receipt_60,,candidate_6,RECEIPT REQUIRED FOR EXCHANGE WITH OTHERITEMS,,unmatched_candidate
+receipt_61,Stereo Headset,candidate_5,Stereo Headset,1.0,matched
+receipt_61,ស្រោមជើងរូប Puppy,candidate_4,ស្រោមជើងរូបPuppy,1.0,matched
+receipt_61,វ៉ែនតា,candidate_3,វ៉ែនតា,1.0,matched
+receipt_61,,candidate_1,ChaCho St Cho_Beauty_Store ផ្លូវជាតិ6A ផ្ទះលេខ128G FB: SM Online store IG: cho beacuty Store Tik Tok : chochocho68,,unmatched_candidate
+receipt_61,,candidate_2,Te: 011 255 489/,,unmatched_candidate
+receipt_61,,candidate_6,។,,unmatched_candidate
+receipt_61,,candidate_7,Received ($) Return ($) Return (}),,unmatched_candidate
+receipt_61,,candidate_8,ទំនិញដែរទិញហើយមិនអាចដូរ Bank. 6.44 (Bank: ABA bank) វិញបានទេ,,unmatched_candidate
+receipt_63,38X48 WALL PICTURE,,,,missed_reference
+receipt_63,40*60FLOOR MAT,,,,missed_reference
+receipt_63,C-4 TIER SHOE RACK,,,,missed_reference
+receipt_63,ZX-57746 HOOK,,,,missed_reference
+receipt_63,63M-896 STORAGE BASKET 18X31X31CM,,,,missed_reference
+receipt_63,,candidate_1,វីនសូ គីឡូវម៉ែត្រលេខ៦(ឬស្សីកែវ) លេខអត្តសញ្ញាណកម្ម អតប (VATTIN) : K010-902000959 ផ្លូវជាតិលេខ៥ ឫស្ស៊ីកែវ រាជធានីភ្នំពេញ។ Phone: VS11-007 Counter POS-02,,unmatched_candidate
+receipt_63,,candidate_2,RECEIPT,,unmatched_candidate
+receipt_63,,candidate_3,001 38X48 WALL PICTURE 002 40*60 FLOOR MAT 003 C-4 TIER SHOE RACK 004 ZX-57746 HOOK 005 63M-896 STORAGE BASKET 18X31X31CM,,unmatched_candidate
+receipt_63,,candidate_4,RECEIVED (USD):,,unmatched_candidate
+receipt_63,,candidate_5,ទំនិញទិញរួចមិនអាចដូរវិញបានទេ Goods sold are not returnable,,unmatched_candidate
+receipt_64,Boxy Shirt ក្រណាត់ដៃវែង,,,,missed_reference
+receipt_64,Jeans,,,,missed_reference
+receipt_64,,candidate_1,TEN PARRO,,unmatched_candidate
+receipt_64,,candidate_2,IGUANA Mee3ovintage NP MeeSO vintage Employee: Owner POS: POS Dine in Boxy shirt KHR ក្រណាត់ដៃវែង 1.000 x KHR Jeans 6$ KHR,,unmatched_candidate
+receipt_64,,candidate_3,x KHR,,unmatched_candidate
+receipt_64,,candidate_4,"ABA KHR JELLY Kkg KITE Nn EY NE Ss TikTok: MeeSO vintage 19/11/26, 5:46 PM #2-3434 SH W. Xxe",,unmatched_candidate
+receipt_65,Ring Note Book A,,,,missed_reference
+receipt_65,,candidate_1,បណ្ណាគារ អន្តរជាតិ INTERNATIONAL BOOK CENTER BC,,unmatched_candidate
+receipt_65,,candidate_2,១៣២៣ ផ្លូវជារិេន៦ សង្កាត់ដ្រោយកង្ការ ឧណ្ឌតជ្សោយចង្វាន រាជវធានីភ្នំពេញ,,unmatched_candidate
+receipt_65,,candidate_3,Ring Note Book A: សៀវភៅសរសេរគ,,unmatched_candidate
+receipt_65,,candidate_4,Receive in : Cash (KHR),,unmatched_candidate
+receipt_65,,candidate_5,ប្រា់រប់/Chanige (USD),,unmatched_candidate
+receipt_65,,candidate_6,ទំនិញទិញហើយមិនអាចប្តូរវិញបានទេ Goods sold not returnable,,unmatched_candidate
+receipt_65,,candidate_7,www.balancikacambodia.com,,unmatched_candidate
+receipt_66,សំឡីជូតមុខ,candidate_7,សំឡីជូតមុខ,1.0,matched
+receipt_66,Primer TWG,candidate_6,Primer TWG,1.0,matched
+receipt_66,រោមភ្នែក1600,candidate_4,រោមភ្នែក1600 ដែកដុសទយោ,1.0,matched
+receipt_66,ប្រដាប់ពុតរោមភ្នែក1500,candidate_3,ប្រដាប់ពុតរោមភ្នែក1500,1.0,matched
+receipt_66,ដែកដុសទុយោ,,,,missed_reference
+receipt_66,,candidate_1,Bestie Store,,unmatched_candidate
+receipt_66,,candidate_2,"Khan toul Kork, Phpom Penh",,unmatched_candidate
+receipt_66,,candidate_5,។,,unmatched_candidate
+receipt_66,,candidate_8,Grand Toial ($) : ប្រាក់ទទួល Received ($) : ប្រាក់ទទួល Received (0):,,unmatched_candidate
+receipt_66,,candidate_9,Account Name : Bestie STM by S.DINA រាល់ទំនិញដែលទិញហើយមិនអាចប្តូរវិញបានឡើយ,,unmatched_candidate
+receipt_66,,candidate_10,Poweied by HangPopok Cloud POS,,unmatched_candidate
+receipt_66,,candidate_11,Bank. 3.76 (Number: d8f91af73ce8b65c92c09ddf62b3a99b Name 1088520261201124037 Bank ABA bank),,unmatched_candidate
+receipt_67,KOI Cafe M.0%.Normal Ice,candidate_3,ប្រភេទកម្មង់ / Ordei Type : Dineln WALK-IN មុខទំនិញ តម្លៃ KOI Cafe M0%Normal Ice,0.7586,matched
+receipt_67,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្ងេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_67,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_67,,candidate_4,(Philip),,unmatched_candidate
+receipt_67,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_69,Jumbo Milk Tea M. 70%. Normal Ice,candidate_4,Jumbo Milk Tea M 70% Normal Ice,1.0,matched
+receipt_69,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_69,,candidate_2,សាខា / Store,,unmatched_candidate
+receipt_69,,candidate_3,: REACHTHEANY : 27/11/2026 14:58 PM : Morning : RTN0090734 : Dineln WALK-IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_69,,candidate_5,(Phillip),,unmatched_candidate
+receipt_69,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_70,Jumbo Milk Tea L. 50%. No ice,candidate_4,Jumbo Milk Tea L 50% No Ice,1.0,matched
+receipt_70,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភិធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូរ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_70,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_70,,candidate_3,WALK-IN ទិត្យបុស្សិបា ហ៊ាង មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_70,,candidate_5,(KOICard),,unmatched_candidate
+receipt_70,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_71,Golden Bubble Milk Tea S. 100%. Normal Ice,candidate_4,Golden Bubble Milk Tea S100% Normal Ice,1.0,matched
+receipt_71,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_71,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_71,,candidate_3,WALK-IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_71,,candidate_5,(Phillip),,unmatched_candidate
+receipt_71,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet Tharik you and see you again soon!,,unmatched_candidate
+receipt_72,Jumbo Milk Tea S. 50%. No ice,candidate_4,Jumbo Milk Tea S 50% No Ice Receem -6 pts,0.8,matched
+receipt_72,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (V ATTIN) :L0 1-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០១៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_72,,candidate_2,សាខា/ Store : REACHTHEANY,,unmatched_candidate
+receipt_72,,candidate_3,WALK-IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_72,,candidate_5,ពិន្ទុ / Point Redemption -6 pts,,unmatched_candidate
+receipt_72,,candidate_6,លេខរង់ចាំ/TICKET Erjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_73,Assam Black Tea M. 50%. Normal Ice,candidate_4,Assam Black Tea M 50% Normal Ice,1.0,matched
+receipt_73,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_73,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_73,,candidate_3,WALK-IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_73,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_75,Uji Matcha Latte M. 25%. Less Ice,,,,missed_reference
+receipt_75,Golden Bubble Matcha Lover 50%,,,,missed_reference
+receipt_75,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_75,,candidate_2,សាខា/ Store : REACHTHEANY,,unmatched_candidate
+receipt_75,,candidate_3,PICKUP មុខទំនិញ តម្លៃ Uji Matcha Latte M 25% Less Ice Golden Bubble Matcha Lover OFF,,unmatched_candidate
+receipt_75,,candidate_4,"៛7,400",,unmatched_candidate
+receipt_75,,candidate_5,Card-OL),,unmatched_candidate
+receipt_75,,candidate_6,"លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed internet,",,unmatched_candidate
+receipt_76,Wintermelon Green,candidate_3,ប្រភេទកម្មង់ / Ordei Type : Mobile PICKUP មុខទំនិញ តម្លៃ Wintermelon Green Milk Tea Special Cup M 25% Normal lce Brown Sugai Chew Chew Green Milk Tea M 0%Normal Ice Grass Jelly M 25% Less loe Brown Sugar Chew,0.9143,matched
+receipt_76,Wintermelon Green Milk Tea Special Cup M. 25%. Normal Ice,,,,missed_reference
+receipt_76,Brown Sugar Chew Chew,,,,missed_reference
+receipt_76,Green Milk Tea M. 0%. Normal Ice Grass Jelly,,,,missed_reference
+receipt_76,Milk Tea Special Cup M. 25%. Less Ice,,,,missed_reference
+receipt_76,Brown Sugar Chew Chew,,,,missed_reference
+receipt_76,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :Lអ01-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្តម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_76,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_76,,candidate_4,Card-OL),,unmatched_candidate
+receipt_76,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_77,Yakult Green Tea L. 25%. Normal Ice,candidate_4,Yakult Green Tea L 25% Normal Ice,1.0,matched
+receipt_77,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ិ អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_77,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_77,,candidate_3,PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_77,,candidate_5,"៛14,800",,unmatched_candidate
+receipt_77,,candidate_6,PAY-OL),,unmatched_candidate
+receipt_77,,candidate_7,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_78,Oolong Milk Tea L .25%. Less Ice,candidate_4,Oolong Milk Tea L 25% Less Ice,1.0,matched
+receipt_78,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_78,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_78,,candidate_3,PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_78,,candidate_5,ប្រាក់ទទួល / Arnount Received (KOI Card-OL),,unmatched_candidate
+receipt_78,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_79,Milk Tea S. 25%. Normal Ice,candidate_4,Milk Tea S25% Normal Ice,1.0,matched
+receipt_79,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_79,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_79,,candidate_3,PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_79,,candidate_5,Card-OL),,unmatched_candidate
+receipt_79,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_80,Wintermelon Green,candidate_3,PICKUP មុខទំនិញ តម្លៃ Ovaltine M 70%Normal lce Jumbo Redeem -9 pts Wintermelon Grean Milk Tea Special Cup M 70% Normal Ice Brown Sugar Chew Chew,0.8571,matched
+receipt_80,Ovaltine M. 70%. Normal Ice,,,,missed_reference
+receipt_80,Jumbo,,,,missed_reference
+receipt_80,Milk Tea Special Cup M. 70%. Normal Ice,,,,missed_reference
+receipt_80,Brown Sugar Chew Chew,,,,missed_reference
+receipt_80,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016319 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្តម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_80,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_80,,candidate_4,ពិន្ទុ / Point Recemption -18 pts,,unmatched_candidate
+receipt_80,,candidate_5,Card-OL),,unmatched_candidate
+receipt_80,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_81,Honey Milk Tea M. 25% Honey Less Ice,candidate_4,Honey Milk Tea M 25% Honey• Less Ice,1.0,matched
+receipt_81,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាការលេខ ៣០៣១ ផ្លូរ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_81,,candidate_2,សាខា/ Store : REACHTHEANY,,unmatched_candidate
+receipt_81,,candidate_3,: 27/11/2026 15:35 PM : Afternoon : RTN0090744 : Mobile PICKUP មុខទំទិញ,,unmatched_candidate
+receipt_81,,candidate_5,Card-OL),,unmatched_candidate
+receipt_81,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_82,Coconut Jelly,candidate_3,: 27/11/2026 15:58 PM : Afternoon : RTN0090749 : Mobile PICKUP មុខទំនិញ តម្លៃ Honey Green Milk Tea $ •50% Honey Less Ice Konjac Ball More Topping Coconut Jelly Allowance,0.8889,matched
+receipt_82,Honey Green Milk Tea S. 50% Honey. Less Ice. Konjac Ball. More Topping,,,,missed_reference
+receipt_82,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អប ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ O87872151,,unmatched_candidate
+receipt_82,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_82,,candidate_4,Card-OL),,unmatched_candidate
+receipt_82,,candidate_5,"លេខ,ង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet",,unmatched_candidate
+receipt_83,Uji Matcha Macchiato L. 100%. Normal Ice Matcha Lover 50%,candidate_4,Uji Matcha Macchiato L 100% Normal Ice Matcha Lover OFF,0.9438,matched
+receipt_83,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_83,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_83,,candidate_3,PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_83,,candidate_5,ប្រាក់ទទួល / Amcunt Received (KO Card-OL),,unmatched_candidate
+receipt_83,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_84,Jumbo Milk Tea S. 25%. Normal Ice. Normal Topping,,,,missed_reference
+receipt_84,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្តម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_84,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_84,,candidate_3,: 27/11/2026 15:27 PM : Afternoon :RTN0090740 : Mobile PICKUP មុខទំនិញ តម្លៃ Jumbo Milk Tea S 25%Normal Ice Normal Topping,,unmatched_candidate
+receipt_84,,candidate_4,ប្រាក់ទទួល / Amourt Received (KOI Card-OL),,unmatched_candidate
+receipt_84,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_85,Matcha Lover 50%,candidate_4,Uji Marcha Macchiato M 25% More Ice Matcha Lover OFF,1.0,matched
+receipt_85,Uji Matcha Macchiato M. 25%. More Ice,,,,missed_reference
+receipt_85,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្តម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_85,,candidate_2,សាខា / Stora : REACHTHEANY,,unmatched_candidate
+receipt_85,,candidate_3,PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_85,,candidate_5,Card-OL),,unmatched_candidate
+receipt_85,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_87,Passion Macchiato S. 70%. Normal Ice,,,,missed_reference
+receipt_87,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ធ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_87,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_87,,candidate_3,: 27/11/2026 18:26 PM : Afternoon : RTN0090810 : DineIn WALK-IN មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_87,,candidate_4,Passion Macchiato,,unmatched_candidate
+receipt_87,,candidate_5,70% Normal Ice,,unmatched_candidate
+receipt_87,,candidate_6,(Phillip),,unmatched_candidate
+receipt_87,,candidate_7,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_88,Green Tea Macchiato S. 0%. No Ice,candidate_3,: 27/11/2026 19:10 PM : Afternoon : RTN0090823 : Mobile PICKUP មុខទំនិញ តម្លៃ Green Tea Macchiato $ 0%No Ice Redeem -6 pts,0.8182,matched
+receipt_88,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_88,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_88,,candidate_4,ពិន្ទុ / Point Redemption,,unmatched_candidate
+receipt_88,,candidate_5,-6 pts,,unmatched_candidate
+receipt_88,,candidate_6,Card-OL),,unmatched_candidate
+receipt_88,,candidate_7,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_89,Brown Sugar Chew Chew,candidate_4,Wintermelon Milk Tea Special Cup M50%No Ice Brown Sugar Chew Chew,0.8,matched
+receipt_89,Wintermelon Milk Tea Special Cup M. 50%. No Ice,,,,missed_reference
+receipt_89,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_89,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_89,,candidate_3,: 27/11/2026 18:38 PM : Afternoon : RTN0090816 : Mobile PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_89,,candidate_5,Card-OL),,unmatched_candidate
+receipt_89,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_90,Wintermelon Milk Tea Special Cup M. 25%. Normal Ice,candidate_4,Wintermelon Milk Tea Special Cup M 25% Norma Ice Brown Sugar Chew Chew,0.8041,matched
+receipt_90,Brown Sugar Chew Chew,,,,missed_reference
+receipt_90,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_90,,candidate_2,សាខា/ Store : REACHTHEANY,,unmatched_candidate
+receipt_90,,candidate_3,PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_90,,candidate_5,Card-OL),,unmatched_candidate
+receipt_90,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet.,,unmatched_candidate
+receipt_91,Wintermelon Green Tea Special Cup M. 50%. Normal Ice,candidate_4,Wintermelon Green Tea Special Cup M 50%Normal Ice,1.0,matched
+receipt_91,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_91,,candidate_2,សាខា/ Store : REACHTHEANY,,unmatched_candidate
+receipt_91,,candidate_3,: 27/11/2026 18:20 PM : Afternoon : RTN0090807 : Mobile PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_91,,candidate_5,Card-OL),,unmatched_candidate
+receipt_91,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_92,Uji Matcha Latte S. 50%. Less Ice,candidate_4,Uji Matcha Latte $50% ess Ice Allowance,0.8,matched
+receipt_92,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្តម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_92,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_92,,candidate_3,: Afternoon : RTN0090803 PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_92,,candidate_5,Carc-OL),,unmatched_candidate
+receipt_92,,candidate_6,/Exchar ge Rate $1 = KHR,,unmatched_candidate
+receipt_92,,candidate_7,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_93,Wintermelon Milk Tea Special Cup M. 25%. Normal Ice,,,,missed_reference
+receipt_93,Brown Sugar Chew Chew Birthday,,,,missed_reference
+receipt_93,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_93,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_93,,candidate_3,: 27/11/2026 17:54 PM : Afternoon RTN0090798 : Mobile PICKUP មុខទំនិញ តម្លៃ Wintermelon Milk Tea Special Cup M 25% Normal ice Brown Sugar Chew Chew Birthday,,unmatched_candidate
+receipt_93,,candidate_4,Card-OL),,unmatched_candidate
+receipt_93,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_94,Brown Sugar Chew Chew,candidate_3,: Afternoon :RTN0090791 : Mobile PICKUP មុខទំនិញ តម្លៃ Wintermelon Milk Tea Special Cup M70%No Ice Brown Sugar Chew Chew,0.8,matched
+receipt_94,Wintermelon Milk Tea Special Cup M. 70%. No Ice,,,,missed_reference
+receipt_94,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្តម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_94,,candidate_2,សាខា/ Store : REACHTHEANY,,unmatched_candidate
+receipt_94,,candidate_4,Card-OL),,unmatched_candidate
+receipt_94,,candidate_5,លេខរង់ចាំ/TICKET Erjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_96,Jasmine Green Tea L. 25%. More Ice,candidate_4,Jasmine Green Tea L 25%More Ice,1.0,matched
+receipt_96,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) : L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_96,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_96,,candidate_3,: Afternoor :RTN0090772 : Mobile PICKUP មុខទំនិញ តម្លៃ,,unmatched_candidate
+receipt_96,,candidate_5,Caro-OL),,unmatched_candidate
+receipt_96,,candidate_6,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_97,Uji Matcha Latte M. 70%. Less Ice Matcha Lover 50%,,,,missed_reference
+receipt_97,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្គេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_97,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_97,,candidate_3,PICKUP មុខទំនិញ តម្លៃ Uji Matcha Latte M70%Less Ice Matcha Lover OFF,,unmatched_candidate
+receipt_97,,candidate_4,Card-OL),,unmatched_candidate
+receipt_97,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_98,Brown Sugar Chew Chew,candidate_3,ប្រភេទកម្មង់ / Oraer Type : 27/11/2026 17:18 PM : Afternoon : RTN0090778 : Mobile PICKUP មុខទំនិញ តម្លៃ Wintermelon Green Milk Tea Special Cup M •25% Normal Ice Brown Sugar Chew Chew Wintermelon Milk Tea Special Cup M 50% Normal,0.8,matched
+receipt_98,Wintermelon Green Milk Tea Special Cup M. 25%. Normal Ice,,,,missed_reference
+receipt_98,Brown Sugar Chew Chew,,,,missed_reference
+receipt_98,Wintermelon Milk Tea Special Cup M.50%. Normal Ice,,,,missed_reference
+receipt_98,,candidate_1,KOI The ការ៉ាណាក កយ កាហ្វេ ភីធីអ៊ី អិលធីឌី លេខអត្តសញ្ញាណកម្ម (VATTIN) :-001-104016310 #អាគារលេខ ៣០៣១ ផ្លូវ ២០០៤ ភូមិត្រពាំងឈូក សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ,,unmatched_candidate
+receipt_98,,candidate_2,សាខា / Store : REACHTHEANY,,unmatched_candidate
+receipt_98,,candidate_4,Card-OL),,unmatched_candidate
+receipt_98,,candidate_5,លេខរង់ចាំ/TICKET Enjoy 300MB Fast Speed Internet,,unmatched_candidate
+receipt_100,COFFEE CREAM (គ្រីមអំបិល) Sugar Level: 50%,candidate_4,LATTE DRINK TYPE: ICE Sugar Level. 08: COFFEE CREAM (គ្រីមអំបិល) Sugar Level:,0.7778,matched
+receipt_100,LATTE DRINK TYPE: ICE Sugar Level: 0%,,,,missed_reference
+receipt_100,,candidate_1,Get Coffee Toul Kork ORDER #,,unmatched_candidate
+receipt_100,,candidate_2,12/3/2026 09:20 AM Regisier / ម៉ាស៊ីនគិតល្យៈ POS-TK #2,,unmatched_candidate
+receipt_100,,candidate_3,Order No. / លេខបញ្ជាទិញៈ POS1000000027-0050 Served by / បម្រើដោយៈ Morning Shift TK Dine type / ប្រភេទៈ Takeaway មុខទំនិញ / ITEMS,,unmatched_candidate
+receipt_100,,candidate_5,SUMMARY,,unmatched_candidate
+receipt_100,,candidate_6,ប្រាក់ទទួល,,unmatched_candidate
+receipt_100,,candidate_7,ប្រាក់ត្រឡប់,,unmatched_candidate
+receipt_100,,candidate_8,"2.75 USD 11,000 KHR O KHR O USD Rate: 1 USD =",,unmatched_candidate

@@ -1,0 +1,29 @@
+[
+  {
+    "threshold": 0.75,
+    "TP": 22,
+    "FP": 79,
+    "FN": 180,
+    "precision": 21.78,
+    "recall": 10.89,
+    "f1": 14.52
+  },
+  {
+    "threshold": 0.85,
+    "TP": 11,
+    "FP": 90,
+    "FN": 191,
+    "precision": 10.89,
+    "recall": 5.45,
+    "f1": 7.26
+  },
+  {
+    "threshold": 0.9,
+    "TP": 7,
+    "FP": 94,
+    "FN": 195,
+    "precision": 6.93,
+    "recall": 3.47,
+    "f1": 4.62
+  }
+]

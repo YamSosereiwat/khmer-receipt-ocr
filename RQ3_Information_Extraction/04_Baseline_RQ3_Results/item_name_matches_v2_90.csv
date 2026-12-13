@@ -1,0 +1,487 @@
+﻿receipt_id,reference_item_name,candidate_id,candidate_text,similarity,status
+receipt_1,Iced Thnol Coffee,,,,missed_reference
+receipt_1,Green Milk Tea WN,,,,missed_reference
+receipt_2,"ទឹកដោះSo Natural Daily Milk 
+Full Cream ខៀវ 1L So Natural Daily Milk Full
+Cream 1L 1x12",candidate_5,"ទឹកពោះគោ80 Natural Daily Milk
+Full Cream ដៀវ! L So Natural
+Daily Milk Full Cream 1L 1x12",0.9231,matched
+receipt_2,"សាប៊ូទឺកOraកុលាប3l Ora Kolab 
+3l",,,,missed_reference
+receipt_2,សាប៊ូដុសខ្លួនShokubutsu Clean Fresh Orange 900ml,,,,missed_reference
+receipt_2,"សាប៊ូកក់សក់ហេដអេនស៊ូលឌីពណ៌ឈុូក
+720ml head&shoulders anti-dandruff shampoo smooth&silky 720ml",,,,missed_reference
+receipt_2,"ទឺកអប់ម្លិះដបតូច 8ml Ahsan
+Perfumes Altar Full 8ml",,,,missed_reference
+receipt_2,ថង់ 200R,,,,missed_reference
+receipt_2,,candidate_1,យំ SHiLoH IR,,unmatched_candidate
+receipt_2,,candidate_2,សាប៊ូទឹក@|ខកុពប 3! | RAN 5 800 “8 80,,unmatched_candidate
+receipt_2,,candidate_3,"សារ៊ូដុសងន$|0[«(|០‹!@យ Clean 1 Pon,
+u ស",,unmatched_candidate
+receipt_2,,candidate_4,"anfinfciftnamsaLEdoNn 1
+(យក 720៧ head&shouiders .
+anti-dandruff shampoo
+smoothé&silky?720ml",,unmatched_candidate
+receipt_2,,candidate_6,"GRIDCHURG onl Ahsan
+Perfumes Attar Full 8m He
+g ចង់ 200R “",,unmatched_candidate
+receipt_4,Orange Jasmine TeaL,,,,missed_reference
+receipt_4,,candidate_1,"Orange Jasmine Teal 1 2.5 - 2.
+្ក ស",,unmatched_candidate
+receipt_5,តុក្តតា 16cm,,,,missed_reference
+receipt_5,Keychain2000,,,,missed_reference
+receipt_5,ដង្កៀប2500,,,,missed_reference
+receipt_5,,candidate_1,"HOSIBCED Sangkal Tuak Lak 1
+Khao Tout (សាង Phnom Peay
+Tei O66 870 1824",,unmatched_candidate
+receipt_6,ទឹកដោះគោNatural1734,,,,missed_reference
+receipt_6,នំប័ុងសាំងវិចគៀបប៊័រ(ក្រែម),,,,missed_reference
+receipt_6,សំឡីអនាម័យសូត្រនារី155mm0018,,,,missed_reference
+receipt_6,,candidate_1,"ដោះគោន0 | ដប
+សុគយេទ1 734",,unmatched_candidate
+receipt_6,,candidate_2,"ន័ប៉័ងសាងវិចគៀបប៊ី( 1 ប្រអប់
+ក្រែម)",,unmatched_candidate
+receipt_6,,candidate_3,"ស័ទ្បីអនាម័យសូត្រនារំ | កញ្ចប់
+155mm 0018 ស ily Ee
+សរប ស 19,50000%
+សរបរម a 19,80000៖
+ងំ $488 .
+fi BS =: + Re + 5.
+(| យរ | សក់ ព សល់",,unmatched_candidate
+receipt_6,,candidate_4,"Pros | , | ,-( Prices
+10000.00 រ 10000 00 §
+6500.00៖ 6500.00 §
+3000.00§ 3000.00 ៖
+ows",,unmatched_candidate
+receipt_7,ផ្ទេរទឹកអប់,,,,missed_reference
+receipt_7,កាបូបស្ពាយ345,,,,missed_reference
+receipt_7,ដែកចាប់រោមភ្នែក1800,,,,missed_reference
+receipt_7,រោមភ្នែក3900,,,,missed_reference
+receipt_7,,candidate_1,UG NII345 1 345 = 3.45,,unmatched_candidate
+receipt_7,,candidate_2,ITNT 1800 1 0.45 - ០ 45,,unmatched_candidate
+receipt_7,,candidate_3,"រោបភ្នែក3900 8 0.98
+« =» PRR = - =» + =» --- - -. = -- - = --- = = -
+terns Purchase : 4 4 (០ : 4)",,unmatched_candidate
+receipt_8,រូបតាំងL,,,,missed_reference
+receipt_8,ម៉ាស៊ីនក្រឡុក,,,,missed_reference
+receipt_8,,candidate_1,"៖ ងូ ក . a ស ស ង
+យ =
+ខ ៩
+់? =
+SE
+យ =
+PP. YE,
+% in
+HH
+មាង
+[ង ប
+យ: el i ed ie A",,unmatched_candidate
+receipt_9,ក្លៀកMissតូច0688,,,,missed_reference
+receipt_10,Ice Latte/កាហ្វេឡាតេទឹកក,,,,missed_reference
+receipt_10,Hot Latte/កាហ្វេឡាតេក្តៅ,,,,missed_reference
+receipt_10,SMF-Square Muffin Pandan,,,,missed_reference
+receipt_10,Cashew Nut With Skin,,,,missed_reference
+receipt_10,Lotus Seed (S),,,,missed_reference
+receipt_10,NIE  COCONUT & CHOCOLATE 300g,,,,missed_reference
+receipt_10,,candidate_1,"Iced Latte / Lag + 1 baillennn 3200
+ឡានី / Lag TB
+-- ស្កា 100%",,unmatched_candidate
+receipt_10,,candidate_2,"Hot Latte / Lag
+niu gitolnt / Lag
+- ស្កា 100%",,unmatched_candidate
+receipt_12,"Ice Thnol Coffee
+L.No Sweet.
+Normal Ice",,,,missed_reference
+receipt_12,"Ice Matcha Latte
+M.Less Sweet.
+Normal Ice",,,,missed_reference
+receipt_12,"Green Milk Tea
+L.Normal Ice",,,,missed_reference
+receipt_13,នំប័ុងសាច់,candidate_1,"នំប៉ុងសាច់
+-------” PP-P
+Ee  —_—_ iF
+សរុប (8) |
+LISA (0%) (5)
+SHIA ($) 10%
+សរុបរួមអាករ ($)
+សរុបរួមអាករ (រ)
+Wi-Fi: 80608. oa | ps W",0.9,matched
+receipt_14,ខគោ,,,,missed_reference
+receipt_14,+មីកញ្ចប់,,,,missed_reference
+receipt_15,"កាហ្វេឡាតេក្តៅ ផ្អែម 
++25%",,,,missed_reference
+receipt_15,"កាហ្វេឡាតេ 
++ផ្អែម50%",,,,missed_reference
+receipt_15,បាយមាន់ចៀន,,,,missed_reference
+receipt_15,បាយមាន់ហៃណាំ,,,,missed_reference
+receipt_15,,candidate_1,+ (jy 25% 1 0 - 0,,unmatched_candidate
+receipt_15,,candidate_2,កាហ្វេឡាតេ 2 3 3% 4.,,unmatched_candidate
+receipt_15,,candidate_3,+ ផ្អែម 50% 2. ប +,,unmatched_candidate
+receipt_15,,candidate_4,ពាយមាន់ធៀន | 4 30»,,unmatched_candidate
+receipt_15,,candidate_5,"បាយមាន់ហែណាំ 2 45 30%
+— id
+សរុប ($)
+use (0%) ($)
+NGHIAT ($) 10%
+សរុបរួមអាករ ($)
+ii fil a",,unmatched_candidate
+receipt_16,គុយទាវ,,,,missed_reference
+receipt_16,+គុយទាវប្រហិតសាច់គោលាយសាច់គោ ហើយមួយធម្មតាមួយទៀតអត់យកជីនិងសណ្តែកបណ្តុះ,,,,missed_reference
+receipt_16,,candidate_1,គយ យ ០,,unmatched_candidate
+receipt_16,,candidate_2,"+ កុយទាវប្រហិតសាច់តោ 24 4 20% 6.4
+លណាយសាច់គោ ហើយមួយ
+ធម្មតាមួយទៀតអត់យកជី
+និងសណ្តែកបណ្តុះ
+សរុប ($)
+បញ្ចុះតម្លៃ (0%) ($)
+GH ($) 10%
+សរុបរួមអាកវ ($)
+សវុបរួមអាករ (រ)
+Name: 1065520261 026094527, B",,unmatched_candidate
+receipt_17,បបរសត្រីងៀតពងទាប្រៃ,,,,missed_reference
+receipt_17,,candidate_1,"បឃរសគ្រីងៀត៣ងជាប្រៃ 1 2 - 2
+សុប ($) ញ $2
+បញ្ចះតម្លៃ (0%) ($) - $0
+OSHA ($) 10% $0.00
+សរុបរួមអាករ ($) $2
+សរុបរូបអាករ (រ) ក រ 8,200
+Wi-Fi: PSC608-floor1 | Password: psc608@608
+អត្រាប្តូរប្រាក់ :1$ = 4,100 រ
+HHI ON!
+សមុ Remain :",,unmatched_candidate
+receipt_19,,candidate_1,ឃម៌ចាហ៊ុហ 2 ce 2,,unmatched_candidate
+receipt_19,,candidate_2,:ាក្តៅឋាន់អត់យកហ៊័រ 1 6 30% 4.2,,unmatched_candidate
+receipt_19,,candidate_3,+ សាច់មាន់ 1 0 - 0,,unmatched_candidate
+receipt_19,,candidate_4,សម្លរ្រហើរនំពាំង 1 55 30% 88s,,unmatched_candidate
+receipt_19,,candidate_5,+ {fin 1 0 -- 0,,unmatched_candidate
+receipt_19,,candidate_6,"០៣យសមួយឆ្នាំង (៤ Em 1.25
+សរុប (8) ties
+ឋញ្ចុះពម្លែ (0%) ($) $3.45
+ognm@®0%
+សរុបរួមអាករ ($)
+សរុបរួបអាករ (រ)
+Wi-Fi: PSC608-floord | Password: $0608@( 08
+អត្រាប្តូរប្រាក់ :1$ = 4,100 រ =
+សូមអរគុណ!",,unmatched_candidate
+receipt_20,បាយឆា,,,,missed_reference
+receipt_20,+បាយឆាសាច់គោឆ្នាំងដី,,,,missed_reference
+receipt_20,ឌុបសាច់ ទឹកស៊ុបយកគ្រឿងក្នុង,,,,missed_reference
+receipt_20,បាយសាច់ជ្រូកចៀន យកសាច់ជាប់ខ្លាញ់ បាយតិច,,,,missed_reference
+receipt_20,នំបញ្ចុកក្តាម ដាក់បន្លែចូល,,,,missed_reference
+receipt_20,"កាហ្វេ ភី អែល ស៊ី 608 
++ផ្អែម 75%",,,,missed_reference
+receipt_20,បាយឆ្អឹងជំនីជ្រូក,,,,missed_reference
+receipt_20,,candidate_1,OWA ន ០,,unmatched_candidate
+receipt_20,,candidate_2,+ បាយឆាសាច់តោឆ្នាំងដី 1 45 40% 2.7,,unmatched_candidate
+receipt_20,,candidate_3,"guant di Er - 1
+ស៊ុបយកគឿងក្នុង",,unmatched_candidate
+receipt_20,,candidate_4,"បាយសាប់ប្រូកជៀន , 1 3 don  1.8
+យកសាបច់ជាប់ខ្លាញ់ បាយ",,unmatched_candidate
+receipt_20,,candidate_5,"ដំបញ្ចកកាបដាក់បន្លែ 1 458 40% 2.7
+ជុល",,unmatched_candidate
+receipt_20,,candidate_6,"កាហ្វេភីអ៊ែសស៊ី608 1 , 3 40%",,unmatched_candidate
+receipt_20,,candidate_7,+ ផ្អែម75% 1 0 -,,unmatched_candidate
+receipt_20,,candidate_8,"បាយឆ្អ័ងជំនីជ្រូក 1 35 40%
+សរុប ($) | $ 19.5 /
+បញ្ចះតម្លៃ (0%) ($) ម្ន 874
+_ពន្ធអាក| ($) )0 $0.00
+សរុបរួមអាករ ($) $12.9
+សរុបរួមអាករ (រ) :  រ49,610
+Wi-Fi: PSC608-floor1 | Password: 6060 @608
+អត្រាប្តូរប្រាក់ :1$ = 4,10
+Name: 1065520261026101605, ម៩",,unmatched_candidate
+receipt_21,នំប័ុងផាកឡូវ,,,,missed_reference
+receipt_21,,candidate_1,"ដំប៉័ងផាកឡ្បរ 1 - 1.75
+Tera ($) Co $1.75
+បញ្ចុះតម្លៃ (0%) (9) $0
+Agni ($) 10% $ 0.00
+សរុបរួមអាករ ($) $ 1.75
+សរុបរួមអាករ (រ) - រ 7,175
+Wi-Fi: PSC608-floor1 | Password: psc608@608
+អត្រាប្តូរប្រាក់ :1$ = 4,100 រ |
+សូមអរគុណ!",,unmatched_candidate
+receipt_23,"Milk Tea 
+M.70%.Normal",,,,missed_reference
+receipt_23,"Ice.Golden Bubble
+Aloe Vera",,,,missed_reference
+receipt_24,,candidate_1,"giant នឹកស៊ុបយកគឿៀង 1 1 - 1
+ក្នុង PY 3",,unmatched_candidate
+receipt_24,,candidate_2,"បាយសាច់ជ្រូកបឿន បក oN 1"" 3 dom 1.8
+សាច់ជាប់ខ្លាញ់ បាយតិចប៊ិកូ",,unmatched_candidate
+receipt_24,,candidate_3,នំបញ្ចុកក្តាម ដាក់បន្លែចូល្វ( = 4.6 40% 27,,unmatched_candidate
+receipt_24,,candidate_4,"កាហ្វេ ភី អែស ស៊ី 608 1 3 40» 1.8
++ ផ្អែប 75% Ad ញយ ។ 0 - 0
+Wi-Fi: PSCB08-floor 1 | Password: psc608@60
+អត្រាប្តូរប្រាក់ :1$ = 4,100 រ |
+សូមអរគុណ!
+Rem",,unmatched_candidate
+receipt_25,Elegant,,,,missed_reference
+receipt_26,Honey Lemon,candidate_1,"Honey lemon 1 2.
+as A SA a A I. eld Mb =” dint i & Ta Sr’ A EH EH",0.9091,matched
+receipt_27,KHM03 Black (S),,,,missed_reference
+receipt_29,"Milk Tea
+S.70%.Normal",,,,missed_reference
+receipt_29,"Ice.Golden Bubble
+Aloe Vera
+Birthday",,,,missed_reference
+receipt_29,,candidate_1,"+ Golder Bubble
+Aloe Vera
+Bij thday",,unmatched_candidate
+receipt_31,ទឹកដោះគោឡើងទំងន់,,,,missed_reference
+receipt_31,,candidate_1,រ ភួមិទ្រងមាន់ សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ ភ្នំពេញ,,unmatched_candidate
+receipt_32,រាយម៉ាសmiss0497,,,,missed_reference
+receipt_32,COSY80-2g,,,,missed_reference
+receipt_32,ទឹកដោះគោSo Natural1734,,,,missed_reference
+receipt_32,ទឹកដោះគោINIMILK7115,,,,missed_reference
+receipt_32,មីmidas2383,,,,missed_reference
+receipt_32,នំប័ុងសាំងវិចគៀបប័រ(ក្រែម),,,,missed_reference
+receipt_32,សាប៊ូបោកទឹកOra164,,,,missed_reference
+receipt_32,,candidate_1,រាយម៉ាណា|860497 21g: 8000.00 ៖ 6000.00 ៖,,unmatched_candidate
+receipt_32,,candidate_2,COSY80-2g 1កញ្ចប់ 250000% 2600.00៖,,unmatched_candidate
+receipt_32,,candidate_3,"ដោ៖គោរ6០ 1ដប 10000.00 ៖ 10000.00 ៖
+Natural 734",,unmatched_candidate
+receipt_32,,candidate_4,TISIMINDOMILKTY 1 9000.00 ៖ 9000.00 ៖,,unmatched_candidate
+receipt_32,,candidate_5,#midas2383 1កញ្ចប់ 1000.00 1000.00 #,,unmatched_candidate
+receipt_32,,candidate_6,"នំប៉ុងសាំងវិធគៀបប័រ ran 6500008 6500.00
+ក្រែម)",,unmatched_candidate
+receipt_32,,candidate_7,"សាប៊ូបោកទឹក0|91642 1 ដប 20000.00 ៖ 20000.00 ៖
+សរ = ៗ 55,000.00 ទំ
+SELIG fo Cl 2007
+លរដ្ឋ. td hat -.-----៖ $5,000,00 ( .
+WINGERS... - - -- -- - - - - -- - 5 = - -- - - - - - - - - 0.008
+Se A យ 55000¢
+EOL ll 0009
+បាក់អាប់ 0.00 ៖",,unmatched_candidate
+receipt_32,,candidate_8,"w
+AIC RID AN AD]
+សូមដ្ទៀងដ្នាត់ឥវ៉ាន់ឲ្យបានគ្រប់ធំនួន gma mma
+nth fine gig angie
+ទំគិពាទិពាហើយអ៊នអាធពូរយកលុយរិញបានទេ ។",,unmatched_candidate
+receipt_33,Iced Thnol Coffee,,,,missed_reference
+receipt_33,Green Milk Tea WN,,,,missed_reference
+receipt_34,ប្រេងឆាផ្កាឈូករ័ត្ន Sunpark 1L Sunpark Sunflower Oil 1L,,,,missed_reference
+receipt_34,ទឹកដោះគោឈូក So Natural Daily Milk 1L So Natural Daily Milk 1L 1x12,,,,missed_reference
+receipt_34,យ៉ាអួ Angkor Milk រសជាតិផ្លែស្តប៊ឺរី 100g ANGKORMILK STRAWBERRY YOGURT,,,,missed_reference
+receipt_34,ថង់ 200R,,,,missed_reference
+receipt_34,,candidate_1,"hm mnyrinSunparkL 1 3 600 360 |
+Sunpark Sunfiower Oil 1L",,unmatched_candidate
+receipt_34,,candidate_2,"ទឹក|ដោះគោយូក So Nawwal Daily 1 22900 2 50
+Milk 1L So Natural Daily Milk 1L _-
+1x12",,unmatched_candidate
+receipt_34,,candidate_3,"UhtANGKORMILKIIMEIRAT 4 0320 1.40
+{ii 100g ANGKORMILK :
+STRAWBERRY YOGHURT",,unmatched_candidate
+receipt_34,,candidate_4,OH 200R 1 0.050,,unmatched_candidate
+receipt_35,ដងកោររោម 3020L/144,,,,missed_reference
+receipt_35,ច្រាស់ដុះធ្មេញ,,,,missed_reference
+receipt_35,ក្ដារខៀន 10inch,,,,missed_reference
+receipt_35,ឈុតដេកយប់05,,,,missed_reference
+receipt_35,,candidate_1,SHIMINY3020L/144 1 5000 0% 5000,,unmatched_candidate
+receipt_35,,candidate_2,"IMATE 1G) 1 2,500 0% 2,500",,unmatched_candidate
+receipt_35,,candidate_3,"M118] 810inch 2 5000 0% - 10,000",,unmatched_candidate
+receipt_35,,candidate_4,"ឈុតដេកយប់05 1  10,000 0% 10,000
+rod យ សរុបរងទ៕៤ឯ២០@ : 27,500¢",,unmatched_candidate
+receipt_36,Guru TB Whitening Soft,,,,missed_reference
+receipt_36,Anchor TP Whiten&Protect 16,,,,missed_reference
+receipt_36,OrganicC Shamp Dry Nouri40,,,,missed_reference
+receipt_36,OrganicC Cond Dry Nouri 400,,,,missed_reference
+receipt_37,Iced Thnol Coffee L. No Sweet. Normal Ice,,,,missed_reference
+receipt_37,Iced Matcha Latte M. Less Sweet. Normal Ice,,,,missed_reference
+receipt_37,Green Milk Tea L. Normal Ice,,,,missed_reference
+receipt_39,តុំយុំា,,,,missed_reference
+receipt_39,,candidate_1,fer_dwén( តុំយ៉ាំ) 2 375 000 7.50,,unmatched_candidate
+receipt_40,Polkadot Bow -37- SKY BLUE- MARY JANE,,,,missed_reference
+receipt_42,រូបបិតជញ្ជាំង29,candidate_1,រូបបិតជញ្ជាំង29,1.0,matched
+receipt_42,ដែកកៀបច្រមុះ,candidate_2,"ដែកកៀប[្រាមុះ
+សរុប Sub-Tota |",0.9167,matched
+receipt_42,,candidate_3,"bith by HangPopok Cloud POS
+អគិថិជនលក់រាយ",,unmatched_candidate
+receipt_43,Khmer fresh noodle with samlor pro haer,candidate_4,"Khmer fresh noodle with 1 2.5 - 25
+samlor pro haer",0.9296,matched
+receipt_43,Pho,,,,missed_reference
+receipt_43,Namya Khmer Fresh Noodle,,,,missed_reference
+receipt_43,Matcha Cream Egg +100%,,,,missed_reference
+receipt_43,Khmer fresh noodle with chicken curry,,,,missed_reference
+receipt_43,,candidate_1,"Pho J. 1 45 120% 3,",,unmatched_candidate
+receipt_43,,candidate_2,"Namya Khmer Fresh 182.5 - 25
+Noodle",,unmatched_candidate
+receipt_43,,candidate_3,Matcha Cream Egg 1 35 20% 28,,unmatched_candidate
+receipt_43,,candidate_5,"Khmer fresh noodle with 1 4 20% 3.2
+chicken curry
+សរុប (5) ក $ 14.6
+បញ្ចុះតម្លៃ (0%) ($) ; $24
+AHA ($) 10% : $0.00
+សរុបរួមអាករ ($) ; $14.6
+សរុបរួមអាករ (រ) រ 59,860
+WI-FI: ២80608-00|1 | Password: psc608@608",,unmatched_candidate
+receipt_44,Iced Thnol Coffee L. No Sweet. Normal Ice,,,,missed_reference
+receipt_44,Iced Latte L. No Sweet. Normal Sweet,,,,missed_reference
+receipt_44,Matcha Cream M. Normal Sweet. Normal Ice,,,,missed_reference
+receipt_45,Ovaltine M. Normal Ice. 70%,,,,missed_reference
+receipt_45,Golden Bubble,,,,missed_reference
+receipt_45,,candidate_1,ganas oop Oe’,,unmatched_candidate
+receipt_45,,candidate_2,"ខល្ទសែនសុខ nade a
+រា",,unmatched_candidate
+receipt_45,,candidate_3,"រ /:2026 12:27 PH
+Be
+ៈ | 0054308
+der Type = Delivery
+WOWNOW",,unmatched_candidate
+receipt_46,5152511033BKXL-Men Long Sleeve T-shirt,,,,missed_reference
+receipt_46,5262610069BXL- Women Sports Pants,,,,missed_reference
+receipt_47,7758 BLACK LONGPANT,,,,missed_reference
+receipt_48,ភេសជ្ជះប៉ូវកម្លាំង,,,,missed_reference
+receipt_48,ទឹកពិសាវីតាល 1500ML,,,,missed_reference
+receipt_49,Iced Thnol Coffee GD L. No Sweet. Normal Ice,,,,missed_reference
+receipt_49,Green Milk Tea GD L. Ice Seperate,,,,missed_reference
+receipt_49,Iced Thnol Coffee GD L. No Sweet. Ice Seperate,,,,missed_reference
+receipt_50,Iced Thnol Coffee GD L. No Sweet. Normal Ice,,,,missed_reference
+receipt_50,Green Milk Tea GD L. Ice Seperate,,,,missed_reference
+receipt_51,ទឹកដោះគោផ្អែម,,,,missed_reference
+receipt_51,ភេសជ្ជះប៉ូវកម្លាំង,,,,missed_reference
+receipt_51,នំបំពងរសជាតិសូកូឡា,,,,missed_reference
+receipt_51,ទឹកកក,,,,missed_reference
+receipt_51,,candidate_1,អេហ៊ អាយ RAR GREER TIER,,unmatched_candidate
+receipt_52,Iced Thnol Coffee GD L. No Sweet. Normal Ice,,,,missed_reference
+receipt_52,Iced Thnol Coffee GD L. Normal Sweet. Normal Ice,,,,missed_reference
+receipt_52,Green Milk Tea GD L. Normal Ice,,,,missed_reference
+receipt_52,Green Milk Tea GD L. Normal Ice,,,,missed_reference
+receipt_52,Ice Latte GD L. Less Sweet. Ice Seperate,,,,missed_reference
+receipt_52,Ice Thnol Coffee GD L. Less Sweet. Ice Seperate,,,,missed_reference
+receipt_52,,candidate_1,"INVO16333:
+: Dineln",,unmatched_candidate
+receipt_53,SPORT BAG 55L ESSEN 4335746,,,,missed_reference
+receipt_54,ថង់ដាក់ឥវ៉ាន់-T-XL,,,,missed_reference
+receipt_54,ថង់សំរាមខ្មៅ46x6,,,,missed_reference
+receipt_54,ថង់សំរាម55x45CM,,,,missed_reference
+receipt_54,សំឡីអនាម័យលីប្រេស្ស,,,,missed_reference
+receipt_54,សំឡីអនាម័យ 20'S,,,,missed_reference
+receipt_54,ជែលក្លិនប៉ោមកម្ចាត់ក,,,,missed_reference
+receipt_55,ថ្មនាលិកា0326,,,,missed_reference
+receipt_55,ដោះគោ So Natural 1734,,,,missed_reference
+receipt_55,,candidate_1,ផ្មនាលិកា0326 1បន្ទះ 4500.00§ 4500.00,,unmatched_candidate
+receipt_55,,candidate_2,"ដោះគោន0 1ដប 10000.00 § 10000.00 ៖
+Natural1734
+on EE +. 14,500.00 ៖
+បតាះតជៃ We 0.00៖ |
+SHUT, TOL 1450000
+1បាកទទល....-...--------.----.----..-.---.-.-- 0.00$ _
+|បាក់អាប. .........oo 0.00§
+ge .--.-----------.-.-----........ . 0000 ៖",,unmatched_candidate
+receipt_56,Happy Family Set,,,,missed_reference
+receipt_56,Pan Pizza Seafood Cocktail (S),,,,missed_reference
+receipt_57,INDOMILK BANANA7146,,,,missed_reference
+receipt_57,ដោះគោ So Natural1734,,,,missed_reference
+receipt_57,មីហិរkoreano5641,,,,missed_reference
+receipt_57,សាប៊ូកក់សក់ហ្វីប៊ែល668,,,,missed_reference
+receipt_57,ហ្វូមMAMIZA,,,,missed_reference
+receipt_57,,candidate_1,"ដោះគោន0 1ដប 10000.00 ៖ 10000.00 រ
+ងឧហេឧ1734",,unmatched_candidate
+receipt_57,,candidate_2,#Hifkorenosed1 2 កញ្ចប់ 3500.00៖ 7000.00 រ,,unmatched_candidate
+receipt_57,,candidate_3,សាប៊ូកក់សក់ហ្វីប៊ែលៅ | ដរ 2500០០.០០ រ 25000.00 §,,unmatched_candidate
+receipt_57,,candidate_4,"i) HMAMIZA 1ប្រអប់ 14000.00 F  14000.00 §
+ume nt aa y 0.00 ៖
+សរបរម 65,000.00 ៖
+)បាក់ទទល 0.00%",,unmatched_candidate
+receipt_58,J003325-1,,,,missed_reference
+receipt_58,អាវ#997,,,,missed_reference
+receipt_59,ក្រែម Focallure,candidate_2,"ក្រែម Focallure 1. 5 - 5
+- --------វ---------------------------------------”",0.9032,matched
+receipt_59,Aita UV,,,,missed_reference
+receipt_59,,candidate_1,AitaUV 1 6 - 6,,unmatched_candidate
+receipt_60,ទឹកដោះគោឡេីងទំងន់,,,,missed_reference
+receipt_60,នំបំពង់រសជាតិសូកូឡា,,,,missed_reference
+receipt_61,វ៉ែនតា,,,,missed_reference
+receipt_61,ស្រោមជើងរូប Puppy,,,,missed_reference
+receipt_61,Stereo Headset,,,,missed_reference
+receipt_61,,candidate_1,usm,,unmatched_candidate
+receipt_61,,candidate_2,ja ninngPuppy,,unmatched_candidate
+receipt_61,,candidate_3,Stereo Headset 1 449 - 4 49,,unmatched_candidate
+receipt_63,38X48 WALL PICTURE,,,,missed_reference
+receipt_63,40*60FLOOR MAT,,,,missed_reference
+receipt_63,C-4 TIER SHOE RACK,,,,missed_reference
+receipt_63,ZX-57746 HOOK,,,,missed_reference
+receipt_63,63M-896 STORAGE BASKET 18X31X31CM,,,,missed_reference
+receipt_63,,candidate_1,"3647 ៕
+គុពេព។
+ប | | -០០",,unmatched_candidate
+receipt_64,Boxy Shirt ក្រណាត់ដៃវែង,,,,missed_reference
+receipt_64,Jeans,,,,missed_reference
+receipt_64,,candidate_1,"x KHR 24,000
+KHR 52,000
+KHR 52.000",,unmatched_candidate
+receipt_65,Ring Note Book A,,,,missed_reference
+receipt_66,ប្រដាប់ពុតរោមភ្នែក1500,,,,missed_reference
+receipt_66,រោមភ្នែក1600,,,,missed_reference
+receipt_66,ដែកដុសទុយោ,,,,missed_reference
+receipt_66,Primer TWG,,,,missed_reference
+receipt_66,សំឡីជូតមុខ,,,,missed_reference
+receipt_66,,candidate_1,i Gm 00 1 038 - 0.38,,unmatched_candidate
+receipt_66,,candidate_2,រោមវ្នែក1600 1 ola S- 04,,unmatched_candidate
+receipt_66,,candidate_3,ដែកជសឧយោ 025 © 0.25,,unmatched_candidate
+receipt_66,,candidate_4,"Primer TWG 1 0.285 - 0 22
+Ean - 2.48
+Iteins Furcha",,unmatched_candidate
+receipt_67,KOI Cafe M.0%.Normal Ice,,,,missed_reference
+receipt_69,Jumbo Milk Tea M. 70%. Normal Ice,,,,missed_reference
+receipt_70,Jumbo Milk Tea L. 50%. No ice,,,,missed_reference
+receipt_71,Golden Bubble Milk Tea S. 100%. Normal Ice,,,,missed_reference
+receipt_71,,candidate_1,"+ 100% + Norma
+Ice
+សរុបបបម al $2.00",,unmatched_candidate
+receipt_72,Jumbo Milk Tea S. 50%. No ice,,,,missed_reference
+receipt_73,Assam Black Tea M. 50%. Normal Ice,,,,missed_reference
+receipt_75,Uji Matcha Latte M. 25%. Less Ice,,,,missed_reference
+receipt_75,Golden Bubble Matcha Lover 50%,,,,missed_reference
+receipt_75,,candidate_1,ន $1.80,,unmatched_candidate
+receipt_76,Wintermelon Green Milk Tea Special Cup M. 25%. Normal Ice,,,,missed_reference
+receipt_76,Brown Sugar Chew Chew,,,,missed_reference
+receipt_76,Green Milk Tea M. 0%. Normal Ice Grass Jelly,,,,missed_reference
+receipt_76,Wintermelon Green,,,,missed_reference
+receipt_76,Milk Tea Special Cup M. 25%. Less Ice,,,,missed_reference
+receipt_76,Brown Sugar Chew Chew,,,,missed_reference
+receipt_76,,candidate_1,"see you again §
+gain sooni",,unmatched_candidate
+receipt_77,Yakult Green Tea L. 25%. Normal Ice,,,,missed_reference
+receipt_78,Oolong Milk Tea L .25%. Less Ice,,,,missed_reference
+receipt_79,Milk Tea S. 25%. Normal Ice,,,,missed_reference
+receipt_80,Ovaltine M. 70%. Normal Ice,,,,missed_reference
+receipt_80,Jumbo,,,,missed_reference
+receipt_80,Wintermelon Green,,,,missed_reference
+receipt_80,Milk Tea Special Cup M. 70%. Normal Ice,,,,missed_reference
+receipt_80,Brown Sugar Chew Chew,,,,missed_reference
+receipt_81,Honey Milk Tea M. 25% Honey Less Ice,,,,missed_reference
+receipt_82,Honey Green Milk Tea S. 50% Honey. Less Ice. Konjac Ball. More Topping,,,,missed_reference
+receipt_82,Coconut Jelly,,,,missed_reference
+receipt_83,Uji Matcha Macchiato L. 100%. Normal Ice Matcha Lover 50%,,,,missed_reference
+receipt_84,Jumbo Milk Tea S. 25%. Normal Ice. Normal Topping,,,,missed_reference
+receipt_85,Uji Matcha Macchiato M. 25%. More Ice,,,,missed_reference
+receipt_85,Matcha Lover 50%,,,,missed_reference
+receipt_87,Passion Macchiato S. 70%. Normal Ice,,,,missed_reference
+receipt_88,Green Tea Macchiato S. 0%. No Ice,,,,missed_reference
+receipt_89,Wintermelon Milk Tea Special Cup M. 50%. No Ice,,,,missed_reference
+receipt_89,Brown Sugar Chew Chew,,,,missed_reference
+receipt_89,,candidate_1,"18:38 PM
+RTNOOS0B16
+Type Mobile
+PICKUP
+តម្លៃរួមបញ្ចូលទាំងអាក| /|
+/Exchange ក!",,unmatched_candidate
+receipt_90,Wintermelon Milk Tea Special Cup M. 25%. Normal Ice,,,,missed_reference
+receipt_90,Brown Sugar Chew Chew,,,,missed_reference
+receipt_91,Wintermelon Green Tea Special Cup M. 50%. Normal Ice,,,,missed_reference
+receipt_92,Uji Matcha Latte S. 50%. Less Ice,,,,missed_reference
+receipt_92,,candidate_1,"moms gi 800៤ Flint i
+ម ខណ្ឌសែឧសុខ រាជធានីភ្នំពេញ",,unmatched_candidate
+receipt_93,Wintermelon Milk Tea Special Cup M. 25%. Normal Ice,,,,missed_reference
+receipt_93,Brown Sugar Chew Chew Birthday,,,,missed_reference
+receipt_94,Wintermelon Milk Tea Special Cup M. 70%. No Ice,,,,missed_reference
+receipt_94,Brown Sugar Chew Chew,,,,missed_reference
+receipt_96,Jasmine Green Tea L. 25%. More Ice,,,,missed_reference
+receipt_97,Uji Matcha Latte M. 70%. Less Ice Matcha Lover 50%,,,,missed_reference
+receipt_98,Wintermelon Green Milk Tea Special Cup M. 25%. Normal Ice,,,,missed_reference
+receipt_98,Brown Sugar Chew Chew,,,,missed_reference
+receipt_98,Wintermelon Milk Tea Special Cup M.50%. Normal Ice,,,,missed_reference
+receipt_98,Brown Sugar Chew Chew,,,,missed_reference
+receipt_100,LATTE DRINK TYPE: ICE Sugar Level: 0%,,,,missed_reference
+receipt_100,COFFEE CREAM (គ្រីមអំបិល) Sugar Level: 50%,,,,missed_reference

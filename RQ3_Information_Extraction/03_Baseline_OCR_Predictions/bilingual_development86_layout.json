@@ -1,0 +1,518 @@
+[
+  {
+    "receipt_id": "receipt_1",
+    "image": "DataSet/Raw/Coffee Shop/receipt_1.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "4\n\nTUBE COFFEE\n\nNo’\n\nស៊ីអេសអូ កាហ្វេ រ\nsagan aay (VATTIN) : ន007- 240000044\nHBTOAEO, St.1, Sangkat Chbar Ampov2, Khan\n\nMeanchey, Phnom Penh.\n\nរំកុយបត្រ / COMMERCIAL INVOICE\nសាមា / Store : Chbar AmpaV\nកាលបរិច្ឆេទ / Date . 25/10/2026 16:32 PM\nអ្នកកិតលុយ / Cashier\nវិក្កយបត្រ / Invoice Number : INVO103605\n\nប្រភេទកម្មង់ / Order Type ៈ Dineln\n\nhve foi; le this on សរ\nItem Name Price Qty Total\nlced Thnol Coffee $2.43 1 $2.43\nI.» No Sweet +\nNormal Ice\n- Iced Matcha Latte $2.43 1 E043\nM + Less Sweet +\nNormal Ice ay\n\nGreen Milk Tea $2.43 1\n[I Nenmal Ice ee\n\nង 4\n“vows ‹\" «‹*‹* HA \"‹' +\" .\" ‹។ *‹\" «-' HE RL SR 2S RI Rt AR HR ICR IR JOR, ECHR SUTCI SHOR ROR HS ELH\n\nសរុបបបម J Suhel\n\nRan SL AE SL ELE UII ZB RUST RRL JR ,\". JIC a SR TO + TO Te POU ALC)\n\nសរុប / TOTAL (USD)\nសរុប / TOTAL KRY\n\n%+ + tee\n\nOCHO . ,។\n\nLa\n\n,'+:+++។ 8 fn go) Ett eae"
+  },
+  {
+    "receipt_id": "receipt_2",
+    "image": "DataSet/Raw/RetailShop/receipt_2.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "an AJ\n\n4 យំ SHiLoH IR\nយ ne INVOICE\nCustomer |២ : CASH Invoice N° INCO 152428\nGaneral Customer Date Time: 24-09-2026 1306\nCashier\n\n=» --\n\n1 សាប៊ូទឹក@|ខកុពប 3! | RAN 5 800 “8 80\n2 សារ៊ូដុសងន$|0[«(|០‹!@យ Clean 1 Pon,\n\nu ស\n1/3\n\nFersh Orange 900i\n\nShokubutsu Clean Fersh\nOrange 900ml = =\n\n3 anfinfciftnamsaLEdoNn 1\n\n(យក 720៧ head&shouiders .\n\nanti-dandruff shampoo\nsmoothé&silky?720ml\n\n4 ទឹកពោះគោ80 Natural Daily Milk\nFull Cream ដៀវ! L So Natural\nDaily Milk Full Cream 1L 1x12\n\n5 GRIDCHURG onl Ahsan\nPerfumes Attar Full 8m He\n\ng ចង់ 200R “\n\nTotal Qty Grand Total Doll\nGrand T"
+  },
+  {
+    "receipt_id": "receipt_4",
+    "image": "DataSet/Raw/RetailShop/receipt_4.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Location : Sangkat Phsar Depou | Pir\nសង្កាត់ផ្សារដេព៉ូទី ២ , khan toul kork , st 134\n\nInvoice No ន: B0025469\n\nDate 27-10-2026, 09:32\nSeller\n\nTable Take Away\nCustomer :\n\nI: . : Amount\n\n1 Orange Jasmine Teal 1 2.5 - 2.\n\n្ក ស\n\nវិក្កយបត្រ / INVOICE / ន\n\nItems Purchase : 1 (Qty : 1)\n\nSub-Total ($) $2.5\nDisc. (0%) ($) $0\n\nReceived (3)  : | $ 2.5\n\nReturn ($) : $0\nReturn (រ) : 10\n\n»*Scan here to pay by KHQR***\n\nThong Kim Heang and Chht\nPa | et hods:"
+  },
+  {
+    "receipt_id": "receipt_5",
+    "image": "DataSet/Raw/RetailShop/receipt_5.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "\\\n\n2)\n\n+ ង\nFN\n\nI\n\nBestie Store\n\n65 HOSIBCED Sangkal Tuak Lak 1\nKhao Tout (សាង Phnom Peay\nTei O66 870 1824\n\n=\n\nHEGOS UA\n\n01-10-2026. 18 34\nBG783258\n\n# Description Qty Pace Disc Aout\n+ Keychainatos | {5 - 0.5\n\n= Hems Purchase 3 (Qty : 5)\nសរ Sub-Toial $) $465\n\nScan hero to pay by KHOR =\n\nDisc. (0 ) ) :\n\nGrand Total ($3: -\nGrand Totai (ij.\n\nRecoivod {5}."
+  },
+  {
+    "receipt_id": "receipt_6",
+    "image": "DataSet/Raw/Marts/receipt_6.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "M P មានពេជ្រ ម៉ាត\nMP MEANPECH MART\n\nលេខរអព្តសញ្ញាលណាកម្ម អតប: E108-25000000156\n3៤021 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង\n\nTel.\nវិក្កយបត្រ Invoice\nBray ពង ងរ\n116 6 11 8/ Customer: លេខវិកយប័ក្រ 000432\nGeneral Invoice Number\n\nកាលបវិច្ឆេទ/ Date:2026-10-09 01:38:28 PM\n\nnue\n\n), - :_ (|\n\n1 ដោះគោន0 | ដប\nសុគយេទ1 734\n\n2 ន័ប៉័ងសាងវិចគៀបប៊ី( 1 ប្រអប់\nក្រែម)\n\n3 ស័ទ្បីអនាម័យសូត្រនារំ | កញ្ចប់\n\n155mm 0018 ស ily Ee\nសរប ស 19,50000%\nសរបរម a 19,80000៖\nងំ $488 .\n\nfi BS =: + Re + 5.\n\n(| យរ | សក់ ព សល់\n\n1 Pros | , | ,-( Prices\n10000.00 រ 10000 00 §\n\n6500.00៖ 6500.00 §\n\n3000.00§ 3000.00 ៖\n\nows"
+  },
+  {
+    "receipt_id": "receipt_7",
+    "image": "DataSet/Raw/RetailShop/receipt_7.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Bestie Store\n\nAdress. #653BCEOD Sangkat Tuek Lak 1\nKhan Toul Kork, Phnom Ponh\nTel 096 870 1824\n\ncustomer អតិថិជនលក់រាយ\nSeller\n\nSale Date 07-10-2026, 11:45\nInvoice No | : _ B0807712\nនទ បែរ : Qty Price Disc Amount\n1 7” 0.23\n2 UG NII345 1 345 = 3.45\n3 ITNT 1800 1 0.45 - ០ 45\n4 រោបភ្នែក3900 8 0.98\n\n« =» PRR = - =» + =» --- - -. = -- - = --- = = -\n\nterns Purchase : 4 4 (០ : 4)\n់ រុប Sub-Total (4) : $ 5.11\nបហញ្ចេះតម្លៃ Disc. (0%)  ($):\n\n.=- + le el 5 ee i i mt A Bi mt “-”\n\naii Grand Total ($) :\nសុវ Grand Total (រ) :\n\noe ----------------”---------------------” ” *»--- ----”-+”----“--+--------+“--‹””-----”- = ” “‹*\n\nប្រា hE gu Received ($) :\nni ឋទួប Received . (រ) :\n»xGean here to pay by KHQR*™*\n\nol ae\n\nរាល់ទំនិញដែលមិញយ៉ើយ ឆ\nat our sl"
+  },
+  {
+    "receipt_id": "receipt_8",
+    "image": "DataSet/Raw/RetailShop/receipt_8.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "i of 2\nម Hy + ង ខ្ល\n|\nBestie Store\nLaress, #oS3BCED Saackal ាខេក tak 1\nKhan Tow! Korn, ពព Penh\nv pi ម\nរ (el\nស\nCustomen 0 ានបេត់រាយ\nយ ទិ\n. - ៩ .\n4\ninvoice dh 0643266\n4 អ Des CHpLON Qiy Puce Disic Amount\n> 1 ET L ទី (៥4 0.\nស NGAGE 4 nag 3 A\n៤ ៖ ងូ ក . a ស ស ង\n\nយ =\nៗ\nខ ៩\n់? =\n២\nSE\nយ =\nស\nPP. YE,\n% in\nHH\na\nមាង\n[ង ប\n\nយ: el i ed ie A\n\n$405\n\nងង\na\nrr = យ)\n—\n«=?\nរ»,\nយ\n-—\n-\n-\n—\n=\n—-—p\n-\n—~\nសា\nar\n\ni Grand To tal (0:\n[ie Received (%,\n[កូល Received HIT\niid Change (9):\nអាប់ Change =U"
+  },
+  {
+    "receipt_id": "receipt_9",
+    "image": "DataSet/Raw/Marts/receipt_9.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "M P មានពេជ្រ ម៉ាត\nMP MEANPECH MART\n\nលេខវរត្ត សញ្ញា ណក ប HEU: ន108-25000000156\n_ St.No2t ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង\n\nTel:\nវិក្កយបត្រ Invoice\nអតិជិជន/ Customer: លេខវិក័យប័||\n% RIA [00123\n\nGeneral - Invoice Number\nMELT ¢/ Date:2026-10-13 09:55:07 AM\n\nbid. : | | អនា vag Ail MATE : aan\nCe ETT RTE TT Se pr\n\n| Ifj|nMissijio6ss = 1 ប្រអប់ 18000.00 ៖ 18000.00 រ\nបពាះតជៃ ................_..  !0.00៖\nin $4.50 _\nIMAGENS ie BORE\n20000 រ |\nim AH ia. 800s %\n\nH{MI{N7/ Exchange rate: 0.00025 $\n\nគំ\n\nANT a3 »\n\nIC TET VTE 30)\nSERGE EET EER RT TAT 1)\n((ងខ្ញុមីនទទលដុសក្រវឡើយ ។\ndima ហើយមិន ្យរយកលុយវីញហា៤ទេ ។\n\nវែ"
+  },
+  {
+    "receipt_id": "receipt_10",
+    "image": "DataSet/Raw/Marts/receipt_10.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "CA\n\nSt\n\nNear Techo International Airport, Xi Jinping Blvd,\nKandal Province, Cambodia.\n\na J butt\n\nfg / Store Bonjour Cale & Marl\n\n(Total Station-New\nAlport)\n\nលេមបង្កាន់ដៃ / Receipt No RE007461\n\nMLTR / Date Time 10/17/2026 3:27:06 AV\n\nNAGLE / Customer\n\nYanan / Cachier\n\nស្ដង់ / Outlet Quiletol\n\nMAINA / Exchange Rate 1$ = $4,100\n\nវិដសាស្ត្រទូទាត់ / Method ABA POS T mina\n\nEB បយ VO COR SERS SE\n\n= = - --\n--- -- -- - -- -- -- ---- - -- -- -- -- -- -- = -- - “- - - ”- \"A 1 +-- ” +“ ””-\n\nមុខទំនិញ _ ចំនួន តម្លៃ សរុប\nItem Name Qty Price Total\n\n1 Iced Latte / Lag + 1 baillennn 3200\nឡានី / Lag TB\n-- ស្កា 100%\n\n2. Hot Latte / Lag\nniu gitolnt / Lag\n- ស្កា 100%\n\n_ 3. 884710546121"
+  },
+  {
+    "receipt_id": "receipt_12",
+    "image": "DataSet/Raw/Coffee Shop/receipt_12.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "4\n\nTUBE COFFEE\n\nNo’\n\nស៊ីអេសអូ កាហ្វេ រ\nsagan aay (VATTIN) : ន007- 240000044\nHBTOAEO, St.1, Sangkat Chbar Ampov2, Khan\n\nMeanchey, Phnom Penh.\n\nរំកុយបត្រ / COMMERCIAL INVOICE\nសាមា / Store : Chbar AmpaV\nកាលបរិច្ឆេទ / Date . 25/10/2026 16:32 PM\nអ្នកកិតលុយ / Cashier\nវិក្កយបត្រ / Invoice Number : INVO103605\n\nប្រភេទកម្មង់ / Order Type ៈ Dineln\n\nhve foi; le this on សរ\nItem Name Price Qty Total\nlced Thnol Coffee $2.43 1 $2.43\nI.» No Sweet +\nNormal Ice\n- Iced Matcha Latte $2.43 1 E043\nM + Less Sweet +\nNormal Ice ay\n\nGreen Milk Tea $2.43 1\n[I Nenmal Ice ee\n\nង 4\n“vows ‹\" «‹*‹* HA \"‹' +\" .\" ‹។ *‹\" «-' HE RL SR 2S RI Rt AR HR ICR IR JOR, ECHR SUTCI SHOR ROR HS ELH\n\nសរុបបបម J Suhel\n\nRan SL AE SL ELE UII ZB RUST RRL JR ,\". JIC a SR TO + TO Te POU ALC)\n\nសរុប / TOTAL (USD)\nសរុប / TOTAL KRY\n\n%+ + tee\n\nOCHO . ,។\n\nLa\n\n,'+:+++។ 8 fn go) Ett eae"
+  },
+  {
+    "receipt_id": "receipt_13",
+    "image": "DataSet/Raw/Restaurant/receipt_13.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "PSC\n\nYuuy Fond & Drink Station\n\nVAT TIN : K008-902103502\n\nទីតាំង៖ ផ្ទះលេប59 ផ្លូវ608 សង្កាត់បឹងកក់2 ឧណ្ឌទួលតោក រាជធានីភ្នំពេញ\nLocation: No59, t608, Boeung Kok2 Commune, Toul Kork\n\nDistrict, Phnom Penh\n\nHotline:\nលេខរៀង #11 វិក្កយបត្រ TK.261026-008\nអតិ ថិជន: អ្នក\n\nលក់\nលេខតុ : Outside Table :  ថ្ងៃលក់: 26-10-2026, 08:49\nTable 5 |\nអ្នកដឹក:\n\n# បរិយាយ\n1  នំប៉ុងសាច់\n\n-------” PP-P\n\nEe  —_—_ iF\n\nសរុប (8) |\nLISA (0%) (5)\n\nSHIA ($) 10%\nសរុបរួមអាករ ($)\n\nសរុបរួមអាករ (រ)\nWi-Fi: 80608. oa | ps W"
+  },
+  {
+    "receipt_id": "receipt_14",
+    "image": "DataSet/Raw/Restaurant/receipt_14.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Your Feud & Drink Station\n\nVAT TIN : K008-902103502\nHEIRS ផ្ទះលេខ59 [4608 ពរង្កាត់បឹងកក់2 ឧដ្ទោជួលតោក រាជធានីភ្នំពេញ\nLocation: ស059, 80608, Boeung Kok2 Commune, Toul Kork\n\nDistrict, Phnom Penh\nHotline:\nOR\nលេខរៀង #6 វិក្កយបត្រ TK.261026-012\nអតិថិជន: យ អុង\nលក់\nលេខតុ : Outside Table : {rim . 26-10-2026, 10:09\n| Table 37 រ\nអ្នកដក:\nVESTED own ស៊\n= fa 1% 4\ncE 2 + dp 1 Bae\nន សរុប ($) i\nen បញ្ចុះតម្លៃ (0%)($)\na AGHITT (8) 10%\n- សរុបរួមអាករ ($)\nសរុបរួមអាករ(រ)\n\nWi-Fi: ឯ80608-1០០ |"
+  },
+  {
+    "receipt_id": "receipt_15",
+    "image": "DataSet/Raw/Restaurant/receipt_15.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "PSC\n\nYuur Feud & Drink Statian\n\nVAT TIN : K008-902103502\nនីពាំង៖ ផ្ទះលេខ59 [i608 សង្កាត់បឺងកក់2 ឧណ្ឌទួបេគោក រាជធានីភ្នំពេញ\nLocation: ស០59, 5008, Boeung Kok2 Commune, Toul Kork\n\nDistrict. Phnom Penh\nHotline:\n\nលេខរៀង #12 វិត្ថយបត្រ TK.261026-010\n\nnt et tit A et et i eee tS A ee SA sr A\n\niting អ្នក :\nបក់ :\n\nលេខតុ : Outside Table : ថ្ងៃលេក់ : 26-10-2026, 09:14\nTable 4\n\nអ្នកដឹក:\n\n# បយាយ នួន តម្លៃ ome សបប\n+ angen. 1 28 2.5\n2 + (jy 25% 1 0 - 0\n3  កាហ្វេឡាតេ 2 3 3% 4.\n4 + ផ្អែម 50% 2. ប +\n5  ពាយមាន់ធៀន | 4 30»\n\n6  បាយមាន់ហែណាំ 2 45 30%\n\n— id\n\nសរុប ($)\n\nuse (0%) ($)\nNGHIAT ($) 10%\nសរុបរួមអាករ ($)\nii fil a"
+  },
+  {
+    "receipt_id": "receipt_16",
+    "image": "DataSet/Raw/Restaurant/receipt_16.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "PSC\n\nYauy Fond & Drink Statiun\n\nVAT TIN : K008-902103502\nAni: ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ag gummi រាជធានីភ្នំពេញ\nLocation: No59, §t608, Boeung Kok2 Commune, Toul Kork\n\nDistrict, Phnom Penh\nHotline:\n\ntt i 4 ts Ct tt er i el Bi =» Arr el, 0 0 Al A 5 SC, AB A BA Ml Wit 7 J A i iS 8\n\nលេឧតុ : Outside Table : ថ្ងៃលក់: 26-10-2026, 10:00\nTable 7\n\nអ្នកដឹក:\n# បរិយាយ _ ចំនួន តម្លៃ បញ្ចុះ សរុប\n1 គយ យ ០\n\n2 + កុយទាវប្រហិតសាច់តោ 24 4 20% 6.4\nលណាយសាច់គោ ហើយមួយ\nធម្មតាមួយទៀតអត់យកជី\nនិងសណ្តែកបណ្តុះ\n\nសរុប ($)\nបញ្ចុះតម្លៃ (0%) ($)\nGH ($) 10%\n\nសរុបរួមអាកវ ($)\n\nសវុបរួមអាករ (រ)\n\nName: 1065520261 026094527, B"
+  },
+  {
+    "receipt_id": "receipt_17",
+    "image": "DataSet/Raw/Restaurant/receipt_17.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "PSC\n\nYour Feud & Drink Station\n\nVAT TIN : K008-902103502\nទីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់បឹងកក់2 ឧណ្ឌទួលតោក រាជធានីភ្នំពេញ\nLocation: No59, 8608, Boeung Kok2 Commune, Toul Kork\nDistrict, Phnom Penh\n\n| Hotline:\nលេខរៀង #14 វិក្កយបត្រ TK.261026-015\nអតិថិជន: អ្នក\nនវ លក់\nលេខតុ : Outside Table : ន ថ្ងៃលក់: 26-10-2026, 11:17\nTable 1\nអ្នកជក: Grab-Delivery\n# បរិយាយ G39 Bg oe A\nee TTT\n1 បឃរសគ្រីងៀត៣ងជាប្រៃ 1 2 - 2\nសុប ($) ញ $2\nបញ្ចះតម្លៃ (0%) ($) - $0\nOSHA ($) 10% $0.00\nសរុបរួមអាករ ($) $2\nសរុបរូបអាករ (រ) ក រ 8,200\n\nWi-Fi: PSC608-floor1 | Password: psc608@608\nអត្រាប្តូរប្រាក់ :1$ = 4,100 រ\n\nHHI ON!\nសមុ Remain :"
+  },
+  {
+    "receipt_id": "receipt_19",
+    "image": "DataSet/Raw/Restaurant/receipt_19.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "-\nYour Feud # Dunk Station\nVAT TIN : K008-902103502\nទីពាំង៖ ផ្ទះលេឧ59 ផ្លូវ608 សង្កាត់បឹងកក់2 dug រាជធានីភ្នំពេញ\nLocation: No59, 8t608, Boeung Kok2 Commune, Toul Kork\n\nDistrict, Phnom Penh\n\nHotline\nលេខរៀង #20 វិក្កយបត្រ TK.261026-017\nអធិថិជន gn.\n\nលក់\n\nលេខតុ : Outside Table :  {ijilifi : 26-10-2026, 11:34\nTable 4\n\nអ្នកដឹក:\n# បរិយាយ Sen ng ul សរុប\n1 ឃម៌ចាហ៊ុហ 2 ce 2\n2 :ាក្តៅឋាន់អត់យកហ៊័រ 1 6 30% 4.2\n3 + សាច់មាន់ 1 0 - 0\n4  សម្លរ្រហើរនំពាំង 1 55 30% 88s\n5 + {fin 1 0 -- 0\n6  ០៣យសមួយឆ្នាំង (៤ Em 1.25\nសរុប (8) ties\nឋញ្ចុះពម្លែ (0%) ($) $3.45\nognm@®0%\nសរុបរួមអាករ ($)\nសរុបរួបអាករ (រ)\n\nWi-Fi: PSC608-floord | Password: $0608@( 08\nអត្រាប្តូរប្រាក់ :1$ = 4,100 រ =\n\nសូមអរគុណ!\nPayment Methods: i\n\nBank: 10.5 (Bank: ABA bank)"
+  },
+  {
+    "receipt_id": "receipt_20",
+    "image": "DataSet/Raw/Restaurant/receipt_20.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "PSC\n\nYouur Feud # Drink Station\n\nVAT TIN : K008-902103502\nទីពាំង៖ guuraso ផ្លូវ608 ព1ង្កាត់បិងកក់2 ឧណ្ឌទួលគោក រាជធានីភ្នំពេញ\nLocation: ស0593, §t608, Boeung Kok2 Commune, Toul Kork\n\nDistrict, Phnom Penh\nHotline:\n\nលេខរៀង #15 វិក្កយបត្រ TK.261026-013\n\n---------- © ll tt. ee ee a eS er 4 lh SN, tl\n\nលក់\nលេខតុ : Outside Table : ន ប្ងៃលក់: 26-10-2026, 10:16\nTable 30\n\nអ្នកដឹក:\nនាយ, na រា”\nie IEE ពម បញ.\n1 OWA ន ០\n2 + បាយឆាសាច់តោឆ្នាំងដី 1 45 40% 2.7\n3 guant di Er - 1\nស៊ុបយកគឿងក្នុង\n\n4  បាយសាប់ប្រូកជៀន , 1 3 don  1.8\nយកសាបច់ជាប់ខ្លាញ់ បាយ\n\nច\n\nតិ ស\n\n5 ដំបញ្ចកកាបដាក់បន្លែ 1 458 40% 2.7\nជុល\n6  កាហ្វេភីអ៊ែសស៊ី608 1 , 3 40%\n\n7 + ផ្អែម75% 1 0 -\n\n8  បាយឆ្អ័ងជំនីជ្រូក 1 35 40%\nសរុប ($) | $ 19.5 /\nបញ្ចះតម្លៃ (0%) ($) ម្ន 874\n_ពន្ធអាក| ($) )0 $0.00\nសរុបរួមអាករ ($) $12.9\nសរុបរួមអាករ (រ) :  រ49,610\n\nWi-Fi: PSC608-floor1 | Password: 6060 @608\nអត្រាប្តូរប្រាក់ :1$ = 4,10\n\nName: 1065520261026101605, ម៩"
+  },
+  {
+    "receipt_id": "receipt_21",
+    "image": "DataSet/Raw/Restaurant/receipt_21.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Your Feod & Brink Station\nVAT TIN : K008-902103502\nឌីតាំង៖ ផ្ទះលេខ59 ផ្លូវ608 សង្កាត់ប៊ឹងកក់2 ឧណ្ឌទួយគោក រាជធានីភ្នំពេញ\nLocation: No59, §t608, Boeung Kok2 Commune, Toul Kork\nDistrict, Phnom Penh\n\nHotline:\n\nលេខរៀង #18 វិក្កយបត្រ TK.261026-014\nwes gia\nur |\n\nលេខតុ : Take Away ថ្ងៃលក់ : 26-10-2026, 10:29\nអ្នកដឹក |\n# បរិយាយ TT Gym ម្ល” | Au\n1 ដំប៉័ងផាកឡ្បរ 1 - 1.75\nTera ($) Co $1.75\nបញ្ចុះតម្លៃ (0%) (9) $0\n\nAgni ($) 10% $ 0.00\nសរុបរួមអាករ ($) $ 1.75\nសរុបរួមអាករ (រ) - រ 7,175\n\nWi-Fi: PSC608-floor1 | Password: psc608@608\nអត្រាប្តូរប្រាក់ :1$ = 4,100 រ |\nសូមអរគុណ!\nPayment Methods:\n\nRemain :\n\nBank: 1.75 (Bank: ABA bank)"
+  },
+  {
+    "receipt_id": "receipt_23",
+    "image": "DataSet/Raw/Coffee Shop/receipt_23.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "HEEB\n\nA\n\nO\n\nWeacap\n\nROI The\nmma កយ mu) ARH អិលកីឌី\nលេខរាត្តសញ្ញាណាកម្ម (VATTINY © LOOI-104016310\n#រាការលេខ ៣០៣១ JI ២០០៤ gE pay r\nសង្កាត់)រ្ងរបៃភាកឋ ខណ្ឌសែនសុខ namdgin a\n\nវិក្ខយបព្រ / COMMERCIAL INVOICE\nR81 , 812 8 ៈ TOUL KORK\n៣លបយវិ|(ឆ្លទ / Date ៈ 14/1|០/2029 12:01 Pv\nអ្នកគិពលុយ / Cashier ច\nTown / Invoice Number © TKIGO66812\n\nប្រភេទកដ្ឋ្មង់ / Order Type ៈ Dinein\nន WALK-IN\nJen\n\nREN\n\naly ចំនួន\nItem Name Price Qty\nKilk Tea $2 60 1\n\nce + Golden Bubble\n\noe Vera $0.70\nSubtotal\n\nOTAL (USD)"
+  },
+  {
+    "receipt_id": "receipt_24",
+    "image": "DataSet/Raw/Restaurant/receipt_24.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Yuur Fond & Brink Staten\n\nVAT TIN : K008-902103502\nទីតាំង៖ ផ្ទះលេខ59 [eos សង្កាត់បឹងកក់2 ឧណ្ឌទួលគោក រាជធានីភ្នំពេញ\nLocation: No59, 61608, Boeung Kok2 Commune, Toul Kork\n\nDistrict, Phnom Penh\nHotline:\n\nRuse #: 15 INVOICE\n\nee. A lB te fn i, tl A = A ————— nl Lr HO Bl. --+\n\nCust.: Seller :\nTable : Outside Table : Date : 26-10-2026, 10:14\n\nTable 30\n\n# vung Gee តម្លៃ uQ: សរុប\nTREE NED 1 6\n+ បាយឆាសាច់តោឆ្នាំងដ៏ 1 45 40% 27\n\n2 giant នឹកស៊ុបយកគឿៀង 1 1 - 1\nក្នុង PY 3\n3 បាយសាច់ជ្រូកបឿន បក oN 1\" 3 dom 1.8\nសាច់ជាប់ខ្លាញ់ បាយតិចប៊ិកូ\n\n4 នំបញ្ចុកក្តាម ដាក់បន្លែចូល្វ( = 4.6 40% 27\n\n5 កាហ្វេ ភី អែស ស៊ី 608 1 3 40» 1.8\n+ ផ្អែប 75% Ad ញយ ។ 0 - 0\n\nWi-Fi: PSCB08-floor 1 | Password: psc608@60\nអត្រាប្តូរប្រាក់ :1$ = 4,100 រ |\n\nសូមអរគុណ!\n\nRem"
+  },
+  {
+    "receipt_id": "receipt_25",
+    "image": "DataSet/Raw/Others/receipt_25.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Asiata Café\n\nYour Everyday Shine\n\nលេខ ៖ កណ្តាល-លើកដអែក\n\nន\nររាសីសណាន៖ លើកដែក នេគកណាល កាលឃរិហមេឌ ៖ 25-Oct-26\nញា ញា [5m | «7\nសី"
+  },
+  {
+    "receipt_id": "receipt_26",
+    "image": "DataSet/Raw/RetailShop/receipt_26.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "រះ\n\nsangkat Phsar Doepou Ti Pir\n: “G19, khan toul kork , st 134\n\n: BD025466\nDate 27-10-2026, 09:09\n\nSeller :\nTable : Take Away\n\nCustomer\n\nInvoice No\n\nDescription\n\n1 Honey lemon 1 2.\n\nas A SA a A I. eld Mb =” dint i & Ta Sr’ A EH EH\n\nltems Purchase : 1 (Qty : 1)\nSub-Total ($) ° $2.5\nDisc. (0%) DEE $0\nTotal ($) ih 1¢925\nTotal (៖)\nReceived (ទា :› $ 25\n\nReturn (9) . $0\nReturn (រ) : {0\n\n**Scan here to pay by KHQR***"
+  },
+  {
+    "receipt_id": "receipt_27",
+    "image": "DataSet/Raw/Clothes Shop/receipt_27.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ទស Suey\n\nAhsora World\n\n587 Oknha Kleang Moeung St.{70)\nPhnom Penh 12105\n\nInvoice No : INV/1538735\nDate : 2025-03-08 12:19:44\nCashier\n\nTel :\n\nCuslomer\n\nAddress :\n\nTel\n\nProduct Unit Price Quantity Subtotal\n\n1."
+  },
+  {
+    "receipt_id": "receipt_29",
+    "image": "DataSet/Raw/Coffee Shop/receipt_29.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "កាហ្វេ ARH Afi\n0405010\n០៧១ 1 ២០០៨ ពួមិព្រពាំងឈួក\n\nម ខណ្ឌសែនសុខ undo\n\nf / COMMERCIAL INVOICE\nCHR\n16/10\n\nANGVA\n51941 PN\n|! / Cashie:\n\ninvoice Mumbo ០\nមុង / Ocaer Type ព,\n\n០០5815+\n\nWALK-IN\nJen\nally បនន\nPrice ay\nMilk Tea $190 1 $240\n\nS + 70% + Noimal\n៩6 + Golder Bubble\nAloe Vera\n\nBij thday\n\n$240\n\n$0.00\n\n10\n\n៧ខែមបញ្ចូលទាំងៈ a Aral vat 10%\nExchange Rate $1 = KER\n\nThank you, See you agal\n០៩(//ម(ពន្ល Joy & Happiness arth ov\n\nPowered by Monzkom Ti\n\ni"
+  },
+  {
+    "receipt_id": "receipt_31",
+    "image": "DataSet/Raw/SuperMarket/receipt_31.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ខ្ម wg អាយ anak pessoa Ta\n\nដេខអង្គសញ្ញាលកម្មសរពីតន (VATTIN) LOO1-100181805\n១ រ ភួមិទ្រងមាន់ សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ ភ្នំពេញ\n\nវិក្កយបត្រ/០០៣៣9រជឌ! Invoice\n\n) លេខរៀងវិត្ឆ្ថយបត្រ 0442012600038384\n\nAND: AN BY Lucky Express Prak Leap |i ទូរស័ព្ទ\nអួកគិតលុយ ម៉ាស៊ីនតិតលុយៈ 1\nកាលបវីច្ឆេទ 28-10-2026 17:42 31\n\nបរិយាយមុខទំនិញ ផ្លៃឯកតា បរិមាណ edgy\nDesaription(KH/Barcods) UnitPrice Qty Amt\n\nទឹកដោះគោឡើងទំងន់\n\nរ10,400 រ20,600\nTax Included) (Risl) 120,800\n| Tax Included) (LISD) $6 07\nក ន 1 USD = 41000:\n10\n$0.00\nPOINTS 250\n\nnn"
+  },
+  {
+    "receipt_id": "receipt_32",
+    "image": "DataSet/Raw/Marts/receipt_32.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "M P មានពេជ្រ ប៉ាត\nMP MEANPECH MART\n\nលេខអត្តសញ្ញាណកម្ម HAL: E108-25000000156\nSt.No21 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង\n\nTel:\nវិក្កយបត្រ Invoice\n\nអគិជិជន/ Customer: លេខវិក័យប័ត្រ 000126\n\nInvoice Number\nកាលបវិច្ឆេទ/ Date:2026-10-29 10:34:15 AM\n\n[HI] រ»: 11, ::$ 141! colin\n\n| . an ន\" | + ង\n\n1 រាយម៉ាណា|860497 21g: 8000.00 ៖ 6000.00 ៖\n\n2 COSY80-2g 1កញ្ចប់ 250000% 2600.00៖\n\n3 ដោ៖គោរ6០ 1ដប 10000.00 ៖ 10000.00 ៖\nNatural 734\n\n4 TISIMINDOMILKTY 1 9000.00 ៖ 9000.00 ៖\n15\n\n5 #midas2383 1កញ្ចប់ 1000.00 1000.00 #\n\n6 នំប៉ុងសាំងវិធគៀបប័រ ran 6500008 6500.00\n\nក្រែម)\n\n7 សាប៊ូបោកទឹក0|91642 1 ដប 20000.00 ៖ 20000.00 ៖\nសរ = ៗ 55,000.00 ទំ\nSELIG fo Cl 2007\nលរដ្ឋ. td hat -.-----៖ $5,000,00 ( .\nWINGERS... - - -- -- - - - - -- - 5 = - -- - - - - - - - - 0.008\nSe A យ 55000¢\nEOL ll 0009\nបាក់អាប់ 0.00 ៖\n\nអ ព្រាប្តរប្រាក់/ Exchange rate: 0.00026 $\n\nDMI\n\n12 w\nAIC RID AN AD]\nសូមដ្ទៀងដ្នាត់ឥវ៉ាន់ឲ្យបានគ្រប់ធំនួន gma mma\nnth fine gig angie\nទំគិពាទិពាហើយអ៊នអាធពូរយកលុយរិញបានទេ ។"
+  },
+  {
+    "receipt_id": "receipt_33",
+    "image": "DataSet/Raw/Coffee Shop/receipt_33.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "7\n\nTUBE COFFEE\n\n; fmoninfiv eg\neng (VATTIN) :£008-2400003182\nNational Road ចិ, Sangkat 2rek Leap, Khan\nChoy Changvar, Phar Penh\n\nToul / COMVERCIAL INVOICE\nសាវា Store : ពមេ Leap\n៤លេាព្នេទ / Date + 27/10/5026 16:29 PM\nអ្នកភិតលុយ / Cashlor\nរំពយបត្រ / tnvoica Number INVGTS8760\n\nប្រតេទកម្មង់ / Oraa Type © Delivery\nWOWNOW\n43\n\nមុខទំនិញ aly នួន សុប\nItem Name Price Quy Total\nX2 Iced Thiol Gaffes $383 1 $369\nWN\n\n| 1x L-tcea Thiol\n\n| Cofron\n\n| No sweet\n\n| Normal ice\n\n| 1» L-tcad Thiol\n\n| cottee\n\n| No swears\n\n| Nomal ice\n\nX2 Green Milk Tea WK $385\n| 1x L-Grean Milk Tea\n| Normal ce"
+  },
+  {
+    "receipt_id": "receipt_34",
+    "image": "DataSet/Raw/Others/receipt_34.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "v Tw INVOICE\n\nCustomer ID - CASH Invoice N° IN00170631 4\nGaneral Customer Date Time: 05-11-2026 12:49\n\nN° Description Qty i } i\n1 hm mnyrinSunparkL 1 3 600 360 |\nSunpark Sunfiower Oil 1L\n2 ទឹក|ដោះគោយូក So Nawwal Daily 1 22900 2 50\nMilk 1L So Natural Daily Milk 1L _-\n1x12\n3 UhtANGKORMILKIIMEIRAT 4 0320 1.40\n{ii 100g ANGKORMILK :\nSTRAWBERRY YOGHURT\n4 OH 200R 1 0.050\n“Total Qty Grand Total Dollar -\n7 Grand Total Riel\nCash Receive\nChange\n\nThank you ! Please come > again\nGACH tila\nGoods sold are not returnable"
+  },
+  {
+    "receipt_id": "receipt_35",
+    "image": "DataSet/Raw/RetailShop/receipt_35.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ហានហ្វា Furs អ៊ិចជត ឯ.ក\n\n: VATTIN: K010-902004082\nNWUBE EO ធផ្លូវលេខ១៩២៨ ភូួមិបាយ៉ាប់ សង្កាត់ភ្នំពេញថ្មី\n\nខណ្ឌសែនសុខ រាជធានីភ្នំពេញ\nវិក្កយបត្រ\nStore: BIGSO SENSOK _ Cashier:\nTel: 010 269 936 TE\nHUI AIR :\nDate: 05-11-2026 6:37pm យវ\nCASH 27,500 រ\naim បរិមាណ តំលៃ §o សរុប\nN° Description Qty Price Dis. Total\n\n1 SHIMINY3020L/144 1 5000 0% 5000\n2 IMATE 1G) 1 2,500 0% 2,500\n\n3 M118] 810inch 2 5000 0% - 10,000\n4 ឈុតដេកយប់05 1  10,000 0% 10,000\nrod យ សរុបរងទ៕៤ឯ២០@ : 27,500¢\n5 : $6.73\nGrand Total Include VAT ($) :\nសរុបទាំងពន្ធអាករ (អ : 27,5001\n50,000}\n\n/ {MAGN Received ស\n\n+. ប្រាក់អាប់(ដុល្លារ Change ($) : $5.51\nប្រាក់អាប់(រៀល) Change : 22,5001\n\n$1.00= 4,086R\n\nThank you ! Please come again\nទំនិពូមិញហើយ Braye\ncold are not returnable"
+  },
+  {
+    "receipt_id": "receipt_36",
+    "image": "DataSet/Raw/SuperMarket/receipt_36.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "11/6/2026 4:55 PM ពេរនវីក្កប1ប1ត\nSales Receipt #751771\n\nman Tiss bn\nHHU/VAT TIN: LOO -601804 796\nAMAL HEED, finde tio ខណ្ឌ ចំការមន\n\nប\nSupers\nDuper\n\n#13, Street 337, Sangkat Beng Kok Ti 1\nKhan Tuol Kork, Phnom Penh\n\nវិក្កយបត្រ\nបេទ្សាករ Cashier \"SIS\n\n'ឈ្មោះម៉និញ ប៉ន niy niga\n\nItem Name _ _Qty Price Ext Price\n$1.48\n\nGuru TB Whitening Sot 1 $1.48\nAnchor TP Whiten&Protect 16( 1 $2.34 $2.34\n\n= OrganicC Shamp Dry Nouri40( 1 $4.14 $4.14\n-_ OrganicC Cond Dry Nouri 4001 1 $4.14 $4.14\n\nតម្លៃសរុបរួមធាំងអាករ\nVAT Included\nRECEIPT TOTAL: $12.10\n\nExchange Rate: $1 = 4100 Riel\n\nase check your change befora leaving"
+  },
+  {
+    "receipt_id": "receipt_37",
+    "image": "DataSet/Raw/Coffee Shop/receipt_37.png",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "4\n\nTUBE COFFEE\n\nNo’\n\nស៊ីអេសអូ កាហ្វេ រ\nsagan aay (VATTIN) : ន007- 240000044\nHBTOAEO, St.1, Sangkat Chbar Ampov2, Khan\n\nMeanchey, Phnom Penh.\n\nរំកុយបត្រ / COMMERCIAL INVOICE\nសាមា / Store : Chbar AmpaV\nកាលបរិច្ឆេទ / Date . 25/10/2026 16:32 PM\nអ្នកកិតលុយ / Cashier\nវិក្កយបត្រ / Invoice Number : INVO103605\n\nប្រភេទកម្មង់ / Order Type ៈ Dineln\n\nhve foi; le this on សរ\nItem Name Price Qty Total\nlced Thnol Coffee $2.43 1 $2.43\nI.» No Sweet +\nNormal Ice\n- Iced Matcha Latte $2.43 1 E043\nM + Less Sweet +\nNormal Ice ay\n\nGreen Milk Tea $2.43 1\n[I Nenmal Ice ee\n\nង 4\n“vows ‹\" «‹*‹* HA \"‹' +\" .\" ‹។ *‹\" «-' HE RL SR 2S RI Rt AR HR ICR IR JOR, ECHR SUTCI SHOR ROR HS ELH\n\nសរុបបបម J Suhel\n\nRan SL AE SL ELE UII ZB RUST RRL JR ,\". JIC a SR TO + TO Te POU ALC)\n\nសរុប / TOTAL (USD)\nសរុប / TOTAL KRY\n\n%+ + tee\n\nOCHO . ,។\n\nLa\n\n,'+:+++។ 8 fn go) Ett eae"
+  },
+  {
+    "receipt_id": "receipt_39",
+    "image": "DataSet/Raw/Restaurant/receipt_39.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Sabaidee Vientiane\nINVOICE\n\n2026-11-08 11:14:42\n\nwalk-in-customer\n\nT-59\ntem Qty Price Dis Total\n1. fer_dwén( តុំយ៉ាំ) 2 375 000 7.50\nSubTotal ee 7.50\nDiscount -0.00\nGrand Total $ 7.50\n\nរ 30,000\n\nThanks for order\nPhnom Penh, Cambodia"
+  },
+  {
+    "receipt_id": "receipt_40",
+    "image": "DataSet/Raw/Clothes Shop/receipt_40.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Tel: 096 200 0936 / 099 936 288\n\nផុងលខ 417 ii fuse សង្កាត់ភ្នំពេញថី\n\n|» Order #:0 BILL ar\n\n© Invoice: A46261110-7\n\nABA\n\n© Date : 15:37, 10-11-2026 »\n< Customer : ន\n< Address : 2\nមិ -------” ..------------\n< Description Qty Price Disc Amount:\nយ យ\n\n= Polkadot Bow 5\n_ -37-SKY BLUE 1 524.9 0% 24.\n© -MARY JANE\n\nSub-Total $ :\n=) Discount $ i\nង ា0ទៅ$ រី $ 23.66 .\nTotal រ : $94,620;\nReceived $ : $23.66 3 8\nReturn $ 5\nReturn រ\n\n«xxGcan here to pay by KHQR***\n\nប“ ABA VEY ABA VEV ABA VEY ABA VEY ABA yey ABAVE\n\nCLOSETTE BY P.PEL\n\n|\n\n|\n\n3 | |\n\nThank You! Please come again. : ESSE |\nPowered by HangPopok Cloud POS : យ\n\n\\ VEY ABA VEY ABA VEY ABA VEIV ABA VAY ABA VEY ABA VEY ABA VEY ABA VEY AE\n\nAVEY ABA\n7 |\n\nយយ. ឲ្យ២២ស=។-1"
+  },
+  {
+    "receipt_id": "receipt_42",
+    "image": "DataSet/Raw/RetailShop/receipt_42.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Bestie Store\n\nAddress: #653BCEO Sangkat Tuek Lak 1\nKhan Toul Kork, Phnom Penh\nTel: 096 870 1824\n\nCustomer\n\nSeller\n\nSale Date\n\nInvoice No\n\nអ Description\n1 រូបបិតជញ្ជាំង29\n2 ដែកកៀប[្រាមុះ\n\nសរុប Sub-Tota |\nបញ្ចុះតម្លៃ Disc. (0%)\n\nសរុបរួម Grand Total\nសរុបរួម Grand Total\n\nប្រាក់ទជួល Received\nប្រាក់ទទួល Received\nប្រាក់អាប់ Change\nប្រាក់អាប់ Change\n\n***Scan here to pay by KHQR***\n\nAccount Name : Bestie STM by S.DINA\n\nnig indgufnfiamaigug\nhanks for buying at our shop, pleasé come again|\n7 bith by HangPopok Cloud POS\n\nអគិថិជនលក់រាយ\n\nJ\n\n10-11-2026, 20:47\n\nor B0846275\n\nQty Price Disc Amount\n\n2 073 - 1.46\n\n1 063 =. 0.63\nIterns Purchase : 2 (Qty : 3)\n($) : $ 2.09\nរំ: 50\n($) : $ 2.09\n(i): {8,360\nព $263\n(រ) : រ 10,500\n($) : $ 0.54\n(វ) : រ 2,140\n\n០8៦៤០\n\naT"
+  },
+  {
+    "receipt_id": "receipt_43",
+    "image": "DataSet/Raw/Restaurant/receipt_43.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "aS\n\nSC\n\nសយ Foud & Drink Station\ni IAT TIN : K008-902103502\nUG: តូបទី១២ សួន Coconut Park 331 ពន្ធដា សង្កាត់ជ្រោយ\nចង្វារ ឧណ្ឌជ្រោយចង្វារ រាជធានីភ្នំពេញ\nAddress: 8hop 12 Coconut Park 3, Street Tax BIvd, Chroy\nChangvar, Phnom Penh\nHotline: 080 802 000/ 086 907 000\n\nati #10 វិក្កយបត្រ ០0.261115-013\nអតិថិជន:ន5០ Staff HA —\nលក់\n\nលែខឧតុ : Inside Table: Ign: 15-11-2026, 10:57\nTable 08\n\nអ្នកដឹក:\n\n# បរិយាយ G58 តម្លៃ uq: សរុប\n\n1 Pho J. 1 45 120% 3,\n\n2 Namya Khmer Fresh 182.5 - 25\nNoodle\n\n3 Matcha Cream Egg 1 35 20% 28\n+ 100% 1 0 - 0\n\n4 Khmer fresh noodle with 1 2.5 - 25\nsamlor pro haer\n\n5 Khmer fresh noodle with 1 4 20% 3.2\nchicken curry\n\nសរុប (5) ក $ 14.6\nបញ្ចុះតម្លៃ (0%) ($) ; $24\nAHA ($) 10% : $0.00\nសរុបរួមអាករ ($) ; $14.6\nសរុបរួមអាករ (រ) រ 59,860\n\nWI-FI: ២80608-00|1 | Password: psc608@608\nExchange Rate:1$ = 4,100 ៖\n\nThanks for buying at our shop, please come again!\n\nP t Methods:\nPymensiett Remain : 964\n\nBank: 14.6 (Bank: ABA bank)\n\nLER"
+  },
+  {
+    "receipt_id": "receipt_44",
+    "image": "DataSet/Raw/Coffee Shop/receipt_44.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "|\nរ់\n\na \"--\n\nសស\n\nHai eu\n(VATTIN) :E008-2400003162\n\nn al Roa 6, Sangkat Prek Leap, Khan\nChanger, Pham Penh\n\n083686707\n\nៈ Prak Leap\n\n: 16/11/2026 10:20 AM\n\nMorning\n£INVO168774\n: Dineln\n\nItem Name\n\nIced Thnol Coffee $2.43 1\nL + No Sweet +\nNormal Ice\n\nIced Latte $243 1\nL + No Sweet *\nNormal Ice\n\nMatcha Cream $2.43 2\nM + Normal Sweet *\nរាន] Ice\n\nnos / ៤៦០4\n\nសរុប / TOTAL (usp)\nសរុប / TOTAL (KHR)\n\nប្រាក់ទទួល amet Received\n(Phillip)\n\n$2.43\n\n$2.43\n\n$4.86\n\n$9.72\n\n$9.72\n\n. 39 300\n$0. a2\n\nតម្លៃ]ឋបញ្ជូលទាំគអាក) Jinel. VAT 10%)»ត្រាដ្ឋាព្រាក់\n\nExchange Rate $1 = KHR 4100 +\n\n79\n\nBIBL TICKET\n\nHow was oui experince today?\n\nThank you, plase coma hick\n\nagile\nWifl: TubeCoffaag tp) i\n\npawered by Monakon Teg\nog,\n\nងម"
+  },
+  {
+    "receipt_id": "receipt_45",
+    "image": "DataSet/Raw/Coffee Shop/receipt_45.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "០| The ស\nកាហ្វេ ក៏ធីអ៊ី Aud\n\n(ATTA) . =00!-04016310\n៧ ganas oop Oe’\n0 ខល្ទសែនសុខ nade a\n\nរា\nOVIMERCIAL INVOICE\n\n7 រ /:2026 12:27 PH\n\nBe\nៈ | 0054308\nder Type = Delivery\nWOWNOW\n5\n\naly ga nj\n\nPrice ot, Tota\n\n$280 | 3300\n\nolder Butte $120\n\nty / Subtotal\n\n/ TOTAL («ស\nOTAl $307)\n\n$3\now) 00\n\nEUS EI Anal VAT 10% nia) i\nExchange Rate $1 = Ka 4100)\n\n38\n\nWEIL TICKET\n\nhark you. 5១១ YOU again soap\n\npowered by Mongkom Technology\n\nNRE oe"
+  },
+  {
+    "receipt_id": "receipt_46",
+    "image": "DataSet/Raw/Clothes Shop/receipt_46.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ZANDO CCV\n\nZANDO CO. LTD\nVATTIHN; L00L-901801264\nfh aap ab agit og\n\nJi hs A\n\nTel:\n\nDATE: 10/11/2026\nCASHIER: 20012 (CCV M2]\n\n51103384XL Mon Long\n\n$9.9¢\n\n$9.95\n\n610069BKXL- Women Sports 1 PCS.\n\nចំនួនសរុប / QTY TOTAL\n\nសរុប (រួមបញ្ចូលទាំងអាក!) (ដុល្លារ)\nTotal (VAT Included) (USD)\nសរុប (រួមបញ្ចូលទាំងរាករ) (រៀល)\nTotal (VAT Included) (Riel)\nប្រាក់ទទួលសរុប (ដុល្លារ)\n\nCash Received (USD)\nប្រាក់អាប់(ដុល្លារ)\n\n$21.9C\n\nKHR 89,79C\n\nគោលការព៍ប្តរទំន័ព\n\n= ទ័និញដែលទិព្លចម៉នអាជផ្លាសប្តូរជាសាជប្រាក់\nឬប្ដូរជារទំនិញដទែខៀតបានឡើយ។\n_-.------ anne EXCHANGE POLICY:\nany toms purchased ៨០! Ns porod caniot bo rehund & cane\n\nbo exchange.\n. Customers can apply membership, but willnot ear Points on\npurchases during thi\n\n10/11/2026\n\nTEN11 ក្រា Valid Until\nPim\n\nMIR A EAZANDO\nTEE TEE\n COFFEEPOP UP.\n\n|[ូ:កែវពនៅនស 1"
+  },
+  {
+    "receipt_id": "receipt_47",
+    "image": "DataSet/Raw/Clothes Shop/receipt_47.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "IN ង ម 5 i\nGo ANE Ra epation\nRI1IBEI, 5 13 ¢ Sangkat Phsa kandal Phnom P\n\nel 0920937050 311 138 www.a-veoilection.c@\n\n'--<-------------- ----- --- ---- “ ee tah - it en dl Sa a\n\nrr oa ១] =R-10D  ! 37\nក្រាន់ រ រង 2 ខែ\nដុត លត = = យយ\n\nNc Description Qty Price Disc\n\n7758 5 BLACK itil ខុ\nLONG PANT 15.99\nព Sub Total (USD):\n0S អញ Discount (USD) pi\nABE {UBB . Grand Toll (USD):\nAs Sit Total fuvisrd Point:\n\n“Received (USD) :\nReceivad(Riel)\n\nDe aa"
+  },
+  {
+    "receipt_id": "receipt_48",
+    "image": "DataSet/Raw/SuperMarket/receipt_48.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "បរិមាណ  ឥម្ភៃឯកតា i\n\nCty Price\n\nA 1 1.70 1.70\nina aging\nIter proan 81.50 -0.40\n042004431 (4 1 0.50 0.50\n& rfl auniteney 1 500ML\nពម្លៃសរុបរួម TOTAL (JSD) 1.80%\nRIE TOTAL (<HR) 7.500%\n\niff js FECEIVED PAYMENT\n424 (R:8800040000000000 1.80\nrace lio: 861576\n\nSrna;\n\nHig Echanae Rate 1USD = 4150 Riel\naud ged\n\n| JMBER OF ITEM SOLD 2\n| Data: 14/11/2026 16:54\n\nng\nហា Sone: C1001\n\nMOET tna 0040221\nneFE038 Bo vicheka\n\nFh (Included YAT)\n\nសរុបធិដវួមទី i /\nអរគុណ pp | Thank You!\n\nRRNA"
+  },
+  {
+    "receipt_id": "receipt_49",
+    "image": "DataSet/Raw/Coffee Shop/receipt_49.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "TUBE COFFEE\n\nធឺអេចអេសអ៊ិម ey\n់លខាវត្គសញ្ញាណកម្ម (VATTIN) {E008-2400003182\n1818, National Road 8, Sangkat Prek Leap, Khan\nChroy Changvar, Phnom Penh\n083585797\n\nTwuin / comverciaL INVOICE\nឌា / Stora\n\nៈ Prek Leap\nMATES / Data : 18/11/2026 09:55 AM\nវ្នកកឺតលុយ / Cashier : Morning\nIU / ០១ Number + INvotes780\n២ពេទកម្មង់ / Order Type: Dineln\n\nIN\n\n/ Subtotal\nរញ្ជះឥដ្លៃទំនិញ / item Discount\n\n)\nsurges Apel. VAT 10% mmyignh\nJExchange Rate $1 = kHR 4100}\n\n19\n\n(UEIRGY/ TICKET\nwas your experience today?\n\nv u, please come back again.\nWifi: TubaCoffeacitpl\n\nby Monakom Technology\n\nbys សរុប\n០ Total\n1 $243\n1 $243\n1 $243\n\n4"
+  },
+  {
+    "receipt_id": "receipt_50",
+    "image": "DataSet/Raw/Coffee Shop/receipt_50.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "TUBE COFFEE\n\nFI LY ខហ្វហ្វី\n(VATTIN) :E00B-2400003182\n\nNational Road 6, Sangkat Prek Leap, Khan\n1618, chroy Changvar, phnom Penh\n093685797\n\nMMERCIAL INVOICE\n\nI BA\n\njqwulp / ៨០\n\n© Prek Leap\n: 19/11/2026 09:29 AM\n: Morning\nយ / Cashier\nInvoice Number : INV0170233\n| / Order Type : Dineln\nIN\ntgs សប\nprice Qty Total\n\nced Throl Coffee GD $2.43 2 $4.86\n\nL + No Sweet *\nNormal Ice\nGreen Milk Tea GD $2.43 1\nL + Ice Separate\nBuy 2G1 OFF\n\nបម / Subtotal\nទំនិញ / Item Discount\n\nMU / TOTAL (USD)\nNU / TOTAL (KHR)\n\n: 120,000\nប្រាក់ទទួល / Amount Received 4.86\n| (Phillip) 3 EL\n| តម្លៃរួមបញ្ជូលទាំងអ al /in, T\ndk nel. VA 10% Hmm A\n\nange Rate $1 = KHR 4\n\n10\n\nUH)\nHow wa WG TICKET\n\n100 )\n\nYour axperlence today?\n\nThank YOu, please came baak\nWifi: Tubecotiess\n\nPowered ByLbAl"
+  },
+  {
+    "receipt_id": "receipt_51",
+    "image": "DataSet/Raw/SuperMarket/receipt_51.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "gs\n\nwing (VATTIND 001\n\nsnp FEN 3\nសែ (tp ភូមិទ្រងមាន់ ស\n\nអាសយដ្ឋាន អគារលេខ 9 ង\nវ៉ិក្កុយបត្រ/០@០៣៣916\n\nលេខវៀងវីក្ថយបក្រ 0442022600042440\n\nឈ្មោះសាខា LUCKY Express\nអ្នកតិតលុយ 65616884\n\nprok Leap!\n\n5 អេហ៊ អាយ RAR GREER TIER\n\n.100161606\nុង្កាត់អូវបែកជ្ឋម មណ្ឌសែនសុខ ភ្នំពេញ\n\nial Invoice\n\nទូរស័ព្ទ 081 220 408\nម៉ាស៊ីនតិតលុយ 2\n\nកាលបរិច្ឆេទ 20-11-2028 1569 00 ន\nបរីយាយមុខទំនិញ ផ្លឯកតា បរិមាណ 1388\nDescription(KH/B arcade) unPrics Qy ist\nFrnt\n\n847103121018 11,700 3 16,100\nnagging\n\n5651020360865 13,000 1 13,000\nនំបំពង់រសជាតិសួកូឡា\n\n034380032083 12,500 2 16,000\n\nទឹកកក\n\n6648022760016 16,000 1 16,000\nសរុប(រួមបត្ជូលទាំងអាករ,/108|(&| Tax Included) (Rial) 114,100\nសរុប(រួមបញ្ជូលទ៉ាំងអាករ)/។08|(&| Tax Insludea) (USD) $4.41\nអត្រាម្លូវហ្រាក់/8%<|80ឬ6 Rae 11USD » 4100.0 រ\nCHANGE DUE (Rial) 10\n\nCHANGE DUE (LSD) $0.00\nMEMEBER |០ B05S086447261201 POINTS 269 pig\n\nTHANK YOU FOR SHORRING WITH LIS\n\n4202292\n\nRECEIPT REQUIRED FOR EXCHANGE WITH OTHER ITEMS\n\nJL"
+  },
+  {
+    "receipt_id": "receipt_52",
+    "image": "DataSet/Raw/Coffee Shop/receipt_52.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "a1\nN) | E008 -2400003182\n\nម្ល! Prok Leap, Khan\n\nMorning\n1 INVO16333:\n: Dineln\n\n$243\n$2.43\n\n$2.43\n\n$2.43\n\n$2.43\n\n139,500\n\n49.7: |\n\nT 10% iti\nSHIA\nBi conan\n\nក់\n\nTe"
+  },
+  {
+    "receipt_id": "receipt_53",
+    "image": "DataSet/Raw/Others/receipt_53.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "po ពយ HEpxchangesquare\nose ៗ fiend ភូមិងលង្កាត់វតុគ្នំ\nESI រជផានីគ្នុំពញ្ញ ey\nFang! 1001-104006935\n\n:\n3\nDecathlon Sen Sok (AEON 11)\nSINE: (+855) 070 222 495\nOriginal ខុ\nបខវិកុយយត្រ / 1884101/0315661\n{\n\nty Card Nun!\n\nNumbers 000000837404\n\n11D\n\nTRANS cron 1: តវ\n\nAPY: 140896\n\npaver: មើិីីីីី័\n: PAYMENT TYPE} ABA BAY\nrr Breakdown Base TAX\n\nrT |"
+  },
+  {
+    "receipt_id": "receipt_54",
+    "image": "DataSet/Raw/SuperMarket/receipt_54.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "/EON\n\nTagan Commercial i ០០៩\n\nជ 5545២ (5០\n\n9557321021711 ! 1.90 1.90\nSHES ipa\n\n9557327002305 1 1.50 1.50\nសិទ្សីអនាម័យ 205\n\n2000058385164 1 2.10 2.10\nដែលក្លិនល៉ាមកម្ចាត់ក\n\nរ TOTAL យ 830%\n\nTOTAL NUMBE\nកាលបរិច្ឆេទ Date: 270102026 19.40\nហាង Store: 03011\n\nលេខរៀងវិក្ថយបត្រ 00401\n\nadi 030744 EP\n\nសរុបងិតរួមនាំងអាករ (neluded VAT)\nអរគុណសម្រាប់ការគាំទ្រ ! Thank Vou!\n\nAR"
+  },
+  {
+    "receipt_id": "receipt_55",
+    "image": "DataSet/Raw/Marts/receipt_55.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "MP មានពេជ្រ ម៉ាត\nMP MEANPECH MART\nលេខរអត្តសញ្ញាណ កម្ម អតប: E108-25000000156\n\nSt.No21 ភូមិកោះខេល ឃុំកោះខែល ស្រុកស្អាង\n\nTel: 098 848 134 / 096 71 66 101\n\nវិក្កយបត្រ invoice\nអតិថិជន/ Customer: លេខវិក័យរ៉័គ្រ 000110\n\nGeneral Invoice Number\nកា na ទ/ Date:2026-11-21 10:20:07 AM\n\nihe fy 4 lia (| (៦ យរ\n\n(), -. , | Quanity Unt Poe\n\n1 ផ្មនាលិកា0326 1បន្ទះ 4500.00§ 4500.00\n2 ដោះគោន0 1ដប 10000.00 § 10000.00 ៖\nNatural1734\n\non EE +. 14,500.00 ៖\nបតាះតជៃ We 0.00៖ |\nSHUT, TOL 1450000\n_.-------------------------------------------- $383\n1បាកទទល....-...--------.----.----..-.---.-.-- 0.00$ _\n.--------------------------------------. =... 15000§\n|បាក់អាប. .........oo 0.00§\nge .--.-----------.-.-----........ . 0000 ៖\n\nប្រាក់/ Exchange rate: ០.0002\n\nWITH\n\nsof ព\nសូមច្ទៀងផ្នាត់តវ៉ាន់ឲ្យបា នគ្រប់ធំនួន fg: ំខាតក្រោយធាកធេញ\n\nសេ កា Cl"
+  },
+  {
+    "receipt_id": "receipt_56",
+    "image": "DataSet/Raw/Restaurant/receipt_56.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "1\nPCCV\nHEU/VATTIN: E008-2400003576\n#\nme ០២០ និង ២-០២១ ផ្លូវអួស៊ីអាយស៊ូ តូមិគៀនឃ្លាំង\nMawel ខណ្ឌជ្រោយចង្វារ រាជធានីភ្នំពេញ\nTel : 070 208 206\n\nវិក្ខយបត្រ\nINVOICE\n\nក្កែយបត្រ/២ម#\n\nGes តម្លៃ  បុះតម្លៃ  សរុ |\nQty Price Dis. Amount\n$1399 .\n\n_ Description\n\nCocktail (S)\n\nនយ lotal $18.96\n117) <nig/Discouls t mv. $0.00\nសរុបទឹក[បាក់ (បូកបញ្ចូលទាំងអាករ) $18.96\nTotal Amount {VAT Include) R77800\n\nwe វ យ 7100 រ\nយ"
+  },
+  {
+    "receipt_id": "receipt_57",
+    "image": "DataSet/Raw/Marts/receipt_57.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ស P មានពេជ្រ ម៉ាត\nMP MEANPECH MART\nលេខអត្តសញ្ញាណកម្ម HE: E108-25000000156\n\nGa\n\nSt.No21 ភូមិកោះខែល ឃុំកោះខែល ស្រុកស្អាង\n\nTel: 098 848 134 / 096 71 66 101\nវិក្កុយបត្រ Invoice\n\n#8611 8/ Customer: លេខវិក័យប៉\nក 000728\nGeneral Invoice Number\n\nកា លបរិច្ឆេ / Date: oes 11-24 06:09:62 BM\nOK; Cand FT ង ៧ |!»\n\n{ Cid Brn 3\n9000.00 ¢ 9000.00 §\n\na\n\nBANANA7146\n2 ដោះគោន0 1ដប 10000.00 ៖ 10000.00 រ\nងឧហេឧ1734\n3 #Hifkorenosed1 2 កញ្ចប់ 3500.00៖ 7000.00 រ\n4 សាប៊ូកក់សក់ហ្វីប៊ែលៅ | ដរ 2500០០.០០ រ 25000.00 §\n668\n5 i) HMAMIZA 1ប្រអប់ 14000.00 F  14000.00 §\nume nt aa y 0.00 ៖\nសរបរម 65,000.00 ៖\n.$16.25 .\n)បាក់ទទល 0.00%\n75000§ _\n0.00 $\n\nJAHN _ 000$\nង អារ 10,000.00\nSAE ),000.00 ៖\n\nអ my nfi/ Exchange rate: 0.00025 $\n\nIII\n\nលរុប yn] ាលអាករ)។\n\nសូមប្មៀងដ្វាត់ដវាន់ឲ្យបានក្រប់ធំនួ 1H bg 2 en\n|យីងដុំមិនទទួលខុសត្រវទឡើយ ។\nទ័និញទិញហើយមិនអាចពូរយកលុយវិញបាន!ទ ។"
+  },
+  {
+    "receipt_id": "receipt_58",
+    "image": "DataSet/Raw/Clothes Shop/receipt_58.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "លក់ឥតែល្ហ || (សាខា សន្ទរមុខ )\n#792E0 Tf FEMIPIE សង្កាយ់ riprido aan\nGIILENF GU]\nTel: 010752281\n\nInvNo  :PC21\nCustomer : Walk In\nCashier :Stock Luk ET Lhaell\n\nDate : 25/11/2026 09:40:04\nDescription Qty Price Dis. Total\n10033251 1 $13.00 0.00% 13.00\n\n1 $10.00 0.00% 10.00\n\nNI#997\n\n_——\n\nTotal Qty: 2\n\nSub Total (3) $23.00\nSub Total (R) R94,300\nDiscount ($) $0.00\nGrand Total ($) $23.00\n\n$28700.00\n\nុងរយៈពេល១សប្តាហ៍\nចផ្លាស់ប្តូរជាទឹកប្រាក់វិញបានទេ"
+  },
+  {
+    "receipt_id": "receipt_59",
+    "image": "DataSet/Raw/Clothes Shop/receipt_59.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Tel: 088 586 9063\nQueue #: 1 INVOICE B0088805\n\nCust; អតិថិជនលក់រាយ\n\nSeller: Du Du\n\nDate: 26-11-2026, 08:53\n\n# Description Qty Price Disc Amount\n\n# Description. Wy Price Ue om\n1 AitaUV 1 6 - 6\n2 ក្រែម Focallure 1. 5 - 5\n\n- --------វ---------------------------------------”\n\nSub-Total ($) : $ 11\n\nDisc. (0%) ($) : $0\n\ned\n\nTotal ($) . $ 11\n\nTotal (រ) : i 44,000\nបេ TM\n\nThanks for buying at our shop\nplease come again!\n\nPowered by HangPopok Cloud POS"
+  },
+  {
+    "receipt_id": "receipt_60",
+    "image": "DataSet/Raw/SuperMarket/receipt_60.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ថ្វី អេហ្វ អាយ ឡាកំគី ជ្រាយេចត THE\n\nលេខអត្តសញ្ញាណកម្មសារពើពន្ធ (VATTIN) 001-100161605\nអាសយដ្ឋាន អគារលេខ 9 JEEP ភួមិទ្រុងមាន់ សង្កាត់អូរបែកក្អម ខណ្ឌសែនសុខ ភ្នំពេញ\n\nវិក្កាយបត្រ/០@០៣៣១/ជឧ| Invoice\n\nលេខវៀងវិក្គយបត្រ 0442012600040040\n\nNN ANB Lucky ៩0698 Prek Leap |i ទួរស័ព្ទ 081 220 405\nអ្នកតិតលុយ 86519313 ម៉ាស៊ីនតិតលុយ 1\nកាលបរិច្ឆេទ :26-11-2026 10 16 43\n\nបរិយាយមុខទំនិញ ផ្លៃឯកតា បរិមាណ ថ្លៃទំនិញ\nDascription(KH/Barcads) unitPrica Qty Amt\nទឹក'ដោះតោឡើងទំងន់\n\n9315090201734 រ10,400 2 រ20,600\nនំបំពង់រសជាតិសួកួឡា\n\n8834880032063 12,500 1 12,500\n\nសរុប(រួមបញ្ជូលទាំងអាករ)/1 otal All Tax Includad) (Riel) 123,300\n\nសរុប(រួមបញ្ជូលទាំងអាករ)/108|(#| Tax Included) (USD) $5 68\nHMYIMAExchangs Rate 1USD = 41000 &\nCHANGE DUE (Rial) 10\n\nCHANGE DLE (USD) $0.00\nMEMEBER ID 80650864472081201 POINTS 282\n\nTHANK YOU FOR SHOPPING WITH US\nRECEIPT REQUIRED FOR EXCHANGE WITH OTHER ITEMS\n\n|||||||||///|/////////"
+  },
+  {
+    "receipt_id": "receipt_61",
+    "image": "DataSet/Raw/RetailShop/receipt_61.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Cho_Beauty_Store\nផ្លូវជាតិ6& ផ្ទះលេខ1286\nFB: SM Online store\n1G : cho_beacuty ‘Store\nTik Tok : chochocho68\nHotline: 011 255 489 By\nTei 011 255 489 085 704 008 =\"\n\nវិក្ខយប៊ត្រ / INVQICE\n\nInvoice No 80151<17\n\nថៅ Date 01-10-2026, 17:35\nSeller យ\nTable\n\nCustomer មតិថិជនលក់រាយ\n\nយោ\n1 usm\n\nស\nង\n=\n\n2 ja ninngPuppy\n3 Stereo Headset 1 449 - 4 49\nItems Purchase 3 (Qty : 4)\n\nSub-Total ($) 3 $644\nDisc. (0% (ន 340\n\nReceived ($) © i $6.44\n\nReturn ($) 3 $0\n\nReturn (i) 3 10\nPayment Methods:\n\nGhana\n\nBank 6 44 (Bank. ABA bank) fausiv"
+  },
+  {
+    "receipt_id": "receipt_63",
+    "image": "DataSet/Raw/RetailShop/receipt_63.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "fey គ័ឡ្បវម៉ែគ្រលេខ៦ (ឬស្សី កវ)\n\nជ AY\nfy gag HAY ស) | K010-90200)\nួវដាត៌លេខ៥ ឋស្សីកែវ រាជនា\n\n6 3647 ៕\n\nគុពេព។\n\nប | | -០០\nABA KHQR DP\n\nPOS-02\n\nPaid By\nCashier\n\nREC\n\nCounter\n\nNo DESCRIPTION\n\n| 001 38X48 WALL PICTURE 1 L110 0%\n' 002 40%60 FLOOR MAT 1: 110 0%\n: 003 C-4 TIER SHOE RACK. 0 5 098\n004 ZX-57746 HOOK 1 LI0 0%\n005 63M-896 STORAGE BASKET 1 110 0%\n18X31X31CM\nTOTAL QTY SUBTOTAL:\nគ VAT (10%):\n\nDISCOUNT 0%:\nGRAND TOTAL3D):\nTOTAL (KHR) :\n\nក 24,805\n$6.05\n\n1.100\n1.100\n1.100\n1.100\n1.100\n\n$ 6.500\n\n$ 0.560\n\n$ 0.000\n$86.05"
+  },
+  {
+    "receipt_id": "receipt_64",
+    "image": "DataSet/Raw/Clothes Shop/receipt_64.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Meedo vintage\n\na _d\n\nNP\n\nក MeeSO vintage\nEmployee Owner\nPOS; POS 2\n\nDine In\nBoxy shirt\n\n1កំណាត់ដែវែង\n1.000 x KHR 28,000\n\nJeans 6S KHR 24,000\n1 x KHR 24,000\nKHR 52,000\n\nKHR 52.000\n\nTotal\n\nABA\n\nTikTok ៩៩5០ vintage\nThankyou\n\n#2-3434"
+  },
+  {
+    "receipt_id": "receipt_65",
+    "image": "DataSet/Raw/Others/receipt_65.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "“\nណ្ណាគារ អន្តរជាត\nង 1 rho TIONAL BOOK CENTER\nAT:L LOO 1-100049915\n(1346 9B 548\n+ given ខេ ri AGI W Zp G Ings A\n\nSE  —\n\nCT pra CGE 2614 014998\nChE] eneral Custom  កាលបវិច្លេទ  - 30/11/2026 07:01 PM\nបរិយាយ តម្លៃ waly ចំនួន សរុប\nDescription Price Disc QTY Amount\nAi Note Book At សៀវភៅសរសេរក[ 2.200 0% 1 2.20\nFame : 1 TTR ងា\nរុប / Bub Totel $220\nwiz 278g / Dis court (% 0) § 0.00\nFULL CANA IL / Grand Tota (U ឈន\nសរុប! រុងក្រេ |យ / រា ព Total ( (យគ ៖ 9,000\nរ 9,000\nFord Pandey TTT TET EE RE $2.20\nប្រា រប / Grange (U Sp) aR a ERT $0.00\nប្រាប់ / Changs (KHA) i0\n\nVAT INCLUDED\n¢ Am id snouin qn\n\nGoode sold not returnable\n\n~ Vowered by: Balancika (Cambudia) Ca, Ltd\nwww balancikacambodia com"
+  },
+  {
+    "receipt_id": "receipt_66",
+    "image": "DataSet/Raw/RetailShop/receipt_66.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "Bestie Store\n\nAdiliess KB5IBCED Sangkat Tuek Lak 1\nKhan ioul Kork, Pinon Penh\nTel 096 870 1824\nCustomer អតិថិជនលក់រាយ\nរ\n\nSale Date 01-12-2026, 12:41\ninvoice Mo B1031314\n# scription Qiy Price Disc Amount\n1 i Gm 00 1 038 - 0.38\n2 រោមវ្នែក1600 1 ola S- 04\n3 ដែកជសឧយោ 025 © 0.25\n4 Primer TWG 1 0.285 - 0 22\n\nEan - 2.48\n\nIteins Furcha\n\n5 (Qty . 5)\nសរុប Sub-Total ($) $ 376\niii Disc. (0%) ទៈ .. _ $0\nanti Grand Toial (9): $3.76\nwiugy Grand Total i 15,040\nAGEL Roceived 27777\n(MAGE Received 115,020\n\n*<rScan hero to pay by KHQR'™\n\nAccount Nanie  Bestie STM by S.DINA\n\namG Emi IBIS\nThanks for buying al our shop pléase come again!\nPowei ed by HangPopuk Claud POS\n\nPayment Methods:\n\nBank. 3 76 (Number A319 1af73ce BhiH\nHamme 108362026120 1124037 Bank #\n\n209ddf62b 33901 ,\nA bank)"
+  },
+  {
+    "receipt_id": "receipt_67",
+    "image": "DataSet/Raw/Coffee Shop/receipt_67.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KOI Thé >\nការ៉ាណាក កយ កាហ្វេ AEA អិលធីឌី\nលេខអត្ថសញ្ញាណកម្ម (VATTINY :L001-104018\n#អាគារលខ ៣០៧១ [1 ២០០៤ ភូូមិត្រពាំងឈួកំ\nសង្កាត់អូ)បែកក្អម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ\n087872151\n\n310\n\nក _ វិក្កយបត្រ / COMMERCIAL INVOICE\nរ សាខា / store : REACHTHEANY\n\nL (USD) $2.60\n\nសរុប / L\nសរុប / L (KHF) $10,70¢\nប្រាក់ទទួល / Amount keceivea “$2.00\n(Philip)\n\nតម្លៃ[២បញួួលទាំនអាភរ /|០០[. VAT 10% Hm Mh\n/Exchange Rate $1 = KHR 41003\n\n40\n\nលេខ់បាំ/ TICKET\nEnjoy 300MB Fast Speed In"
+  },
+  {
+    "receipt_id": "receipt_69",
+    "image": "DataSet/Raw/Coffee Shop/receipt_69.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KO! The\nការ៉ាណាក កយ កាហ្វេ AFA អិលធីឌី\nលេខអត្ថសញ្ញាណកម្ម (VATTIN) , 001-104016310\n#អាគារលេខ MOMS I ២០០៤ ភូមីត្រពាំងយក\na ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ\n087872151\n\nfuga\n\nវិក្កយបត្រ / COMMERCIAL INVOICE\n/ $ : REACHTHEANY\n026 14:58 PM\n\ngh\nុខទំនិព\n\nItem Name Price\n\nJumbo Milk Tea\n\nសរុបបបម / Sut $3.20\n\n$3.20\n13,200\n\nnt Received ។ $3.20\n\n(Phillip)\nតម្លៃរួមបណ្ហួលទាំងអាក់| /( VAT 10% Hm MA\n\nExchange Rate $1 = KHR 4100 1\n\n54\n\nIUB1A0)/ TICKET {\nFnjoy 300MB Fast Speed Internet,\nThank you and see you again"
+  },
+  {
+    "receipt_id": "receipt_70",
+    "image": "DataSet/Raw/Coffee Shop/receipt_70.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KOI The\n\ni ការ៉ាណាក កយ កាហ្វេ ភិធីអ៊ី អិលធីឌី\n\n| i ាកម្ម (VATTIN) :LOOI-104016310\n| is ome ខ្លា ២០០៤ ភូមិត្រពាំងឈូក\n\nnab ខណ្ឌសែនសុខ រាដធានីភ្លំពញ\n087872151\n\nសាខា / Jug / COMMERCIAL INVOICE\nJuli Store : REACHTHEANY\n9711/2026 14:38 PM\nMorning\n: RTNOOS0722\n\nve pineln\n\nWALK-IN\nទិត្យបុស្សិបា ហ៊ាង\n\nall\n\nសរុបបបម / Subtotal $410\n\nសរុប / TOTAL $41C\nសរុប / TOTAL (KHR) 116,900\n[Ase / Amount Received $4.10\n(Kolcard)\n\nតម្លៃ]មបញ្ជ លទាំងអាក! Incl VAT 10%អ»ត្រាប្នាប្រាក់\n/Exchange Rate $1 = KHR 4100 3\n\n42\n\n1UBIAGY/ TICKET\nEnjoy 300MB Fast Speed Internet.\nThank you and see you agair soon\n\npowered by Monakom Te"
+  },
+  {
+    "receipt_id": "receipt_71",
+    "image": "DataSet/Raw/Coffee Shop/receipt_71.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KOI The\niii កយ កាហ្វេ ARH អីលធីឌី 3\na កម្ម (VATTIN) :L001-10401631\n\nAltus ៣០៣១ gi ២០០៤ ពមីត្រពាំងឈូក\nnding ខណ្ឌសែនសុខ namdgng\n087872151\n\nNWu|e / COMMERCIAL INVOICE\nt REACHTHEANY\nដទ / Date 27/11/2026 14:23 PM\n1 /\nInui al\n\nMorning\nRTNOOSO77\n\nDias ang // a\nប្រតេទកម្មង់ / | ge ype Diels\n\nWALK-IN\n\nតម្លៃ\n\nយា\n\nItem Name Price\n\nGolaen Bubble Milk Tea\n\n8 + 100% + Norma\n\nIce\n\nសរុបបបម al $2.00\nសរុប / TOTAL (LSD) $2.00\nសរុប / TOTAL (KER) 18,200\nប្រាក់ទទួល / Amount Received $2.00\n(Phillip)\n\nតដ្លៃ[ឋឋល្ហួលទាំនររាក) cl VAT 10%.»ត្រាត្នាប្រាក់\nJExcharge Rate $1 = KHR 4100 3\n\n37\n\nIUEIRBY/ TICKET\nEnjoy 300MB Fast Speed Internet.\n\nThank you and see you again soon)"
+  },
+  {
+    "receipt_id": "receipt_72",
+    "image": "DataSet/Raw/Coffee Shop/receipt_72.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "កី KOI The\npp OMA កយ mug ក៏ធីអ៊ី ARE\nsy ប ញ្ញាណកម្ម (VATTIN : ,001-104016310\nលេន mame gr ២០០៤\nសម្ឋាត់អូរបែកក្ថម ខណ្ឌសែនសុខ 1ជធនីភ្នំ(ពញ្ញ\n087872161\n\nៈ REACHTHEANY\n: 27/11/2026 14:38\n\nដុង / Order\n\nfig / Poi\n\nសរុប / TOTAL (USD)\n\nសរុប / TOTAL (KHER)\n\nតដ្លៃរួ២បញ្ជូលទ័ ងអាក| /inct VAT 1099អតព្របប្លូរប្រាក់\n/Exchange Rate §1 = wR 4100 ៖\n\n43\n\nHUHIAGY/ TICKET\nErjoy 300MB Fast Speed Interne.\nThank you and see you again soon|\npowered by Monakom Technology"
+  },
+  {
+    "receipt_id": "receipt_73",
+    "image": "DataSet/Raw/Coffee Shop/receipt_73.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KOI Thé\n\nWUE IRB TICKET\nEnjoy 300MB Fast Spe\n\nៗ Internet\n\nThank you and 966 you again soon\n\npowered by Monakom\n\nTechnology"
+  },
+  {
+    "receipt_id": "receipt_75",
+    "image": "DataSet/Raw/Coffee Shop/receipt_75.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KOI Thé\nការ៉ាណាក aw mig ភីធីអ៊ី អិល\nលេខអត្ថសញ្ញាណកម្ម (VATTIN) © 001-10'\n\n#អាគារល៊ខ moms ផ្នូរ ២០០៨ ភូមិត្រពាំងឈូក\nung ខណ្ឌសែនសុខ រាជ!ានីង្នំ,‹ញ\n087872151\n\nfi\n\n4016312\n\nរិក្ខយបត្រ / COMMERCIAL INVOICE\nREACHTHEANY\n27/11/2026 13:06 PM\n\nMorning\nRTNO0OS0681\n\n(៨៩ Typ Mobile\n\nPICKUP\n\nJ $3.40\n\ni -$1.60\n\n4 ន $1.80\n7,400\n\n$1.80\n\nalgpuorjusianai sincl VAT 10% my ms;\nរប្រាក់\n[Exchange Rate $1 = KHR 4100 3\n\n01\n\nលេខរង់ចាំ/ TICKET\nEnjoy 300MB Fas: Speed Internet,\nThank you and se2 you again"
+  },
+  {
+    "receipt_id": "receipt_76",
+    "image": "DataSet/Raw/Coffee Shop/receipt_76.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ញ្ញ\n\nKOI The\nកាហ្វេ REA BY\n\nma កយ\n\nPICKUP\n\n1 see you again §\ngain sooni\n\npowered by Monakom Technal\nlogy"
+  },
+  {
+    "receipt_id": "receipt_77",
+    "image": "DataSet/Raw/Coffee Shop/receipt_77.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KO Thé\nការ៉ាណាក កយ កាហ្វេ AiR អិលធីឌី\nលេខអត្ថសញ្ញាណកម្ម (VATTIN) . _001-104016310\n#)រាគារ:សខ ពា០៣១ gi ២០០៤ ភួមីត្រពាំងឈួក\nសង្កាត់អ|បៃកក្កម ខណ្ឌសែនសុខ namdgnd\n087872151\nរិក្ខយបត្រ / COMMERCIAL INVOICE\n: REACHTHEANY\n27/11/2026 12:36 PM\n\nសាខា\nme\n\ntore\nបរិរច្ឆទ / Date\nអ្នកគិតលុយ / cashier : Morning\nវិក្កយបត្រ / | Number: គស0090បំចំ4\nប្រភេទកមដ្មង់ / or ype Mohile\n\nPICKUP\n\nItem Name\nYakult Gr\n3\n\nIce\n\nសរុបបបម a $3.60\n\nTOTAL (USD) $360\nសរុប / TOTAL (KHR) 14,800\n\nព្រាក់ទនួល / Amount Received (ABA ‘$3.00\npAY-OL)\nតម្លៃរមបញណ្ហួលទាំងអាក! incl VAT 10%អត្រាម្ន|ប្រាក់\n\n/Exchange Rate $1 = KHR 4100 3\n\n83\n\nWUBI TICKET"
+  },
+  {
+    "receipt_id": "receipt_78",
+    "image": "DataSet/Raw/Coffee Shop/receipt_78.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ប\nKOI 1៩\n\nការ៉ាណាក កយ កាហ្វេ\n\nThank y\n\npowered by Monakom Technology"
+  },
+  {
+    "receipt_id": "receipt_79",
+    "image": "DataSet/Raw/Coffee Shop/receipt_79.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "HOI The\nលេខ, ការ៉ាណាក កយ កាហ្វេ ក៏ធីអ៊ី អិលធីឌី\nអត្ថសញ្ញាណកម្ម (17៤) + (.001-104016310\nា០៣ខ gi ១០០៨ ភូមិត្រពាំងឈូក\nខដ្ទោសៃនសុខ namin m\n087872151\n\n#អាគារលេខ ព\n| Nudity\n\nរំកុយបត្រ / COMMERCIAL INVOICE\ntore : REACHTHEANY\n27/M/2026 14:21 PM\nhier Moir\n\nRINOOSOTIS\n\n| សខា/8\nកាល\n\nJig\n\nMobile\n\nPICKUP\n\n$1.90\n/ TOTA\nសរុប / ( $1.90\n\nសរុប / TOTAL\n\nCarc-OL}\nតដ្ជៃរួ២បញ្ចួលទាំងអ ក! /lncl VAT 10% Hmm A\n\n| [Exchange Rate $1 = KR 41003\n\n35\n\nHUBBY TICKET\nEnjoy 300MB Fast pesca Internet\nThank you and se you again soon\npawered by Monakom Technology\n\nRUS"
+  },
+  {
+    "receipt_id": "receipt_80",
+    "image": "DataSet/Raw/Coffee Shop/receipt_80.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "HERBY TICK\n\n300MB Fast §\n\nព\n\npowered by Monakom Technology"
+  },
+  {
+    "receipt_id": "receipt_81",
+    "image": "DataSet/Raw/Coffee Shop/receipt_81.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KO! Th\nការ៉ាណាក កយ កាហ្វេ\n\npowered by M\n\nRit អ៊ិលធី\n\need Internet\n\ngain soon\n\nnakom Technology"
+  },
+  {
+    "receipt_id": "receipt_82",
+    "image": "DataSet/Raw/Coffee Shop/receipt_82.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ច\n\nO01 Th\n\nការ៉ាណាក កយ កា\n\npowered by Manakom Technology"
+  },
+  {
+    "receipt_id": "receipt_83",
+    "image": "DataSet/Raw/Coffee Shop/receipt_83.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "អ៊\n\nPICKU\n\nIr\ner\n\nagain aon)\n\nPowered by Manakom Technology"
+  },
+  {
+    "receipt_id": "receipt_84",
+    "image": "DataSet/Raw/Coffee Shop/receipt_84.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "mins\n\nPICKUP\nBe\n\nKHR 4100 4\n\nលេខ\nEnjoy 300MB Fas\n\nthank you ana see you again soon!\n\npowered by Monakom Technology"
+  },
+  {
+    "receipt_id": "receipt_85",
+    "image": "DataSet/Raw/Coffee Shop/receipt_85.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ថ្ន\n\nKO Thé\nការ៉ាណាក aw mig ក៏\n\nលេខរងចាំ/។\ny 300MB Fas\n\nThank you and see you again 8\n\nPowered by Manzkam\n\nTechnology"
+  },
+  {
+    "receipt_id": "receipt_87",
+    "image": "DataSet/Raw/Coffee Shop/receipt_87.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ប\n\nNass\n\nKO! Thé\n\nការ៉ាណាក កយ កាហ្វេ Ald\n\nSpeed Inter\n\nThank you and see you again soon!\n\npowered by Monakom Technology"
+  },
+  {
+    "receipt_id": "receipt_88",
+    "image": "DataSet/Raw/Coffee Shop/receipt_88.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KOI Thé i:\nការ៉ាណាក កយ កាហ្វេ AAA Aufl\nលខអត្តសញ្ញាណកម្ម (VATTINY : L001-10401\n\n#អាគារលេខ moma (i ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាក់អូរបកក្កម ខណ្ឌសែនសុខ រាធធានឹង្ហំពេញ\n087872151\n\nវិក្ខយបត្រ / COMMERCIAL INVOICE\n: REACHTHEANY\n27/1/2026 19:30 PY.\n\nore\n/ Date\n\n/ Cashier : Afternoon\n\nបត្រ / Invoice Number RTNO080823\nប្រភេទកម្មង់ / order Type Mobile\nPICKUP\n\n០\n\nតម្លៃរួមបញ្ជូលទាំងអាករ incl. VAT 10%Himyima\n/Exchange Rare $1 = KHR 4100 »\n\n44\n\nលេខាង់ចាំ/7|0«៩7\nErjoy 300MB Fast Speed Internet.\nThank you and see you again soon\n\npowered by Monakem Technology\n\nជ្ជ"
+  },
+  {
+    "receipt_id": "receipt_89",
+    "image": "DataSet/Raw/Coffee Shop/receipt_89.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ការ៉ាណាក កយ កាហ្វេ Af អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTIN) :L001-104018310\n#អាគារលេខ ៣០៣១ §! ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបែកក្កម ខណ្ឌសែនសុខ រាជធានីភ្នំពញ\n087872151\nវិកួយបត្រ / COMMERCIAL INVOICE\nREACHTHEANY\n26 18:38 PM\n\nRTNOOS0B16\nType Mobile\n\nPICKUP\n\nតម្លៃរួមបញ្ចូលទាំងអាក| /|\n/Exchange ក!\n\n37\n\nWUEIROY/ TICKET\nEnjoy 300MB Fast Speed Internet,"
+  },
+  {
+    "receipt_id": "receipt_90",
+    "image": "DataSet/Raw/Coffee Shop/receipt_90.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "KOI The\nការ៉ាណាក កយ កាហ្វេ AEH អិលធីឌី\nលេខអត្តសញ្ញាណកម្ម (VATTNY + L001-104018310\n#អាគារលេខ MOM Fi ២០0៤ ភូមិត្រពាំងឈូក\nសន្កាត់អូ)បែកក្អម ខណ្ឌសែនសុខ រាជធានីង្ខំពេញ\n\n087872151\n\nវិក្ខយបត្រ / COMMERCIAL INVOICE\n: REACHTHEANY\n27/11/2 18:30 PM\n\nសាមឌា\n\nភាព\n\nអ្នកក៌តលុប Afternoon\nHUI / Invoice Number © RTNOOS0813\nប្រតេទកម្មង Type Mobile\n\nPICKUP\n\ncarc-OL)\nalg BUSING! incl VAT 1032»ត្រាប្តរប្រាក់\n/Exchange Rate $1 = KHR 4100 4\n\n34\n\nលេខរន់ចាំ/7|០«67\nEnjoy 300MB Fast Speed Internet,\nThank you and sea you again soon|\n\nPowered by Monakom Tec"
+  },
+  {
+    "receipt_id": "receipt_91",
+    "image": "DataSet/Raw/Coffee Shop/receipt_91.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "pe\n\nKOI The\nការ៉ាណាក កយ កាហ្វេ AEH អ៊ិលធីឌី\n់លខអត្ថសញ្ញាណកម្ម {VATTIN) :L001-10401€310\nក៏អាគារលខ mome ធ្នូរ ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបៃកក្អម ខណ្ឌសែនសុខ naming\n087872151\nវិក្កយបត្រ / COMMERCIAL INVOICE\n: REACHTHEANY\n27/11/2026 18:20 PM\nAfternoon\nRTNG090807\n: Mobile\n\nPICKUP\n\nាាក់ទទួល / Amount Receives (KOI\n\nCarg-OL)\nតម្លៃរួវបញ្ជូលទាំងអាករ incl. VAT 0% HMMA\n/Exchange Rate $1 = KHR 4100 3\n\n28\n\nHUBIAGY/ TICKET\nEnjoy 300MB Fast Speed Interner,\nThank you and see you again soon]"
+  },
+  {
+    "receipt_id": "receipt_92",
+    "image": "DataSet/Raw/Coffee Shop/receipt_92.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "The\nកាវ៉ាណាក កយ កាហ្វេ AR អិលធីឌី\nញ្ញាណកម្ម (11) + _001-104016319\n8 moms gi 800៤ Flint i\nម ខណ្ឌសែឧសុខ រាជធានីភ្នំពេញ\n087872151\n/ COMMERCIAL INVOICE\nREACHTHEANY\n27/11/2026 18:05 PM\n\nVAT 10% HIM Ima\n/Excharge Rate $1 = Ki-R 4100 ៖\n\n24\n\nUBIRGY/ TICKET\nEnjoy 300MB Fast Speed Internet,\nThank you and see you again soon!\n\npowered by Monakom"
+  },
+  {
+    "receipt_id": "receipt_93",
+    "image": "DataSet/Raw/Coffee Shop/receipt_93.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "(Ol The\nការ៉ាណាក aw កាហ្វេ AEA អិលធីឌី\n លេខអត្តសញ្ញាណកម្ម (មស)  : LOOI-104016310\n#អាគារលេខ ៣០៣១ §1 ២០០៤ ភូមិត្រពាំងឈូក\nសង្កាត់អូរបៃកក្ថម ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ\n087872151\n\nវិក្ខយបត្រ / COMMERCIAL INVOICE\nសាខា / store ៈ REACHTHEANY\nMuh 7/11/2026 17:64 PM\nAfternoon\nបត្រ / nber  : RTNO0S0798\nប្រភេទកម្មង់ / ora, : Mobile\n\nប្រាក់ទទួល / Am 9 $0.00\nCard-OL)\nតដ្លៃរួមបញ្ជូលទាំងអាក| /|៣០(. VAT 10% HEM A\n[Exchange Rate $1 = KHR 4100 3\n\n19\n\nលេខរង់ចាំ/7|0«៩7\nEnjoy 300MB Fast Speed Inter;"
+  },
+  {
+    "receipt_id": "receipt_94",
+    "image": "DataSet/Raw/Coffee Shop/receipt_94.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": ""
+  },
+  {
+    "receipt_id": "receipt_96",
+    "image": "DataSet/Raw/Coffee Shop/receipt_96.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "PICKUP\n\nu again saon)\n\nPowered by Monakom Technology"
+  },
+  {
+    "receipt_id": "receipt_97",
+    "image": "DataSet/Raw/Coffee Shop/receipt_97.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "ច\n\nKOI The\n\n04\n\n300MB Fas\n\nThank you and see\n\npowered by Monakem Technology"
+  },
+  {
+    "receipt_id": "receipt_98",
+    "image": "DataSet/Raw/Coffee Shop/receipt_98.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": "យ\n\nKOI Thé\nការ៉ាណាក កយ កាហ្វេ\n\nសខអត្តសញ្ញាណ\n\npowered by Monakem Technology"
+  },
+  {
+    "receipt_id": "receipt_100",
+    "image": "DataSet/Raw/Coffee Shop/receipt_100.jpeg",
+    "ocr_engine": "Tesseract_Baseline_Bilingual",
+    "ocr_text": ""
+  }
+]
